@@ -1,5 +1,5 @@
 {
-  "version": 22,
+  "version": 23,
   "groups": {
     "start": "Первые шаги",
     "ser": "Быть и иметь",
@@ -2107,7 +2107,7 @@
     {
       "id": "comparacion",
       "group": "genero",
-      "title": "Сравнение: más … que, tan … como",
+      "title": "Сравнение: más … que, tan … como, tanto como",
       "gist": "más grande que — больше, чем; menos caro que — дешевле; tan bueno como — такой же",
       "blocks": [
         {
@@ -2150,19 +2150,35 @@
         },
         {
           "kind": "text",
-          "title": "Стоит столько же",
-          "body": "С глаголом — tanto como: las zanahorias cuestan tanto como las cebollas."
+          "title": "С глаголом и существительным",
+          "body": "С глаголом — без прилагательного: trabajo más que tú, duermo menos que antes, cuestan tanto como las cebollas. С существительным — más/menos … que, а «столько же» — tanto … como, и tanto согласуется: tanto dinero como, tanta gente como, tantos libros como tú, tantas amigas como ella."
+        },
+        {
+          "kind": "text",
+          "title": "tan или tanto",
+          "body": "Как muy и mucho: tan — перед прилагательным и наречием (tan bueno como, tan bien como), tanto — с существительным и глаголом (tanto trabajo como, trabajo tanto como tú)."
         },
         {
           "kind": "text",
           "title": "Неправильные",
-          "body": "bueno → mejor, malo → peor: este queso es mejor que el otro. «Más bueno» не говорят."
+          "body": "bueno → mejor, malo → peor: este queso es mejor que el otro. «Más bueno» не говорят. Mejor и peor — ещё и «лучше, хуже» о действии: hablas mejor que yo."
+        },
+        {
+          "kind": "text",
+          "title": "Нравится больше",
+          "body": "Me gusta más el café que el té — кофе нравится больше, чем чай."
         }
       ],
       "words": [
         "conec-mas",
         "conec-menos",
-        "conec-tan-como"
+        "conec-tan-como",
+        "conec-mas-que",
+        "conec-menos-que",
+        "conec-tanto-como",
+        "desc-tantas",
+        "adje-mejor",
+        "adje-peor"
       ]
     },
     {

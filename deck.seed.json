@@ -1,5 +1,5 @@
 {
-  "version": 36,
+  "version": 37,
   "categories": {
     "verbos": "Глаголы",
     "familia": "Семья",
@@ -5333,6 +5333,41 @@
       "ru": "так же… как",
       "pos": "phrase",
       "cat": "conectores"
+    },
+    {
+      "id": "conec-mas-que",
+      "es": "más… que",
+      "ru": "более… чем — больше, чем",
+      "pos": "phrase",
+      "cat": "conectores"
+    },
+    {
+      "id": "conec-menos-que",
+      "es": "menos… que",
+      "ru": "менее… чем — меньше, чем",
+      "pos": "phrase",
+      "cat": "conectores"
+    },
+    {
+      "id": "conec-tanto-como",
+      "es": "tanto como",
+      "ru": "столько же, сколько",
+      "pos": "phrase",
+      "cat": "conectores"
+    },
+    {
+      "id": "adje-mejor",
+      "es": "mejor",
+      "ru": "лучше",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-peor",
+      "es": "peor",
+      "ru": "хуже",
+      "pos": "adj",
+      "cat": "adjetivos"
     },
     {
       "id": "conec-muchisimo",
