@@ -1,5 +1,5 @@
 {
-  "version": 35,
+  "version": 36,
   "categories": {
     "verbos": "Глаголы",
     "familia": "Семья",
@@ -28,6 +28,87 @@
     "ocio": "Досуг"
   },
   "lists": [
+    {
+      "id": "2026-12-07-gustar",
+      "title": "El verbo gustar",
+      "date": "2026-12-07",
+      "words": [
+        "verb-gustar",
+        "verb-encantar",
+        "conec-no-me-gusta-nada",
+        "verb-odiar",
+        "conec-me-gustaria",
+        "conec-mas",
+        "verb-preferir",
+        "conec-depende-animo",
+        "conec-hay-que-pensar",
+        "conec-me-cuesta",
+        "verb-viajar",
+        "verb-cocinar",
+        "verb-bailar",
+        "verb-dormir",
+        "verb-leer",
+        "verb-estudiar",
+        "verb-aprender",
+        "verb-trabajar",
+        "verb-escuchar",
+        "verb-ver",
+        "verb-vivir",
+        "verb-jugar",
+        "verb-recordar",
+        "ocio-tenis",
+        "ocio-futbol",
+        "rutina-hacer-deporte",
+        "rutina-musica",
+        "ocio-que-musica",
+        "ocio-pelicula",
+        "ocio-pelicula-terror",
+        "ocio-videojuego",
+        "ocio-cine",
+        "ocio-ir-cine",
+        "ocio-ir-compras",
+        "ocio-salir-amigos",
+        "pres-idioma",
+        "anim-animal",
+        "adje-salvaje",
+        "anim-gato",
+        "anim-perro",
+        "casa-flor",
+        "lugar-mar",
+        "comida-pizza",
+        "comida-cafe",
+        "comida-te",
+        "comida-chocolate",
+        "comida-comida",
+        "rest-restaurante",
+        "familia-madre",
+        "familia-hermana",
+        "familia-hermano",
+        "familia-padres",
+        "familia-amigo",
+        "trab-companero",
+        "rutina-levantarse",
+        "tiempo-temprano",
+        "tiempo-tarde",
+        "tiempo-fines-semana",
+        "tiempo-dia",
+        "desc-frio",
+        "tiempo-manana",
+        "tiempo-tarde-dia",
+        "tiempo-ultima-vez",
+        "cal-verano",
+        "cal-invierno",
+        "transp-avion",
+        "transp-tren",
+        "lugar-ciudad",
+        "desc-grande",
+        "desc-pequena",
+        "adje-interesante",
+        "cuerpo-espalda",
+        "salud-mala-cara",
+        "salud-sentirse-mal"
+      ]
+    },
     {
       "id": "2026-11-26-presente-irregulares",
       "title": "Presente: verbos irregulares",
@@ -6652,6 +6733,174 @@
       "ru": "производить",
       "pos": "v",
       "cat": "verbos"
+    },
+    {
+      "id": "verb-encantar",
+      "es": "encantar",
+      "ru": "обожать, очень нравиться",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-odiar",
+      "es": "odiar",
+      "ru": "ненавидеть",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-viajar",
+      "es": "viajar",
+      "ru": "путешествовать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-recordar",
+      "es": "recordar",
+      "ru": "помнить, вспоминать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "ocio-pelicula",
+      "es": "la película",
+      "ru": "фильм",
+      "pos": "n",
+      "cat": "ocio"
+    },
+    {
+      "id": "ocio-pelicula-terror",
+      "es": "la película de terror",
+      "ru": "фильм ужасов",
+      "pos": "n",
+      "cat": "ocio"
+    },
+    {
+      "id": "ocio-videojuego",
+      "es": "el videojuego",
+      "ru": "компьютерная игра, видеоигра",
+      "pos": "n",
+      "cat": "ocio"
+    },
+    {
+      "id": "ocio-tenis",
+      "es": "jugar al tenis",
+      "ru": "играть в теннис",
+      "pos": "phrase",
+      "cat": "ocio"
+    },
+    {
+      "id": "ocio-ir-cine",
+      "es": "ir al cine",
+      "ru": "ходить в кино",
+      "pos": "phrase",
+      "cat": "ocio"
+    },
+    {
+      "id": "ocio-ir-compras",
+      "es": "ir de compras",
+      "ru": "ходить по магазинам — для удовольствия",
+      "pos": "phrase",
+      "cat": "ocio"
+    },
+    {
+      "id": "ocio-salir-amigos",
+      "es": "salir con amigos",
+      "ru": "гулять с друзьями, выходить куда-то",
+      "pos": "phrase",
+      "cat": "ocio"
+    },
+    {
+      "id": "ocio-que-musica",
+      "es": "¿qué música te gusta?",
+      "ru": "какая музыка тебе нравится?",
+      "pos": "phrase",
+      "cat": "ocio"
+    },
+    {
+      "id": "casa-flor",
+      "es": "la flor",
+      "ru": "цветок",
+      "pos": "n",
+      "cat": "casa"
+    },
+    {
+      "id": "lugar-mar",
+      "es": "el mar",
+      "ru": "море",
+      "pos": "n",
+      "cat": "lugar"
+    },
+    {
+      "id": "comida-pizza",
+      "es": "la pizza",
+      "ru": "пицца",
+      "pos": "n",
+      "cat": "comida"
+    },
+    {
+      "id": "cal-verano",
+      "es": "el verano",
+      "ru": "лето",
+      "pos": "n",
+      "cat": "calendario"
+    },
+    {
+      "id": "cal-invierno",
+      "es": "el invierno",
+      "ru": "зима",
+      "pos": "n",
+      "cat": "calendario"
+    },
+    {
+      "id": "adje-salvaje",
+      "es": "salvaje",
+      "ru": "дикий",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "salud-sentirse-mal",
+      "es": "sentirse mal",
+      "ru": "плохо себя чувствовать",
+      "pos": "phrase",
+      "cat": "salud"
+    },
+    {
+      "id": "tiempo-ultima-vez",
+      "es": "la última vez",
+      "ru": "в последний раз",
+      "pos": "phrase",
+      "cat": "tiempo"
+    },
+    {
+      "id": "conec-no-me-gusta-nada",
+      "es": "no me gusta nada",
+      "ru": "совсем не нравится",
+      "pos": "phrase",
+      "cat": "conectores"
+    },
+    {
+      "id": "conec-me-gustaria",
+      "es": "me gustaría",
+      "ru": "хотелось бы — мне бы понравилось",
+      "pos": "phrase",
+      "cat": "conectores"
+    },
+    {
+      "id": "conec-hay-que-pensar",
+      "es": "hay que pensar",
+      "ru": "надо подумать",
+      "pos": "phrase",
+      "cat": "conectores"
+    },
+    {
+      "id": "conec-me-cuesta",
+      "es": "me cuesta mucho",
+      "ru": "мне это трудно даётся",
+      "pos": "phrase",
+      "cat": "conectores"
     }
   ]
 }

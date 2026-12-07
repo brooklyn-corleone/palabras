@@ -1,5 +1,5 @@
 {
-  "version": 21,
+  "version": 22,
   "groups": {
     "start": "Первые шаги",
     "ser": "Быть и иметь",
@@ -1382,7 +1382,7 @@
         },
         {
           "kind": "text",
-          "body": "querer — хотеть, empezar — начинать, poder — мочь, dormir — спать, mover — двигать, jugar — играть (u → ue, единственный такой). Так же: preferir — prefiero, sentir — siento, mentir — miento, volver — vuelvo, contar — cuento, soñar — sueño, pensar — pienso, entender — entiendo, costar — cuesta, almorzar — almuerzo, soler — suelo (suelo cenar a las nueve — обычно ужинаю в девять), sentirse — me siento, sentarse — me siento."
+          "body": "querer — хотеть, empezar — начинать, poder — мочь, dormir — спать, mover — двигать, jugar — играть (u → ue, единственный такой). Так же: preferir — prefiero, sentir — siento, mentir — miento, volver — vuelvo, contar — cuento, recordar — recuerdo, soñar — sueño, pensar — pienso, entender — entiendo, costar — cuesta, almorzar — almuerzo, soler — suelo (suelo cenar a las nueve — обычно ужинаю в девять), sentirse — me siento, sentarse — me siento."
         },
         {
           "kind": "text",
@@ -1413,7 +1413,8 @@
         "verb-mentir",
         "verb-contar",
         "verb-sonar",
-        "rutina-volver"
+        "rutina-volver",
+        "verb-recordar"
       ]
     },
     {
@@ -2271,6 +2272,74 @@
       ]
     },
     {
+      "id": "gustar",
+      "group": "trato",
+      "title": "gustar: me gusta, me gustan",
+      "gist": "Нравится то, что стоит после: me gusta el café, me gustan los gatos",
+      "blocks": [
+        {
+          "kind": "table",
+          "head": [
+            "что нравится",
+            "форма"
+          ],
+          "rows": [
+            [
+              "одно: el café, la pizza",
+              "me gusta"
+            ],
+            [
+              "действие: viajar, bailar",
+              "me gusta"
+            ],
+            [
+              "много: los gatos, las flores",
+              "me gustan"
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "body": "Кому нравится — местоимением: me, te, le, nos, os, les (таблица — в правиле «me gusta, me duele, me queda»). Имя с a уточняет, но местоимение остаётся: a Pedro le gusta el fútbol, a mis padres les gusta el mar."
+        },
+        {
+          "kind": "text",
+          "title": "Ловушка",
+          "body": "Действие — всегда gusta, даже два: me gusta bailar y cantar. Без местоимения нельзя: a mí me gusta, а не «a mí gusta». Ошибки: me gustan bailar, a María gustan las flores, me gusta los perros."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "me encanta — обожаю",
+            "me gusta mucho — очень нравится",
+            "me gusta bastante — довольно нравится",
+            "me gusta — нравится",
+            "me gusta un poco — немного нравится",
+            "no me gusta mucho — не очень нравится",
+            "no me gusta — не нравится",
+            "no me gusta nada — совсем не нравится",
+            "odio — ненавижу"
+          ]
+        },
+        {
+          "kind": "text",
+          "body": "encantar устроен как gustar: me encantan los perros. odiar — обычный глагол, человек в нём подлежащее: odio el frío, odio levantarme temprano."
+        },
+        {
+          "kind": "text",
+          "title": "Сравнить и пожелать",
+          "body": "Me gusta más el café que el té — кофе нравится больше, чем чай. Me gustaría — хотелось бы: ¿te gusta viajar? — me gustaría."
+        }
+      ],
+      "words": [
+        "verb-gustar",
+        "verb-encantar",
+        "verb-odiar",
+        "conec-no-me-gusta-nada",
+        "conec-me-gustaria"
+      ]
+    },
+    {
       "id": "doler-pronombres",
       "group": "trato",
       "title": "me gusta, me duele, me queda",
@@ -2329,7 +2398,6 @@
       ],
       "words": [
         "salud-duele",
-        "verb-gustar",
         "ropa-quedar-bien",
         "verb-parecer",
         "verb-apetecer"
