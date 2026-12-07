@@ -1,5 +1,5 @@
 {
-  "version": 37,
+  "version": 38,
   "categories": {
     "verbos": "Глаголы",
     "familia": "Семья",
@@ -6794,6 +6794,13 @@
       "id": "verb-recordar",
       "es": "recordar",
       "ru": "помнить, вспоминать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-dudar",
+      "es": "dudar",
+      "ru": "сомневаться",
       "pos": "v",
       "cat": "verbos"
     },
