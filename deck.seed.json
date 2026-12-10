@@ -1,5 +1,5 @@
 {
-  "version": 41,
+  "version": 42,
   "categories": {
     "verbos": "Глаголы",
     "familia": "Семья",
@@ -28,6 +28,67 @@
     "ocio": "Досуг"
   },
   "lists": [
+    {
+      "id": "2026-12-10-gerundio-practica",
+      "title": "Estar + gerundio: práctica",
+      "date": "2026-12-10",
+      "words": [
+        "verb-hablar",
+        "rutina-comer",
+        "verb-vivir",
+        "verb-estudiar",
+        "verb-beber",
+        "verb-escribir",
+        "verb-trabajar",
+        "verb-aprender",
+        "verb-dormir",
+        "verb-leer",
+        "verb-hacer",
+        "verb-pedir",
+        "verb-preparar",
+        "comida-cena",
+        "verb-jugar",
+        "lugar-parque",
+        "verb-escuchar",
+        "verb-llorar",
+        "adje-triste",
+        "verb-ver",
+        "verb-explicar",
+        "trab-gramatica",
+        "trab-mensaje",
+        "trab-examen",
+        "verb-cocinar",
+        "trab-carta",
+        "verb-correr",
+        "casa-jardin",
+        "trab-hacer-deberes",
+        "comida-manzana",
+        "ocio-comic",
+        "trab-correo-electronico",
+        "ocio-futbol",
+        "casa-sofa",
+        "trab-ejercicio",
+        "verb-pedir-ayuda",
+        "tiempo-ultimamente",
+        "tiempo-estos-dias",
+        "verb-soler",
+        "verb-mejorar",
+        "verb-decir",
+        "verb-sentir",
+        "verb-mentir",
+        "rutina-vestir",
+        "verb-venir",
+        "verb-servir",
+        "verb-seguir",
+        "verb-reir",
+        "verb-morir",
+        "verb-oir",
+        "verb-caer",
+        "verb-traer",
+        "verb-huir",
+        "verb-sustituir"
+      ]
+    },
     {
       "id": "2026-12-10-estar-gerundio",
       "title": "Estar + gerundio: estoy leyendo",
@@ -4841,6 +4902,48 @@
       "cat": "trabajo"
     },
     {
+      "id": "trab-hacer-deberes",
+      "es": "hacer los deberes",
+      "ru": "делать уроки",
+      "pos": "phrase",
+      "cat": "trabajo"
+    },
+    {
+      "id": "trab-ejercicio",
+      "es": "el ejercicio",
+      "ru": "упражнение",
+      "pos": "n",
+      "cat": "trabajo"
+    },
+    {
+      "id": "trab-gramatica",
+      "es": "la gramática",
+      "ru": "грамматика",
+      "pos": "n",
+      "cat": "trabajo"
+    },
+    {
+      "id": "trab-mensaje",
+      "es": "el mensaje",
+      "ru": "сообщение",
+      "pos": "n",
+      "cat": "trabajo"
+    },
+    {
+      "id": "trab-carta",
+      "es": "la carta",
+      "ru": "письмо — бумажное",
+      "pos": "n",
+      "cat": "trabajo"
+    },
+    {
+      "id": "trab-correo-electronico",
+      "es": "el correo electrónico",
+      "ru": "электронная почта, имейл",
+      "pos": "n",
+      "cat": "trabajo"
+    },
+    {
       "id": "trab-aprobar",
       "es": "aprobar",
       "ru": "сдать экзамен",
@@ -7025,6 +7128,34 @@
       "cat": "verbos"
     },
     {
+      "id": "verb-morir",
+      "es": "morir",
+      "ru": "умирать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-reir",
+      "es": "reír",
+      "ru": "смеяться",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-caer",
+      "es": "caer",
+      "ru": "падать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-sustituir",
+      "es": "sustituir",
+      "ru": "заменять",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
       "id": "trab-norma",
       "es": "la norma",
       "ru": "норма, правило поведения",
@@ -7084,6 +7215,13 @@
       "id": "ocio-fiesta",
       "es": "la fiesta",
       "ru": "вечеринка, праздник",
+      "pos": "n",
+      "cat": "ocio"
+    },
+    {
+      "id": "ocio-comic",
+      "es": "el cómic",
+      "ru": "комикс",
       "pos": "n",
       "cat": "ocio"
     },

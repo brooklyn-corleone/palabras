@@ -1,5 +1,5 @@
 {
-  "version": 26,
+  "version": 27,
   "groups": {
     "start": "Первые шаги",
     "ser": "Быть и иметь",
@@ -990,25 +990,45 @@
         },
         {
           "kind": "list",
-          "title": "Неправильные",
+          "title": "Неправильные: e → i",
           "items": [
-            "leer — leyendo",
-            "oír — oyendo",
-            "construir — construyendo",
-            "ir — yendo",
-            "dormir — durmiendo",
             "pedir — pidiendo",
             "decir — diciendo",
             "seguir — siguiendo",
             "servir — sirviendo",
-            "divertirse — divirtiéndose",
+            "sentir — sintiendo",
+            "mentir — mintiendo",
+            "vestir — vistiendo",
             "venir — viniendo",
+            "reír — riendo",
+            "divertirse — divirtiéndose"
+          ]
+        },
+        {
+          "kind": "list",
+          "title": "Неправильные: o → u",
+          "items": [
+            "dormir — durmiendo",
+            "morir — muriendo",
             "poder — pudiendo"
           ]
         },
         {
+          "kind": "list",
+          "title": "Неправильные: i → y",
+          "items": [
+            "leer — leyendo",
+            "oír — oyendo",
+            "caer — cayendo",
+            "traer — trayendo",
+            "construir — construyendo",
+            "huir — huyendo",
+            "ir — yendo"
+          ]
+        },
+        {
           "kind": "text",
-          "body": "Между гласными i превращается в y: le-yendo, o-yendo, constru-yendo. У глаголов на -ir с изменчивым корнем меняется и герундий: o → u, e → i (sigue → siguiendo)."
+          "body": "i → y: между гласными i пишется как y — le-yendo, o-yendo, constru-yendo. e → i и o → u: у глаголов на -ir с изменчивым корнем меняется и герундий (sigue → siguiendo, duerme → durmiendo)."
         },
         {
           "kind": "text",
@@ -1230,7 +1250,8 @@
         "rutina-sales",
         "verb-poner",
         "verb-traer",
-        "verb-suponer"
+        "verb-suponer",
+        "verb-caer"
       ]
     },
     {
@@ -1399,7 +1420,7 @@
         },
         {
           "kind": "text",
-          "body": "querer — хотеть, empezar — начинать, poder — мочь, dormir — спать, mover — двигать, jugar — играть (u → ue, единственный такой). Так же: preferir — prefiero, sentir — siento, mentir — miento, volver — vuelvo, contar — cuento, recordar — recuerdo, soñar — sueño, pensar — pienso, entender — entiendo, perder — pierdo, divertirse — me divierto, costar — cuesta, almorzar — almuerzo, soler — suelo (suelo cenar a las nueve — обычно ужинаю в девять), sentirse — me siento, sentarse — me siento."
+          "body": "querer — хотеть, empezar — начинать, poder — мочь, dormir — спать, mover — двигать, jugar — играть (u → ue, единственный такой). Так же: preferir — prefiero, sentir — siento, mentir — miento, volver — vuelvo, contar — cuento, recordar — recuerdo, soñar — sueño, pensar — pienso, entender — entiendo, perder — pierdo, divertirse — me divierto, morir — muero, costar — cuesta, almorzar — almuerzo, soler — suelo (suelo cenar a las nueve — обычно ужинаю в девять), sentirse — me siento, sentarse — me siento."
         },
         {
           "kind": "text",
@@ -1433,7 +1454,8 @@
         "rutina-volver",
         "verb-recordar",
         "verb-perder",
-        "verb-divertirse"
+        "verb-divertirse",
+        "verb-morir"
       ]
     },
     {
@@ -1491,7 +1513,7 @@
         },
         {
           "kind": "text",
-          "body": "pedir — просить, заказывать, seguir — продолжать, следовать, elegir — выбирать. У seguir и elegir в yo ещё меняется написание: -guir → -go, -gir → -jo, чтобы звук остался тем же. Так же competir — compito. Так же servir — sirvo, sonreír — sonrío."
+          "body": "pedir — просить, заказывать, seguir — продолжать, следовать, elegir — выбирать. У seguir и elegir в yo ещё меняется написание: -guir → -go, -gir → -jo, чтобы звук остался тем же. Так же competir — compito. Так же servir — sirvo, reír — río, sonreír — sonrío."
         }
       ],
       "words": [
@@ -1499,7 +1521,8 @@
         "verb-elegir",
         "verb-competir",
         "verb-servir",
-        "verb-sonreir"
+        "verb-sonreir",
+        "verb-reir"
       ]
     },
     {
@@ -1614,7 +1637,7 @@
         },
         {
           "kind": "text",
-          "body": "huir — убегать, oler — нюхать, пахнуть, cocer — варить. Все глаголы на -uir вставляют y: construir — construyo, destruir — destruyo."
+          "body": "huir — убегать, oler — нюхать, пахнуть, cocer — варить. Все глаголы на -uir вставляют y: construir — construyo, destruir — destruyo, sustituir — sustituyo."
         },
         {
           "kind": "text",
@@ -1627,7 +1650,8 @@
         "verb-construir",
         "verb-destruir",
         "verb-oler",
-        "verb-cocer"
+        "verb-cocer",
+        "verb-sustituir"
       ]
     },
     {
