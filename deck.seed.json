@@ -1,5 +1,5 @@
 {
-  "version": 38,
+  "version": 39,
   "categories": {
     "verbos": "Глаголы",
     "familia": "Семья",
@@ -28,6 +28,23 @@
     "ocio": "Досуг"
   },
   "lists": [
+    {
+      "id": "2026-12-10-palabras",
+      "title": "Palabras: últimamente, suponer, soler",
+      "date": "2026-12-10",
+      "words": [
+        "tiempo-ultimamente",
+        "tiempo-estos-dias",
+        "verb-suponer",
+        "verb-soler",
+        "verb-mejorar",
+        "verb-pedir-ayuda",
+        "verb-preparar",
+        "verb-explicar",
+        "verb-llorar",
+        "verb-seguir"
+      ]
+    },
     {
       "id": "2026-12-07-gustar",
       "title": "El verbo gustar",
@@ -4175,7 +4192,7 @@
     {
       "id": "verb-seguir",
       "es": "seguir",
-      "ru": "продолжать, идти дальше",
+      "ru": "продолжать, следовать, соблюдать",
       "pos": "v",
       "cat": "verbos"
     },
@@ -6805,6 +6822,48 @@
       "cat": "verbos"
     },
     {
+      "id": "verb-suponer",
+      "es": "suponer",
+      "ru": "предполагать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-mejorar",
+      "es": "mejorar",
+      "ru": "улучшать, совершенствовать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-pedir-ayuda",
+      "es": "pedir ayuda",
+      "ru": "просить о помощи",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-preparar",
+      "es": "preparar",
+      "ru": "готовить, подготавливать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-explicar",
+      "es": "explicar",
+      "ru": "объяснять",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-llorar",
+      "es": "llorar",
+      "ru": "плакать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
       "id": "ocio-pelicula",
       "es": "la película",
       "ru": "фильм",
@@ -6913,6 +6972,20 @@
       "id": "tiempo-ultima-vez",
       "es": "la última vez",
       "ru": "в последний раз",
+      "pos": "phrase",
+      "cat": "tiempo"
+    },
+    {
+      "id": "tiempo-ultimamente",
+      "es": "últimamente",
+      "ru": "в последнее время",
+      "pos": "adv",
+      "cat": "tiempo"
+    },
+    {
+      "id": "tiempo-estos-dias",
+      "es": "estos días",
+      "ru": "в эти дни, сейчас",
       "pos": "phrase",
       "cat": "tiempo"
     },

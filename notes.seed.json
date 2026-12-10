@@ -1,5 +1,5 @@
 {
-  "version": 23,
+  "version": 24,
   "groups": {
     "start": "Первые шаги",
     "ser": "Быть и иметь",
@@ -1206,14 +1206,15 @@
         },
         {
           "kind": "text",
-          "body": "hacer — делать, poner — класть, ставить, salir — выходить, traer — приносить, caer — падать. Всё, кроме yo, спрягается как у правильных."
+          "body": "hacer — делать, poner — класть, ставить, salir — выходить, traer — приносить, caer — падать. Всё, кроме yo, спрягается как у правильных. С приставкой — так же: suponer (предполагать) — supongo, как poner."
         }
       ],
       "words": [
         "verb-hacer",
         "rutina-sales",
         "verb-poner",
-        "verb-traer"
+        "verb-traer",
+        "verb-suponer"
       ]
     },
     {
