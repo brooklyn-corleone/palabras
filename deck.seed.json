@@ -1,5 +1,5 @@
 {
-  "version": 39,
+  "version": 40,
   "categories": {
     "verbos": "Глаголы",
     "familia": "Семья",
@@ -28,6 +28,40 @@
     "ocio": "Досуг"
   },
   "lists": [
+    {
+      "id": "2026-12-10-gerundio",
+      "title": "Gerundio: -ando, -iendo",
+      "date": "2026-12-10",
+      "words": [
+        "rutina-lavar",
+        "verb-saltar",
+        "rutina-volver",
+        "verb-insistir",
+        "verb-vivir",
+        "verb-subir",
+        "verb-hacer",
+        "verb-ir",
+        "rutina-sales",
+        "verb-cocinar",
+        "verb-limpiar",
+        "verb-charlar",
+        "verb-hablar",
+        "verb-beber",
+        "rutina-comer",
+        "verb-viajar",
+        "verb-perder",
+        "verb-ganar",
+        "verb-escribir",
+        "verb-leer",
+        "verb-bajar",
+        "verb-dormir",
+        "verb-amar",
+        "verb-dar",
+        "verb-ver",
+        "verb-decir",
+        "verb-aprender"
+      ]
+    },
     {
       "id": "2026-12-10-palabras",
       "title": "Palabras: últimamente, suponer, soler",
@@ -6860,6 +6894,62 @@
       "id": "verb-llorar",
       "es": "llorar",
       "ru": "плакать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-saltar",
+      "es": "saltar",
+      "ru": "прыгать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-insistir",
+      "es": "insistir",
+      "ru": "настаивать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-subir",
+      "es": "subir",
+      "ru": "подниматься, идти наверх",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-bajar",
+      "es": "bajar",
+      "ru": "спускаться, идти вниз",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-perder",
+      "es": "perder",
+      "ru": "терять, проигрывать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-ganar",
+      "es": "ganar",
+      "ru": "выигрывать, зарабатывать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-amar",
+      "es": "amar",
+      "ru": "любить — глубоко, о человеке",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-charlar",
+      "es": "charlar",
+      "ru": "болтать, беседовать",
       "pos": "v",
       "cat": "verbos"
     },

@@ -1,5 +1,5 @@
 {
-  "version": 24,
+  "version": 25,
   "groups": {
     "start": "Первые шаги",
     "ser": "Быть и иметь",
@@ -992,12 +992,19 @@
             "ir — yendo",
             "dormir — durmiendo",
             "pedir — pidiendo",
-            "decir — diciendo"
+            "decir — diciendo",
+            "venir — viniendo",
+            "poder — pudiendo"
           ]
         },
         {
           "kind": "text",
           "body": "Между гласными i превращается в y: le-yendo, o-yendo. У глаголов на -ir с изменчивым корнем меняется и герундий: o → u, e → i."
+        },
+        {
+          "kind": "text",
+          "title": "Короткие — обычные",
+          "body": "ser — siendo, ver — viendo, dar — dando: короткий глагол ещё не значит неправильный. Особый из них только ir — yendo."
         },
         {
           "kind": "text",
@@ -1383,7 +1390,7 @@
         },
         {
           "kind": "text",
-          "body": "querer — хотеть, empezar — начинать, poder — мочь, dormir — спать, mover — двигать, jugar — играть (u → ue, единственный такой). Так же: preferir — prefiero, sentir — siento, mentir — miento, volver — vuelvo, contar — cuento, recordar — recuerdo, soñar — sueño, pensar — pienso, entender — entiendo, costar — cuesta, almorzar — almuerzo, soler — suelo (suelo cenar a las nueve — обычно ужинаю в девять), sentirse — me siento, sentarse — me siento."
+          "body": "querer — хотеть, empezar — начинать, poder — мочь, dormir — спать, mover — двигать, jugar — играть (u → ue, единственный такой). Так же: preferir — prefiero, sentir — siento, mentir — miento, volver — vuelvo, contar — cuento, recordar — recuerdo, soñar — sueño, pensar — pienso, entender — entiendo, perder — pierdo, costar — cuesta, almorzar — almuerzo, soler — suelo (suelo cenar a las nueve — обычно ужинаю в девять), sentirse — me siento, sentarse — me siento."
         },
         {
           "kind": "text",
@@ -1415,7 +1422,8 @@
         "verb-contar",
         "verb-sonar",
         "rutina-volver",
-        "verb-recordar"
+        "verb-recordar",
+        "verb-perder"
       ]
     },
     {
