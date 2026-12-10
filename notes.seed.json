@@ -1,5 +1,5 @@
 {
-  "version": 25,
+  "version": 26,
   "groups": {
     "start": "Первые шаги",
     "ser": "Быть и иметь",
@@ -924,6 +924,11 @@
           "body": "Испанский различает «вообще» и «прямо сейчас». Trabajo en casa — работаю дома (обычно). Estoy trabajando — работаю (в эту минуту). Спрягается estar, герундий не меняется."
         },
         {
+          "kind": "text",
+          "title": "Ловушка",
+          "body": "estás, está, estáis, están — со знаком ударения. esta без него — «эта»: esta casa."
+        },
+        {
           "kind": "table",
           "head": [
             "",
@@ -989,17 +994,21 @@
           "items": [
             "leer — leyendo",
             "oír — oyendo",
+            "construir — construyendo",
             "ir — yendo",
             "dormir — durmiendo",
             "pedir — pidiendo",
             "decir — diciendo",
+            "seguir — siguiendo",
+            "servir — sirviendo",
+            "divertirse — divirtiéndose",
             "venir — viniendo",
             "poder — pudiendo"
           ]
         },
         {
           "kind": "text",
-          "body": "Между гласными i превращается в y: le-yendo, o-yendo. У глаголов на -ir с изменчивым корнем меняется и герундий: o → u, e → i."
+          "body": "Между гласными i превращается в y: le-yendo, o-yendo, constru-yendo. У глаголов на -ir с изменчивым корнем меняется и герундий: o → u, e → i (sigue → siguiendo)."
         },
         {
           "kind": "text",
@@ -1390,7 +1399,7 @@
         },
         {
           "kind": "text",
-          "body": "querer — хотеть, empezar — начинать, poder — мочь, dormir — спать, mover — двигать, jugar — играть (u → ue, единственный такой). Так же: preferir — prefiero, sentir — siento, mentir — miento, volver — vuelvo, contar — cuento, recordar — recuerdo, soñar — sueño, pensar — pienso, entender — entiendo, perder — pierdo, costar — cuesta, almorzar — almuerzo, soler — suelo (suelo cenar a las nueve — обычно ужинаю в девять), sentirse — me siento, sentarse — me siento."
+          "body": "querer — хотеть, empezar — начинать, poder — мочь, dormir — спать, mover — двигать, jugar — играть (u → ue, единственный такой). Так же: preferir — prefiero, sentir — siento, mentir — miento, volver — vuelvo, contar — cuento, recordar — recuerdo, soñar — sueño, pensar — pienso, entender — entiendo, perder — pierdo, divertirse — me divierto, costar — cuesta, almorzar — almuerzo, soler — suelo (suelo cenar a las nueve — обычно ужинаю в девять), sentirse — me siento, sentarse — me siento."
         },
         {
           "kind": "text",
@@ -1423,7 +1432,8 @@
         "verb-sonar",
         "rutina-volver",
         "verb-recordar",
-        "verb-perder"
+        "verb-perder",
+        "verb-divertirse"
       ]
     },
     {
@@ -1481,13 +1491,15 @@
         },
         {
           "kind": "text",
-          "body": "pedir — просить, заказывать, seguir — продолжать, следовать, elegir — выбирать. У seguir и elegir в yo ещё меняется написание: -guir → -go, -gir → -jo, чтобы звук остался тем же. Так же competir — compito."
+          "body": "pedir — просить, заказывать, seguir — продолжать, следовать, elegir — выбирать. У seguir и elegir в yo ещё меняется написание: -guir → -go, -gir → -jo, чтобы звук остался тем же. Так же competir — compito. Так же servir — sirvo, sonreír — sonrío."
         }
       ],
       "words": [
         "verb-pedir",
         "verb-elegir",
-        "verb-competir"
+        "verb-competir",
+        "verb-servir",
+        "verb-sonreir"
       ]
     },
     {

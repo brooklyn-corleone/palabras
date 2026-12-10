@@ -1,5 +1,5 @@
 {
-  "version": 40,
+  "version": 41,
   "categories": {
     "verbos": "Глаголы",
     "familia": "Семья",
@@ -28,6 +28,35 @@
     "ocio": "Досуг"
   },
   "lists": [
+    {
+      "id": "2026-12-10-estar-gerundio",
+      "title": "Estar + gerundio: estoy leyendo",
+      "date": "2026-12-10",
+      "words": [
+        "trab-libro",
+        "adje-interesante",
+        "tiempo-ahora",
+        "verb-divertirse",
+        "ocio-fiesta",
+        "verb-pedir",
+        "verb-ir",
+        "trab-trabajo",
+        "tiempo-en-este-momento",
+        "verb-decir-verdad",
+        "verb-construir",
+        "casa-edificio",
+        "tiempo-actualmente",
+        "rest-camarero",
+        "verb-servir",
+        "rest-primer-plato",
+        "verb-hablar-bajo",
+        "familia-bebe",
+        "verb-dormir",
+        "verb-sonreir",
+        "verb-seguir",
+        "trab-norma"
+      ]
+    },
     {
       "id": "2026-12-10-gerundio",
       "title": "Gerundio: -ando, -iendo",
@@ -4644,6 +4673,20 @@
       "cat": "tiempo"
     },
     {
+      "id": "tiempo-en-este-momento",
+      "es": "en este momento",
+      "ru": "в этот момент",
+      "pos": "phrase",
+      "cat": "tiempo"
+    },
+    {
+      "id": "tiempo-actualmente",
+      "es": "actualmente",
+      "ru": "в настоящее время — не «актуально»",
+      "pos": "adv",
+      "cat": "tiempo"
+    },
+    {
       "id": "tiempo-a-tiempo",
       "es": "a tiempo",
       "ru": "вовремя",
@@ -6954,6 +6997,41 @@
       "cat": "verbos"
     },
     {
+      "id": "verb-divertirse",
+      "es": "divertirse",
+      "ru": "веселиться, развлекаться",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-servir",
+      "es": "servir",
+      "ru": "подавать, обслуживать; служить",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-sonreir",
+      "es": "sonreír",
+      "ru": "улыбаться",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-hablar-bajo",
+      "es": "hablar más bajo",
+      "ru": "говорить тише",
+      "pos": "phrase",
+      "cat": "verbos"
+    },
+    {
+      "id": "trab-norma",
+      "es": "la norma",
+      "ru": "норма, правило поведения",
+      "pos": "n",
+      "cat": "trabajo"
+    },
+    {
       "id": "ocio-pelicula",
       "es": "la película",
       "ru": "фильм",
@@ -7000,6 +7078,13 @@
       "es": "salir con amigos",
       "ru": "гулять с друзьями, выходить куда-то",
       "pos": "phrase",
+      "cat": "ocio"
+    },
+    {
+      "id": "ocio-fiesta",
+      "es": "la fiesta",
+      "ru": "вечеринка, праздник",
+      "pos": "n",
       "cat": "ocio"
     },
     {
