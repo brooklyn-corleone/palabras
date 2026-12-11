@@ -697,6 +697,54 @@ test('pairMixup узнаёт вторую половину пары в отве�
   assert.equal(srs.pairMixup(door, '', 'es'), null);
 });
 
+async function oppositeDeck(n, version) {
+  resetDeck();
+  const pairs = [];
+  const words = [];
+  for (let i = 0; i < n; i++) {
+    const a = makeWord('sí' + i, 'да' + i);
+    const b = makeWord('no' + i, 'нет' + i);
+    words.push(a, b);
+    pairs.push({ id: 'opp' + i, kind: 'opposite', words: [a.id, b.id] });
+  }
+  globalThis.fetch = async () => ({ ok: true, json: async () => ({ version, words: [], pairs }) });
+  await mergeSeed();
+  return { words, pairs };
+}
+
+test('противоположности: только знакомые слова, каждое слово в пачке один раз', async () => {
+  const { words, pairs } = await oppositeDeck(4, 103);
+  srs.buildQueue({ source: 'random', size: 0, modes: new Set() });
+  assert.equal(srs.pickOpposites(), null, 'из новых слов разминки нет');
+
+  for (const w of words) srs.grade(w.id + '|es', 'flip', true);
+  // levantarse-случай: первое слово стоит ещё и в паре со вторым словом третьей пары
+  state.pairs.push({ id: 'extra', kind: 'opposite', words: [words[0].id, words[5].id] });
+  for (let i = 0; i < 20; i++) {
+    const pack = srs.pickOpposites();
+    assert.ok(pack && pack.length >= 3 && pack.length <= srs.OPPOSITE_PAIRS);
+    const shown = pack.flatMap((p) => [p.es, p.ru]);
+    assert.equal(new Set(shown).size, shown.length, 'слово не повторяется в пачке');
+  }
+  state.pairs = pairs;
+  srs.setSession({});
+});
+
+test('занятие «Пары слов»: только слова из пар, вторая половина идёт следом', async () => {
+  const { words } = await oppositeDeck(3, 104);
+  makeWord('la mesa', 'стол'); // не в паре — в занятие не попадёт
+  srs.buildQueue({ source: 'pairs', size: 0, modes: new Set(['type']) });
+  const ids = [];
+  let key;
+  while ((key = srs.nextKey())) ids.push(key.split('|')[0]);
+  assert.equal(ids.length, words.length, 'по карточке на слово пары, чужих нет');
+  for (let i = 0; i < ids.length; i += 2) {
+    const pair = state.pairs.find((p) => p.words.includes(ids[i]));
+    assert.ok(pair.words.includes(ids[i + 1]), 'вторая половина пары — сразу следом');
+  }
+  srs.setSession({});
+});
+
 test('pullForward поднимает карточку из очереди, но не добавляет чужую', () => {
   resetDeck();
   for (let i = 0; i < 5; i++) makeWord('palabra' + i, 'слово' + i);

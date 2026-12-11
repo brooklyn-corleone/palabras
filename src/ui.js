@@ -75,7 +75,7 @@ const MISSES_KEPT = 10;
 // Настройки живут только в памяти: занятие — это «что учу прямо сейчас»,
 // после перезагрузки логично начинать с обычного повторения.
 const session = {
-  source: 'due', // 'due' — что созрело, 'random' — вся колода, 'picked' — выбранные, 'hard', 'list'
+  source: 'due', // 'due' — что созрело, 'random' — вся колода, 'picked' — выбранные, 'hard', 'list', 'pairs'
   cats: new Set(), // коды тем; пусто — все темы
   // Потолок занятия по словам. Не «сколько наберётся»: на свежей колоде созревают разом
   // все карточки — на двухстах сорока словах это четыреста восемьдесят штук в одном
@@ -514,9 +514,27 @@ function sourceOptions() {
         : 'Пока нет — сюда попадут слова с ошибками в ' + srs.LEECH + ' разных днях',
       disabled: !hard,
     },
+    pairsOption(),
     { value: 'random', title: 'Вся колода вперемешку', sub: 'Любые слова, без оглядки на сроки повторения' },
   );
   return options;
+}
+
+// «Пары слов» — противоположности и похожие подряд, abrir — и сразу cerrar
+// (pairsTogether в srs.js), с разминкой «Противоположности» в начале.
+function pairsOption() {
+  const pairs = state.pairs || [];
+  const opposite = pairs.filter((p) => p.kind === 'opposite').length;
+  const similar = pairs.length - opposite;
+  return {
+    value: 'pairs',
+    title: 'Пары слов',
+    sub: pairs.length
+      ? opposite + ' ' + plural(opposite, 'противоположность', 'противоположности', 'противоположностей') +
+        ' и ' + similar + ' ' + plural(similar, 'похожая', 'похожих', 'похожих') + ', парами подряд'
+      : 'Пар в колоде пока нет',
+    disabled: !pairs.length,
+  };
 }
 
 function pickSource(value) {
@@ -820,11 +838,27 @@ function prepareSession() {
   }
   if (onlyMatch) return;
 
-  // В обычном занятии разминка приходит сама, если карточек хватает.
-  if (!matchPacks.length && session.source === 'due' && !session.modes.size) {
-    const warmup = srs.pickMatchWords();
-    if (warmup) matchPacks.push(warmup);
+  // В обычном занятии разминка приходит сама, если карточек хватает. Одна на занятие:
+  // «Пары» (слово — перевод) или «Противоположности» (abrir — cerrar), когда есть обе —
+  // через раз, случайно: две разминки подряд отнимали бы начало занятия у карточек.
+  // В занятии «Пары слов» — всегда «Противоположности»: ради этих связок его и собрали.
+  if (!matchPacks.length && !session.modes.size && (session.source === 'due' || session.source === 'pairs')) {
+    const opposites = srs.pickOpposites();
+    const words = session.source === 'due' ? srs.pickMatchWords() : null;
+    if (opposites && (!words || session.source === 'pairs' || Math.random() < 0.5)) {
+      matchPacks.push(oppositePack(opposites));
+    } else if (words) {
+      matchPacks.push(words);
+    }
   }
+}
+
+// Пачка «Противоположностей» — тот же массив, что пачка «Пар», с пометкой: её нужно
+// рисовать с другим заголовком и без записи промахов в прогресс (см. renderMatchPack).
+// Пометка на самом массиве переживает shift/unshift очереди пачек и паузу занятия.
+function oppositePack(items) {
+  items.opposite = true;
+  return items;
 }
 
 // ---------------------------------------------------------------------------
@@ -1169,6 +1203,26 @@ function renderMatchPack(words) {
   screen = 'match';
   currentPack = words;
   setFocus(true);
+  if (words.opposite) {
+    replace(
+      stage,
+      renderMatch({
+        words,
+        title: 'Разминка · противоположности',
+        rightLang: 'es',
+        // Промах не пишем никуда: id здесь — пара, а не слово, и спутанная связка
+        // не говорит, какое из двух слов забыто. Разминка, а не проверка.
+        onMiss: () => {},
+        onDone: () => {
+          renderRail();
+          nextCard();
+        },
+      }),
+    );
+    renderRail();
+    renderGoal();
+    return;
+  }
   replace(
     stage,
     renderMatch({
