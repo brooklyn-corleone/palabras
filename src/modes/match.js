@@ -15,7 +15,9 @@ function shuffle(a) {
   return a;
 }
 
-export function render({ words, onMiss, onDone }) {
+// title и rightLang — для разминки «Противоположности»: там обе колонки испанские
+// (abrir ↔ cerrar), и правую VoiceOver тоже должен читать испанским голосом.
+export function render({ words, onMiss, onDone, title = 'Разминка · соедини пары', rightLang = null }) {
   const root = el('div', { class: 'mode' });
 
   // Колонки перемешиваются независимо, иначе пары окажутся друг напротив друга.
@@ -44,7 +46,7 @@ export function render({ words, onMiss, onDone }) {
     const btn = el(
       'button',
       // Слева испанский: VoiceOver должен читать его испанским голосом.
-      { class: 'pair', lang: side === 'left' ? 'es' : null, dataset: { id: item.id, side }, text: item.text },
+      { class: 'pair', lang: side === 'left' ? 'es' : rightLang, dataset: { id: item.id, side }, text: item.text },
     );
     btn.addEventListener('click', () => {
       if (locked || solved.has(item.id)) return;
@@ -93,7 +95,7 @@ export function render({ words, onMiss, onDone }) {
 
   replace(
     root,
-    el('div', { class: 'dir' }, el('span', { text: 'Разминка · соедини пары' })),
+    el('div', { class: 'dir' }, el('span', { text: title })),
     el(
       'div',
       { class: 'match' },

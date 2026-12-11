@@ -221,6 +221,40 @@ export function pickMatchWords() {
   return ids.length >= MATCH_PAIRS ? shuffle(ids) : null;
 }
 
+// Разминка «Противоположности»: та же сетка, что у «Пар», но обе колонки испанские —
+// слева abrir, справа cerrar. Проверяет связку, которую показало знакомство.
+// Только пары, где оба слова уже знакомы (не новые), и каждое слово в пачке один раз:
+// levantarse стоит и в паре с sentarse, и в паре с acostarse, и вместе они дали бы
+// два верных ответа на одну кнопку. Сначала пары, задевающие слова этого занятия.
+// Возвращает элементы в форме слов «Пар» ({ id, es, ru }, где ru — второе испанское
+// слово), чтобы режим match рисовал их без переделки; null, если пар меньше трёх.
+export const OPPOSITE_PAIRS = 5;
+const OPPOSITE_MIN = 3;
+
+export function pickOpposites() {
+  const inQueue = new Set(queue.map((key) => parseKey(key).wordId));
+  const live = (id) => {
+    const w = wordById(id);
+    return w && !w.deleted && w.es && !isNewWord(id) ? w : null;
+  };
+  const candidates = shuffle(
+    (state.pairs || []).filter((p) => p.kind === 'opposite' && p.words.every(live)),
+  ).sort((a, b) => Number(b.words.some((id) => inQueue.has(id))) - Number(a.words.some((id) => inQueue.has(id))));
+
+  const used = new Set();
+  const out = [];
+  for (const p of candidates) {
+    if (out.length >= OPPOSITE_PAIRS) break;
+    if (p.words.some((id) => used.has(id))) continue;
+    p.words.forEach((id) => used.add(id));
+    // Какое слово слева — случайно: иначе «положительное» всегда было бы слева,
+    // и вторую колонку можно было бы угадывать по виду.
+    const [a, b] = Math.random() < 0.5 ? p.words : [p.words[1], p.words[0]];
+    out.push({ id: p.id, es: wordById(a).es, ru: wordById(b).es });
+  }
+  return out.length >= OPPOSITE_MIN ? out : null;
+}
+
 // ---------------------------------------------------------------------------
 // очередь сессии
 // ---------------------------------------------------------------------------
@@ -414,6 +448,36 @@ function limitByWords(keys, size) {
   return keys.filter((key) => allowed.has(parseKey(key).wordId));
 }
 
+// Ставит карточки второго слова пары сразу за карточками первого. Порядок пар —
+// по первому появлению в уже перемешанной очереди. Слово из двух пар (levantarse)
+// тянет за собой обе.
+function pairsTogether(keys) {
+  const partners = new Map();
+  for (const p of state.pairs || []) {
+    const [a, b] = p.words;
+    if (!partners.has(a)) partners.set(a, []);
+    if (!partners.has(b)) partners.set(b, []);
+    partners.get(a).push(b);
+    partners.get(b).push(a);
+  }
+  const byWord = new Map();
+  for (const key of keys) {
+    const id = parseKey(key).wordId;
+    if (!byWord.has(id)) byWord.set(id, []);
+    byWord.get(id).push(key);
+  }
+  const out = [];
+  const placed = new Set();
+  const place = (id) => {
+    if (placed.has(id) || !byWord.has(id)) return;
+    placed.add(id);
+    out.push(...byWord.get(id));
+    for (const other of partners.get(id) || []) place(other);
+  };
+  for (const key of keys) place(parseKey(key).wordId);
+  return out;
+}
+
 export function buildQueue(options) {
   if (options) session = options;
   const source = session.source || 'due';
@@ -434,6 +498,10 @@ export function buildQueue(options) {
     // Выученное слово из списка всегда можно отметить руками и прогнать «Выбранными».
     const list = new Set(session.list || []);
     out = out.filter((key) => list.has(parseKey(key).wordId) && !state.cards[key].arch);
+  } else if (source === 'pairs') {
+    // Слова из пар (противоположности и похожие), без выученных — как список к уроку.
+    const inPairs = new Set((state.pairs || []).flatMap((p) => p.words));
+    out = out.filter((key) => inPairs.has(parseKey(key).wordId) && !state.cards[key].arch);
   } else if (source === 'hard') {
     // Трудные — независимо от срока: их и выбирают, чтобы прогнать вне очереди.
     const hard = hardWordIds();
@@ -467,7 +535,9 @@ export function buildQueue(options) {
   // Дневной лимит новых — только для обычного повторения. Случайные, выбранные
   // и трудные заказаны руками, и урезать заказ было бы самоуправством.
   if (source === 'due') out = limitNew(out, newLeftToday());
-  queue = spreadCats(limitByWords(out, session.size));
+  // Пары идут подряд: abrir — и сразу cerrar. spreadCats их не разводит — у пары
+  // почти всегда одна тема, и разведение ровно это и разрушило бы.
+  queue = source === 'pairs' ? limitByWords(pairsTogether(out), session.size) : spreadCats(limitByWords(out, session.size));
 
   // Выученные подмешиваем только в обычное занятие: если слова выбраны руками
   // или заказано «двадцать случайных», подмешивать к ним чужое было бы самоуправством.
