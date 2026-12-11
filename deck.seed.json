@@ -1,5 +1,5 @@
 {
-  "version": 42,
+  "version": 43,
   "categories": {
     "verbos": "Глаголы",
     "familia": "Семья",
@@ -5399,6 +5399,13 @@
       "cat": "lugar"
     },
     {
+      "id": "lugar-puerto",
+      "es": "el puerto",
+      "ru": "порт",
+      "pos": "n",
+      "cat": "lugar"
+    },
+    {
       "id": "familia-vecino",
       "es": "el vecino",
       "ru": "сосед",
@@ -7156,6 +7163,139 @@
       "cat": "verbos"
     },
     {
+      "id": "verb-abrir",
+      "es": "abrir",
+      "ru": "открывать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-cerrar",
+      "es": "cerrar",
+      "ru": "закрывать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-vender",
+      "es": "vender",
+      "ru": "продавать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-recibir",
+      "es": "recibir",
+      "ru": "получать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-entrar",
+      "es": "entrar",
+      "ru": "входить",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-encender",
+      "es": "encender",
+      "ru": "включать, зажигать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-responder",
+      "es": "responder",
+      "ru": "отвечать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-olvidar",
+      "es": "olvidar",
+      "ru": "забывать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-quitar",
+      "es": "quitar",
+      "ru": "убирать, снимать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-buscar",
+      "es": "buscar",
+      "ru": "искать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-encontrar",
+      "es": "encontrar",
+      "ru": "находить",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-empujar",
+      "es": "empujar",
+      "ru": "толкать — «от себя» на двери",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-tirar",
+      "es": "tirar",
+      "ru": "тянуть — «на себя» на двери; выбрасывать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-cobrar",
+      "es": "cobrar",
+      "ru": "брать деньги, получать зарплату",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-meter",
+      "es": "meter",
+      "ru": "класть внутрь, засовывать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-sacar",
+      "es": "sacar",
+      "ru": "доставать, вынимать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-suspender",
+      "es": "suspender",
+      "ru": "провалить экзамен",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-callarse",
+      "es": "callarse",
+      "ru": "замолчать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-llevar",
+      "es": "llevar",
+      "ru": "нести, уносить; носить одежду",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
       "id": "trab-norma",
       "es": "la norma",
       "ru": "норма, правило поведения",
@@ -7275,6 +7415,76 @@
       "cat": "adjetivos"
     },
     {
+      "id": "adje-caliente",
+      "es": "caliente",
+      "ru": "горячий",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-vacio",
+      "es": "vacío",
+      "ru": "пустой",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-corto",
+      "es": "corto",
+      "ru": "короткий",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-ancho",
+      "es": "ancho",
+      "ru": "широкий",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-debil",
+      "es": "débil",
+      "ru": "слабый",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-gordo",
+      "es": "gordo",
+      "ru": "толстый",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-delgado",
+      "es": "delgado",
+      "ru": "худой, стройный",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-abierto",
+      "es": "abierto",
+      "ru": "открытый",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-cerrado",
+      "es": "cerrado",
+      "ru": "закрытый",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-oscuro",
+      "es": "oscuro",
+      "ru": "тёмный",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
       "id": "salud-sentirse-mal",
       "es": "sentirse mal",
       "ru": "плохо себя чувствовать",
@@ -7329,6 +7539,728 @@
       "ru": "мне это трудно даётся",
       "pos": "phrase",
       "cat": "conectores"
+    }
+  ],
+  "pairs": [
+    {
+      "id": "opp-abrir-cerrar",
+      "kind": "opposite",
+      "words": [
+        "verb-abrir",
+        "verb-cerrar"
+      ]
+    },
+    {
+      "id": "opp-levantarse-sentarse",
+      "kind": "opposite",
+      "words": [
+        "rutina-levantarse",
+        "verb-sentarse"
+      ]
+    },
+    {
+      "id": "opp-levantarse-acostarse",
+      "kind": "opposite",
+      "words": [
+        "rutina-levantarse",
+        "rutina-acostarse"
+      ]
+    },
+    {
+      "id": "opp-empezar-terminar",
+      "kind": "opposite",
+      "words": [
+        "verb-empezar",
+        "verb-terminar"
+      ]
+    },
+    {
+      "id": "opp-comprar-vender",
+      "kind": "opposite",
+      "words": [
+        "verb-comprar",
+        "verb-vender"
+      ]
+    },
+    {
+      "id": "opp-dar-recibir",
+      "kind": "opposite",
+      "words": [
+        "verb-dar",
+        "verb-recibir"
+      ]
+    },
+    {
+      "id": "opp-ir-venir",
+      "kind": "opposite",
+      "words": [
+        "verb-ir",
+        "verb-venir"
+      ]
+    },
+    {
+      "id": "opp-entrar-sales",
+      "kind": "opposite",
+      "words": [
+        "verb-entrar",
+        "rutina-sales"
+      ]
+    },
+    {
+      "id": "opp-llegar-irse",
+      "kind": "opposite",
+      "words": [
+        "verb-llegar",
+        "verb-irse"
+      ]
+    },
+    {
+      "id": "opp-subir-bajar",
+      "kind": "opposite",
+      "words": [
+        "verb-subir",
+        "verb-bajar"
+      ]
+    },
+    {
+      "id": "opp-ganar-perder",
+      "kind": "opposite",
+      "words": [
+        "verb-ganar",
+        "verb-perder"
+      ]
+    },
+    {
+      "id": "opp-encender-apagar",
+      "kind": "opposite",
+      "words": [
+        "verb-encender",
+        "verb-apagar"
+      ]
+    },
+    {
+      "id": "opp-reir-llorar",
+      "kind": "opposite",
+      "words": [
+        "verb-reir",
+        "verb-llorar"
+      ]
+    },
+    {
+      "id": "opp-preguntar-responder",
+      "kind": "opposite",
+      "words": [
+        "verb-preguntar",
+        "verb-responder"
+      ]
+    },
+    {
+      "id": "opp-amar-odiar",
+      "kind": "opposite",
+      "words": [
+        "verb-amar",
+        "verb-odiar"
+      ]
+    },
+    {
+      "id": "opp-vivir-morir",
+      "kind": "opposite",
+      "words": [
+        "verb-vivir",
+        "verb-morir"
+      ]
+    },
+    {
+      "id": "opp-construir-destruir",
+      "kind": "opposite",
+      "words": [
+        "verb-construir",
+        "verb-destruir"
+      ]
+    },
+    {
+      "id": "opp-recordar-olvidar",
+      "kind": "opposite",
+      "words": [
+        "verb-recordar",
+        "verb-olvidar"
+      ]
+    },
+    {
+      "id": "opp-ensenar-aprender",
+      "kind": "opposite",
+      "words": [
+        "verbos-ensenar",
+        "verb-aprender"
+      ]
+    },
+    {
+      "id": "opp-trabajar-descansar",
+      "kind": "opposite",
+      "words": [
+        "verb-trabajar",
+        "salud-descansar"
+      ]
+    },
+    {
+      "id": "opp-poner-quitar",
+      "kind": "opposite",
+      "words": [
+        "verb-poner",
+        "verb-quitar"
+      ]
+    },
+    {
+      "id": "opp-buscar-encontrar",
+      "kind": "opposite",
+      "words": [
+        "verb-buscar",
+        "verb-encontrar"
+      ]
+    },
+    {
+      "id": "opp-empujar-tirar",
+      "kind": "opposite",
+      "words": [
+        "verb-empujar",
+        "verb-tirar"
+      ]
+    },
+    {
+      "id": "opp-pagar-cobrar",
+      "kind": "opposite",
+      "words": [
+        "verb-pagar",
+        "verb-cobrar"
+      ]
+    },
+    {
+      "id": "opp-meter-sacar",
+      "kind": "opposite",
+      "words": [
+        "verb-meter",
+        "verb-sacar"
+      ]
+    },
+    {
+      "id": "opp-aprobar-suspender",
+      "kind": "opposite",
+      "words": [
+        "trab-aprobar",
+        "verb-suspender"
+      ]
+    },
+    {
+      "id": "opp-hablar-callarse",
+      "kind": "opposite",
+      "words": [
+        "verb-hablar",
+        "verb-callarse"
+      ]
+    },
+    {
+      "id": "opp-decir-verdad-mentir",
+      "kind": "opposite",
+      "words": [
+        "verb-decir-verdad",
+        "verb-mentir"
+      ]
+    },
+    {
+      "id": "opp-llevar-traer",
+      "kind": "opposite",
+      "words": [
+        "verb-llevar",
+        "verb-traer"
+      ]
+    },
+    {
+      "id": "opp-grande-pequena",
+      "kind": "opposite",
+      "words": [
+        "desc-grande",
+        "desc-pequena"
+      ]
+    },
+    {
+      "id": "opp-nuevo-viejo",
+      "kind": "opposite",
+      "words": [
+        "adje-nuevo",
+        "adje-viejo"
+      ]
+    },
+    {
+      "id": "opp-bueno-malo",
+      "kind": "opposite",
+      "words": [
+        "adje-bueno",
+        "adje-malo"
+      ]
+    },
+    {
+      "id": "opp-mejor-peor",
+      "kind": "opposite",
+      "words": [
+        "adje-mejor",
+        "adje-peor"
+      ]
+    },
+    {
+      "id": "opp-alegre-triste",
+      "kind": "opposite",
+      "words": [
+        "adje-alegre",
+        "adje-triste"
+      ]
+    },
+    {
+      "id": "opp-alto-bajo",
+      "kind": "opposite",
+      "words": [
+        "adje-alto",
+        "adje-bajo"
+      ]
+    },
+    {
+      "id": "opp-caro-barato",
+      "kind": "opposite",
+      "words": [
+        "adje-caro",
+        "adje-barato"
+      ]
+    },
+    {
+      "id": "opp-limpio-sucio",
+      "kind": "opposite",
+      "words": [
+        "adje-limpio",
+        "adje-sucio"
+      ]
+    },
+    {
+      "id": "opp-rapido-lento",
+      "kind": "opposite",
+      "words": [
+        "adje-rapido",
+        "adje-lento"
+      ]
+    },
+    {
+      "id": "opp-facil-dificil",
+      "kind": "opposite",
+      "words": [
+        "adje-facil",
+        "adje-dificil"
+      ]
+    },
+    {
+      "id": "opp-comodo-incomodo",
+      "kind": "opposite",
+      "words": [
+        "adje-comodo",
+        "adje-incomodo"
+      ]
+    },
+    {
+      "id": "opp-tranquilo-ruidosa",
+      "kind": "opposite",
+      "words": [
+        "desc-tranquilo",
+        "desc-ruidosa"
+      ]
+    },
+    {
+      "id": "opp-frio-caliente",
+      "kind": "opposite",
+      "words": [
+        "desc-frio",
+        "adje-caliente"
+      ]
+    },
+    {
+      "id": "opp-lleno-vacio",
+      "kind": "opposite",
+      "words": [
+        "adje-lleno",
+        "adje-vacio"
+      ]
+    },
+    {
+      "id": "opp-largo-corto",
+      "kind": "opposite",
+      "words": [
+        "adje-largo",
+        "adje-corto"
+      ]
+    },
+    {
+      "id": "opp-ancho-estrecho",
+      "kind": "opposite",
+      "words": [
+        "adje-ancho",
+        "adje-estrecho"
+      ]
+    },
+    {
+      "id": "opp-fuerte-debil",
+      "kind": "opposite",
+      "words": [
+        "adje-fuerte",
+        "adje-debil"
+      ]
+    },
+    {
+      "id": "opp-gordo-delgado",
+      "kind": "opposite",
+      "words": [
+        "adje-gordo",
+        "adje-delgado"
+      ]
+    },
+    {
+      "id": "opp-abierto-cerrado",
+      "kind": "opposite",
+      "words": [
+        "adje-abierto",
+        "adje-cerrado"
+      ]
+    },
+    {
+      "id": "opp-luminosa-oscuro",
+      "kind": "opposite",
+      "words": [
+        "desc-luminosa",
+        "adje-oscuro"
+      ]
+    },
+    {
+      "id": "opp-bonito-fea",
+      "kind": "opposite",
+      "words": [
+        "desc-bonito",
+        "desc-fea"
+      ]
+    },
+    {
+      "id": "opp-soltero-casado",
+      "kind": "opposite",
+      "words": [
+        "pres-soltero",
+        "pres-casado"
+      ]
+    },
+    {
+      "id": "opp-interior-exterior",
+      "kind": "opposite",
+      "words": [
+        "desc-interior",
+        "desc-exterior"
+      ]
+    },
+    {
+      "id": "opp-moderna-antiguo",
+      "kind": "opposite",
+      "words": [
+        "desc-moderna",
+        "desc-antiguo"
+      ]
+    },
+    {
+      "id": "opp-cerca-lejos",
+      "kind": "opposite",
+      "words": [
+        "lugar-cerca",
+        "lugar-lejos"
+      ]
+    },
+    {
+      "id": "opp-aqui-alli",
+      "kind": "opposite",
+      "words": [
+        "lugar-aqui",
+        "lugar-alli"
+      ]
+    },
+    {
+      "id": "opp-dentro-fuera",
+      "kind": "opposite",
+      "words": [
+        "lugar-dentro",
+        "lugar-fuera"
+      ]
+    },
+    {
+      "id": "opp-arriba-abajo",
+      "kind": "opposite",
+      "words": [
+        "lugar-arriba",
+        "lugar-abajo"
+      ]
+    },
+    {
+      "id": "opp-temprano-tarde",
+      "kind": "opposite",
+      "words": [
+        "tiempo-temprano",
+        "tiempo-tarde"
+      ]
+    },
+    {
+      "id": "opp-antes-despues",
+      "kind": "opposite",
+      "words": [
+        "tiempo-antes",
+        "rutina-despues"
+      ]
+    },
+    {
+      "id": "opp-siempre-nunca",
+      "kind": "opposite",
+      "words": [
+        "tiempo-siempre",
+        "tiempo-nunca"
+      ]
+    },
+    {
+      "id": "opp-mucho-un-poco",
+      "kind": "opposite",
+      "words": [
+        "conec-mucho",
+        "conec-un-poco"
+      ]
+    },
+    {
+      "id": "opp-mas-menos",
+      "kind": "opposite",
+      "words": [
+        "conec-mas",
+        "conec-menos"
+      ]
+    },
+    {
+      "id": "sim-cansado",
+      "kind": "similar",
+      "words": [
+        "adje-cansado",
+        "pres-casado"
+      ]
+    },
+    {
+      "id": "sim-pero",
+      "kind": "similar",
+      "words": [
+        "conec-pero",
+        "anim-perro"
+      ]
+    },
+    {
+      "id": "sim-puerta",
+      "kind": "similar",
+      "words": [
+        "casa-puerta",
+        "lugar-puerto"
+      ]
+    },
+    {
+      "id": "sim-cara",
+      "kind": "similar",
+      "words": [
+        "cuerpo-cara",
+        "adje-caro"
+      ]
+    },
+    {
+      "id": "sim-hombre",
+      "kind": "similar",
+      "words": [
+        "familia-hombre",
+        "cuerpo-hombro"
+      ]
+    },
+    {
+      "id": "sim-nombre",
+      "kind": "similar",
+      "words": [
+        "pres-nombre",
+        "familia-hombre"
+      ]
+    },
+    {
+      "id": "sim-hola",
+      "kind": "similar",
+      "words": [
+        "salu-hola",
+        "tiempo-hora"
+      ]
+    },
+    {
+      "id": "sim-ahora",
+      "kind": "similar",
+      "words": [
+        "tiempo-ahora",
+        "tiempo-hora"
+      ]
+    },
+    {
+      "id": "sim-manana",
+      "kind": "similar",
+      "words": [
+        "tiempo-manana-adv",
+        "comida-manzana"
+      ]
+    },
+    {
+      "id": "sim-bolsa",
+      "kind": "similar",
+      "words": [
+        "compr-bolsa",
+        "ropa-bolso"
+      ]
+    },
+    {
+      "id": "sim-camisa",
+      "kind": "similar",
+      "words": [
+        "ropa-camisa",
+        "ropa-camiseta"
+      ]
+    },
+    {
+      "id": "sim-sentarse",
+      "kind": "similar",
+      "words": [
+        "verb-sentarse",
+        "verb-sentirse"
+      ]
+    },
+    {
+      "id": "sim-pasar",
+      "kind": "similar",
+      "words": [
+        "verb-pasar",
+        "rutina-pasear"
+      ]
+    },
+    {
+      "id": "sim-pagar",
+      "kind": "similar",
+      "words": [
+        "verb-pagar",
+        "verb-apagar"
+      ]
+    },
+    {
+      "id": "sim-cantar",
+      "kind": "similar",
+      "words": [
+        "verb-cantar",
+        "verb-contar"
+      ]
+    },
+    {
+      "id": "sim-poder",
+      "kind": "similar",
+      "words": [
+        "verb-poder",
+        "verb-poner"
+      ]
+    },
+    {
+      "id": "sim-techo",
+      "kind": "similar",
+      "words": [
+        "casa-techo",
+        "cuerpo-pecho"
+      ]
+    },
+    {
+      "id": "sim-libro",
+      "kind": "similar",
+      "words": [
+        "trab-libro",
+        "compr-litro"
+      ]
+    },
+    {
+      "id": "sim-nuevo",
+      "kind": "similar",
+      "words": [
+        "adje-nuevo",
+        "comida-huevo"
+      ]
+    },
+    {
+      "id": "sim-barco",
+      "kind": "similar",
+      "words": [
+        "transp-barco",
+        "lugar-banco"
+      ]
+    },
+    {
+      "id": "sim-junio",
+      "kind": "similar",
+      "words": [
+        "cal-junio",
+        "cal-julio"
+      ]
+    },
+    {
+      "id": "sim-cuando",
+      "kind": "similar",
+      "words": [
+        "preg-cuando",
+        "preg-cuanto"
+      ]
+    },
+    {
+      "id": "sim-donde",
+      "kind": "similar",
+      "words": [
+        "preg-donde",
+        "preg-adonde"
+      ]
+    },
+    {
+      "id": "sim-tocar",
+      "kind": "similar",
+      "words": [
+        "verb-tocar",
+        "verb-tomar"
+      ]
+    },
+    {
+      "id": "sim-compartir",
+      "kind": "similar",
+      "words": [
+        "verb-compartir",
+        "verb-competir"
+      ]
+    },
+    {
+      "id": "sim-sabado",
+      "kind": "similar",
+      "words": [
+        "cal-sabado",
+        "dorm-sabana"
+      ]
+    },
+    {
+      "id": "sim-llegar",
+      "kind": "similar",
+      "words": [
+        "verb-llegar",
+        "verb-llevar"
+      ]
+    },
+    {
+      "id": "sim-bajo",
+      "kind": "similar",
+      "words": [
+        "adje-bajo",
+        "lugar-abajo"
+      ]
     }
   ]
 }
