@@ -679,6 +679,24 @@ test('похожее слово из пары — первый вариант в
   }
 });
 
+test('pairMixup узнаёт вторую половину пары в ответе', async () => {
+  resetDeck();
+  const door = makeWord('la puerta', 'дверь');
+  const port = makeWord('el puerto', 'порт');
+  const open = makeWord('abrir', 'открывать');
+  const shut = makeWord('cerrar', 'закрывать');
+  const seed = { version: 102, words: [], pairs: [
+    { id: 'sim', kind: 'similar', words: [door.id, port.id] },
+    { id: 'opp', kind: 'opposite', words: [open.id, shut.id] },
+  ] };
+  globalThis.fetch = async () => ({ ok: true, json: async () => seed });
+  await mergeSeed();
+  assert.equal(srs.pairMixup(door, 'puerto', 'es').word.id, port.id, 'набрано без артикля');
+  assert.equal(srs.pairMixup(open, 'закрывать', 'ru').kind, 'opposite', 'выбран перевод антонима');
+  assert.equal(srs.pairMixup(door, 'ventana', 'es'), null, 'посторонний промах — не путаница');
+  assert.equal(srs.pairMixup(door, '', 'es'), null);
+});
+
 test('pullForward поднимает карточку из очереди, но не добавляет чужую', () => {
   resetDeck();
   for (let i = 0; i < 5; i++) makeWord('palabra' + i, 'слово' + i);

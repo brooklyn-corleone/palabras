@@ -386,6 +386,21 @@ export function render({ note, word, onDone }) {
 
 // Ссылка «Правило» в ответе. Открывает правило окном поверх карточки, а не вместо неё:
 // после закрытия на экране тот же разбор ответа с той же кнопкой «Дальше».
+// Разбор ошибки, когда ответ — вторая половина пары (см. pairMixup в srs.js):
+// «Не путать: el puerto — порт» или «Наоборот: cerrar — закрывать». Живёт рядом
+// с ruleLink: тоже объяснение промаха, и тоже общее для «Ввода» и Квиза.
+export function mixupNote(mix) {
+  if (!mix) return null;
+  return el(
+    'div',
+    { class: 'mixup' },
+    el('span', { class: 'mixup-kind', text: mix.kind === 'opposite' ? 'Наоборот:' : 'Не путать:' }),
+    ' ',
+    el('b', { lang: 'es', text: mix.word.es }),
+    ' — ' + mix.word.ru,
+  );
+}
+
 export function ruleLink(note) {
   if (!note) return null;
   return el(
