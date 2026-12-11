@@ -1,5 +1,5 @@
 {
-  "version": 40,
+  "version": 42,
   "categories": {
     "verbos": "Глаголы",
     "familia": "Семья",
@@ -28,6 +28,96 @@
     "ocio": "Досуг"
   },
   "lists": [
+    {
+      "id": "2026-12-10-gerundio-practica",
+      "title": "Estar + gerundio: práctica",
+      "date": "2026-12-10",
+      "words": [
+        "verb-hablar",
+        "rutina-comer",
+        "verb-vivir",
+        "verb-estudiar",
+        "verb-beber",
+        "verb-escribir",
+        "verb-trabajar",
+        "verb-aprender",
+        "verb-dormir",
+        "verb-leer",
+        "verb-hacer",
+        "verb-pedir",
+        "verb-preparar",
+        "comida-cena",
+        "verb-jugar",
+        "lugar-parque",
+        "verb-escuchar",
+        "verb-llorar",
+        "adje-triste",
+        "verb-ver",
+        "verb-explicar",
+        "trab-gramatica",
+        "trab-mensaje",
+        "trab-examen",
+        "verb-cocinar",
+        "trab-carta",
+        "verb-correr",
+        "casa-jardin",
+        "trab-hacer-deberes",
+        "comida-manzana",
+        "ocio-comic",
+        "trab-correo-electronico",
+        "ocio-futbol",
+        "casa-sofa",
+        "trab-ejercicio",
+        "verb-pedir-ayuda",
+        "tiempo-ultimamente",
+        "tiempo-estos-dias",
+        "verb-soler",
+        "verb-mejorar",
+        "verb-decir",
+        "verb-sentir",
+        "verb-mentir",
+        "rutina-vestir",
+        "verb-venir",
+        "verb-servir",
+        "verb-seguir",
+        "verb-reir",
+        "verb-morir",
+        "verb-oir",
+        "verb-caer",
+        "verb-traer",
+        "verb-huir",
+        "verb-sustituir"
+      ]
+    },
+    {
+      "id": "2026-12-10-estar-gerundio",
+      "title": "Estar + gerundio: estoy leyendo",
+      "date": "2026-12-10",
+      "words": [
+        "trab-libro",
+        "adje-interesante",
+        "tiempo-ahora",
+        "verb-divertirse",
+        "ocio-fiesta",
+        "verb-pedir",
+        "verb-ir",
+        "trab-trabajo",
+        "tiempo-en-este-momento",
+        "verb-decir-verdad",
+        "verb-construir",
+        "casa-edificio",
+        "tiempo-actualmente",
+        "rest-camarero",
+        "verb-servir",
+        "rest-primer-plato",
+        "verb-hablar-bajo",
+        "familia-bebe",
+        "verb-dormir",
+        "verb-sonreir",
+        "verb-seguir",
+        "trab-norma"
+      ]
+    },
     {
       "id": "2026-12-10-gerundio",
       "title": "Gerundio: -ando, -iendo",
@@ -4644,6 +4734,20 @@
       "cat": "tiempo"
     },
     {
+      "id": "tiempo-en-este-momento",
+      "es": "en este momento",
+      "ru": "в этот момент",
+      "pos": "phrase",
+      "cat": "tiempo"
+    },
+    {
+      "id": "tiempo-actualmente",
+      "es": "actualmente",
+      "ru": "в настоящее время — не «актуально»",
+      "pos": "adv",
+      "cat": "tiempo"
+    },
+    {
       "id": "tiempo-a-tiempo",
       "es": "a tiempo",
       "ru": "вовремя",
@@ -4794,6 +4898,48 @@
       "id": "trab-deberes",
       "es": "los deberes",
       "ru": "домашнее задание",
+      "pos": "n",
+      "cat": "trabajo"
+    },
+    {
+      "id": "trab-hacer-deberes",
+      "es": "hacer los deberes",
+      "ru": "делать уроки",
+      "pos": "phrase",
+      "cat": "trabajo"
+    },
+    {
+      "id": "trab-ejercicio",
+      "es": "el ejercicio",
+      "ru": "упражнение",
+      "pos": "n",
+      "cat": "trabajo"
+    },
+    {
+      "id": "trab-gramatica",
+      "es": "la gramática",
+      "ru": "грамматика",
+      "pos": "n",
+      "cat": "trabajo"
+    },
+    {
+      "id": "trab-mensaje",
+      "es": "el mensaje",
+      "ru": "сообщение",
+      "pos": "n",
+      "cat": "trabajo"
+    },
+    {
+      "id": "trab-carta",
+      "es": "la carta",
+      "ru": "письмо — бумажное",
+      "pos": "n",
+      "cat": "trabajo"
+    },
+    {
+      "id": "trab-correo-electronico",
+      "es": "el correo electrónico",
+      "ru": "электронная почта, имейл",
       "pos": "n",
       "cat": "trabajo"
     },
@@ -6954,6 +7100,69 @@
       "cat": "verbos"
     },
     {
+      "id": "verb-divertirse",
+      "es": "divertirse",
+      "ru": "веселиться, развлекаться",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-servir",
+      "es": "servir",
+      "ru": "подавать, обслуживать; служить",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-sonreir",
+      "es": "sonreír",
+      "ru": "улыбаться",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-hablar-bajo",
+      "es": "hablar más bajo",
+      "ru": "говорить тише",
+      "pos": "phrase",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-morir",
+      "es": "morir",
+      "ru": "умирать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-reir",
+      "es": "reír",
+      "ru": "смеяться",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-caer",
+      "es": "caer",
+      "ru": "падать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-sustituir",
+      "es": "sustituir",
+      "ru": "заменять",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "trab-norma",
+      "es": "la norma",
+      "ru": "норма, правило поведения",
+      "pos": "n",
+      "cat": "trabajo"
+    },
+    {
       "id": "ocio-pelicula",
       "es": "la película",
       "ru": "фильм",
@@ -7000,6 +7209,20 @@
       "es": "salir con amigos",
       "ru": "гулять с друзьями, выходить куда-то",
       "pos": "phrase",
+      "cat": "ocio"
+    },
+    {
+      "id": "ocio-fiesta",
+      "es": "la fiesta",
+      "ru": "вечеринка, праздник",
+      "pos": "n",
+      "cat": "ocio"
+    },
+    {
+      "id": "ocio-comic",
+      "es": "el cómic",
+      "ru": "комикс",
+      "pos": "n",
       "cat": "ocio"
     },
     {
