@@ -665,6 +665,20 @@ test('пары приезжают из колоды, видны с обеих с
   assert.deepEqual(pairsOf(a.id).map((p) => p.word.id), [b.id], 'удалённое слово из пар выпадает');
 });
 
+test('похожее слово из пары — первый вариант в Квизе', async () => {
+  resetDeck();
+  const door = makeWord('la puerta', 'дверь');
+  const port = makeWord('el puerto', 'порт');
+  for (let i = 0; i < 8; i++) makeWord('la cosa' + i, 'вещь' + i);
+  const seed = { version: 101, words: [], pairs: [{ id: 'sim', kind: 'similar', words: [door.id, port.id] }] };
+  globalThis.fetch = async () => ({ ok: true, json: async () => seed });
+  await mergeSeed();
+  for (let i = 0; i < 20; i++) {
+    assert.ok(srs.pickDistractors(door, 'es').some((w) => w.id === port.id), 'порт среди вариантов к «двери»');
+    assert.ok(srs.pickDistractors(port, 'ru').some((w) => w.id === door.id), 'и в обратную сторону');
+  }
+});
+
 test('pullForward поднимает карточку из очереди, но не добавляет чужую', () => {
   resetDeck();
   for (let i = 0; i < 5; i++) makeWord('palabra' + i, 'слово' + i);

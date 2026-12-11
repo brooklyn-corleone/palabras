@@ -11,6 +11,7 @@ import {
   parseKey,
   isLiveKey,
   deckRevision,
+  pairsOf,
 } from './state.js';
 
 // Имена стадий вместо номеров коробок, как у WaniKani: «коробка 3» ничего не говорит
@@ -158,6 +159,8 @@ export function pickMode(key, modes, opts = {}) {
 // в инфинитиве и личная форма даже близко не похожи. Спряжения путаем только между
 // собой, обычные слова — только между собой; на «что угодно» скатываемся лишь если
 // кандидатов своего вида не хватило.
+//
+// Самый первый ярус — пара «похожие» (см. pairs в deck.seed.json): puerta получает «порт».
 export function pickDistractors(word, dir, n = 2) {
   const answerOf = (w) => (dir === 'es' ? w.ru : w.es);
   const correct = answerOf(word);
@@ -166,8 +169,12 @@ export function pickDistractors(word, dir, n = 2) {
     (w) => !w.deleted && w.id !== word.id && w.es && w.ru && answerOf(w) !== correct,
   );
   const sameKind = (w) => !!w.conj === !!word.conj;
+  // Похожее на вид слово (puerta — puerto) — первым вариантом, если оно есть:
+  // именно их и путают, а случайное «кровать» рядом с «дверью» ничего не проверяет.
+  const similar = new Set(pairsOf(word.id).filter((p) => p.kind === 'similar').map((p) => p.word.id));
 
   const tiers = [
+    shuffle(usable.filter((w) => similar.has(w.id))),
     shuffle(usable.filter((w) => sameKind(w) && w.pos && w.pos === word.pos)),
     shuffle(usable.filter((w) => sameKind(w) && Math.abs(answerOf(w).length - correct.length) <= 3)),
     shuffle(usable.filter(sameKind)),
