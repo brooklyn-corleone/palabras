@@ -3,8 +3,8 @@
 
 import { el, replace, announce } from '../dom.js';
 import { sayable, autoSpeak } from '../speech.js';
-import { pickDistractors, stageLabel } from '../srs.js';
-import { ruleLink } from '../notes.js';
+import { pickDistractors, stageLabel, pairMixup } from '../srs.js';
+import { ruleLink, mixupNote } from '../notes.js';
 
 const OPTIONS = 3;
 
@@ -66,6 +66,9 @@ export function render({ word, card, dir, onAnswer, onArchive, onFlag, flagged: 
     if (!correct) mark(button, 'is-wrong', '✕', 'ваш ответ');
     const link = !correct ? ruleLink(rule) : null;
     if (link) root.querySelector('.options').after(el('div', { class: 'rule-row' }, link));
+    // Выбрал вторую половину пары — «порт» к puerta: подпись под вариантами, что это за слово.
+    const mix = !correct ? mixupNote(pairMixup(word, value, dir === 'es' ? 'ru' : 'es')) : null;
+    if (mix) root.querySelector('.options').after(mix);
     // В RU→ES испанское слово — это ответ, и прозвучать оно может только после выбора.
     if (dir === 'ru') autoSpeak(answer);
     announce(correct ? 'Верно: ' + answer : 'Неверно. Правильный ответ: ' + answer);

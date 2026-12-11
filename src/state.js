@@ -428,7 +428,13 @@ export async function mergeSeed() {
   const listsChanged = JSON.stringify(state.lists || []) !== lists;
   if (listsChanged) state.lists = seed.lists || [];
 
-  if (added || refreshed || catsChanged || listsChanged) {
+  // Пары (противоположности и похожие на вид) — так же: связь двух слов колоды,
+  // а не поле слова. У каждого слова остаются своя карточка и свой прогресс.
+  const pairs = JSON.stringify(seed.pairs || []);
+  const pairsChanged = JSON.stringify(state.pairs || []) !== pairs;
+  if (pairsChanged) state.pairs = seed.pairs || [];
+
+  if (added || refreshed || catsChanged || listsChanged || pairsChanged) {
     state.seedVersion = seed.version;
     // Пополнение меняет тексты слов — кэш ответов в srs.js обязан это заметить.
     bumpDeck();
@@ -446,6 +452,20 @@ export function wordLists() {
     .map((l) => ({ ...l, words: (l.words || []).filter((id) => live.has(id)) }))
     .filter((l) => l.words.length)
     .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+}
+
+// Пары слова: [{ kind, word }], где kind — 'opposite' (abrir — cerrar)
+// или 'similar' (puerta — puerto), word — второе слово пары. Удалённые выпадают.
+// У слова может быть несколько пар: levantarse — и sentarse, и acostarse.
+export function pairsOf(id) {
+  const out = [];
+  for (const p of state.pairs || []) {
+    const i = (p.words || []).indexOf(id);
+    if (i < 0) continue;
+    const other = wordById(p.words[1 - i]);
+    if (other && !other.deleted) out.push({ kind: p.kind, word: other });
+  }
+  return out;
 }
 
 // Темы колоды: код → название. Приезжают из deck.seed.json, поэтому переименовать

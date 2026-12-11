@@ -288,6 +288,16 @@ input[type=text]:focus{outline:none;border-bottom-color:var(--accent)}
 .intro .say .prompt + .speak{margin-bottom:8px}
 .intro-ru{font-size:1.294rem;font-weight:400;letter-spacing:-.01em;color:var(--text)}
 .intro-hint{margin-top:20px}
+/* Разбор ошибки «спутал с парой»: под ответом, той же тихой строкой, что и пара на знакомстве. */
+.mixup{margin-top:10px;font-size:.941rem;line-height:1.35;color:var(--muted)}
+.mixup b{color:var(--text);font-weight:600;font-size:inherit;letter-spacing:normal}
+.mixup-kind{margin-right:2px}
+.options + .mixup{margin-top:14px}
+/* Пара слова: под переводом, тише его — подсказка-связка, а не второй ответ. */
+.intro-pairs{display:flex;flex-direction:column;gap:6px;margin-top:14px;padding:2px 0 2px 12px;border-left:3px solid var(--line-strong)}
+.intro-pair{font-size:.941rem;line-height:1.35;color:var(--muted)}
+.intro-pair-kind{display:inline-block;margin-right:8px;font-size:.824rem}
+.intro-pair-es{color:var(--text);font-weight:600}
 
 /* ---------- кнопки ---------- */
 .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:28px}

@@ -63,6 +63,27 @@ test('списки к уроку: поля на месте, id уникальн�
   assert.deepEqual(bad, [], 'список ссылается на несуществующее — занятие по нему соберётся неполным');
 });
 
+test('пары: два разных слова из колоды, вид известен, пара не повторяется', () => {
+  // Пара — связь двух слов, а не поле слова: у каждого остаются своя карточка и свой прогресс.
+  // opposite — противоположности (abrir — cerrar), similar — похожие на вид (puerta — puerto).
+  const ids = new Set(words.map((w) => w.id));
+  const seenId = new Set();
+  const seenPair = new Set();
+  const bad = [];
+  for (const p of deck.pairs || []) {
+    if (!p.id || !['opposite', 'similar'].includes(p.kind)) bad.push(`${p.id}: нужен id и kind opposite или similar`);
+    if (seenId.has(p.id)) bad.push(`${p.id}: id повторяется`);
+    seenId.add(p.id);
+    const [a, b] = p.words || [];
+    if ((p.words || []).length !== 2 || a === b) bad.push(`${p.id}: в паре ровно два разных слова`);
+    for (const id of p.words || []) if (!ids.has(id)) bad.push(`${p.id} → нет слова ${id}`);
+    const key = [a, b].sort().join('+');
+    if (seenPair.has(key)) bad.push(`${p.id}: эти два слова уже в паре`);
+    seenPair.add(key);
+  }
+  assert.deepEqual(bad, [], 'пара ссылается на несуществующее или повторяется');
+});
+
 test('колода: тема слова есть в словаре тем', () => {
   const known = new Set(Object.keys(deck.categories || {}));
   const bad = words.filter((w) => !known.has(w.cat));

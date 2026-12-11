@@ -11,6 +11,7 @@ import {
   parseKey,
   isLiveKey,
   deckRevision,
+  pairsOf,
 } from './state.js';
 
 // Имена стадий вместо номеров коробок, как у WaniKani: «коробка 3» ничего не говорит
@@ -158,6 +159,8 @@ export function pickMode(key, modes, opts = {}) {
 // в инфинитиве и личная форма даже близко не похожи. Спряжения путаем только между
 // собой, обычные слова — только между собой; на «что угодно» скатываемся лишь если
 // кандидатов своего вида не хватило.
+//
+// Самый первый ярус — пара «похожие» (см. pairs в deck.seed.json): puerta получает «порт».
 export function pickDistractors(word, dir, n = 2) {
   const answerOf = (w) => (dir === 'es' ? w.ru : w.es);
   const correct = answerOf(word);
@@ -166,8 +169,12 @@ export function pickDistractors(word, dir, n = 2) {
     (w) => !w.deleted && w.id !== word.id && w.es && w.ru && answerOf(w) !== correct,
   );
   const sameKind = (w) => !!w.conj === !!word.conj;
+  // Похожее на вид слово (puerta — puerto) — первым вариантом, если оно есть:
+  // именно их и путают, а случайное «кровать» рядом с «дверью» ничего не проверяет.
+  const similar = new Set(pairsOf(word.id).filter((p) => p.kind === 'similar').map((p) => p.word.id));
 
   const tiers = [
+    shuffle(usable.filter((w) => similar.has(w.id))),
     shuffle(usable.filter((w) => sameKind(w) && w.pos && w.pos === word.pos)),
     shuffle(usable.filter((w) => sameKind(w) && Math.abs(answerOf(w).length - correct.length) <= 3)),
     shuffle(usable.filter(sameKind)),
@@ -671,6 +678,19 @@ function allAnswersStrict() {
   return set;
 }
 
+// Ответ, совпавший со второй половиной пары слова: написал puerto вместо puerta,
+// выбрал «закрывать» к abrir. field — какое поле сравниваем: 'es' для набранного
+// по-испански, 'ru' для выбранного перевода. Возвращает { kind, word } или null.
+// Вердикт это не меняет — промах остаётся промахом, — но разбор называет, с чем спутал.
+export function pairMixup(word, value, field) {
+  // norm знает только латиницу и кириллицу выбросил бы целиком: русский вариант
+  // Квиза приходит из той же колоды, его хватает сравнить как есть.
+  const same = field === 'es' ? norm : (s) => (s || '').trim().toLowerCase();
+  const v = same(value);
+  if (!v) return null;
+  return pairsOf(word.id).find((p) => same(p.word[field]) === v) || null;
+}
+
 // "accent" — всё верно, кроме диакритики (ударение, ñ, ü). Засчитывается, как у Lingvist
 // и Duolingo: наказывать за ударение на телефонной клавиатуре — значит учить печатать.
 // Но молча прощать тоже нельзя: раньше такой ответ получал просто «Верно», и выучить
@@ -827,6 +847,17 @@ export function restoreWord(id, snap) {
 export function unshiftKeys(keys) {
   const fresh = keys.filter((key) => !queue.includes(key));
   queue.unshift(...fresh);
+}
+
+// Поднять карточку, уже стоящую в очереди, в её начало. Нужно паре слов: abrir
+// знакомится — и следом знакомится cerrar, а не через пятнадцать карточек.
+// Только из очереди: чужое слово в занятие не добавляем, лимит «сколько слов» цел.
+export function pullForward(key) {
+  const i = queue.indexOf(key);
+  if (i <= 0) return i === 0;
+  queue.splice(i, 1);
+  queue.unshift(key);
+  return true;
 }
 
 // «Уже знаю» на экране знакомства с новым словом: обе карточки сразу в «помню»,

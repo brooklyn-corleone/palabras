@@ -7,8 +7,8 @@
 
 import { el, replace, announce } from '../dom.js';
 import { sayable, autoSpeak, speak, ICON } from '../speech.js';
-import { judge, accentMarks, diffMarks, ALMOST_CAP, stageLabel } from '../srs.js';
-import { ruleLink } from '../notes.js';
+import { judge, accentMarks, diffMarks, ALMOST_CAP, stageLabel, pairMixup } from '../srs.js';
+import { ruleLink, mixupNote } from '../notes.js';
 
 const DIR_LABEL = 'Русский → Испанский';
 const LISTEN_LABEL = 'Диктант';
@@ -140,18 +140,22 @@ export function render({ word, card, onAnswer, onArchive, onFlag, flagged: initF
     // Опечатка засчитана, но пятая коробка — только за точное написание.
     const opts = verdict === 'almost' ? { cap: ALMOST_CAP } : undefined;
 
+    const mix = verdict === 'no' ? pairMixup(word, shown, 'es') : null;
     const box = el(
       'div',
       { class: 'verdict ' + (correct ? 'ok' : 'no') },
       el('span', { class: 'lbl', text: label }),
       sayable(answerText(marks), word.es),
       shown && (verdict === 'almost' || verdict === 'no') ? typedLine(shown, diff) : null,
+      // Написал вторую половину пары — puerto вместо puerta: говорим, что это за слово.
+      mixupNote(mix),
     );
 
     // «Засчитать» — для синонима или формы, которой нет в колоде. Как в Anki и
     // Clozemaster: решает пользователь, приложение честно показало расхождение.
-    // Только при непустом ответе: «Не знаю» засчитывать нечего.
-    if (verdict === 'no' && shown) {
+    // Только при непустом ответе: «Не знаю» засчитывать нечего. И не для второй
+    // половины пары: puerto — не синоним «двери», а другое слово колоды.
+    if (verdict === 'no' && shown && !mix) {
       box.append(
         el(
           'button',
@@ -184,7 +188,10 @@ export function render({ word, card, onAnswer, onArchive, onFlag, flagged: initF
         ),
       ),
     );
-    announce(label + ': ' + word.es + (shown && !correct ? '. Ваш ответ: ' + shown : ''));
+    announce(
+      label + ': ' + word.es + (shown && !correct ? '. Ваш ответ: ' + shown : '') +
+        (mix ? '. Это ' + mix.word.es + ' — ' + mix.word.ru : ''),
+    );
     autoSpeak(word.es);
     root.querySelector('[data-key="enter"]').focus();
   }

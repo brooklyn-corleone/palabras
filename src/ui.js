@@ -27,6 +27,7 @@ import {
   flagWord,
   categories,
   wordLists,
+  pairsOf,
   DIRS,
 } from './state.js';
 
@@ -1045,6 +1046,8 @@ function renderIntro(word) {
   const cat = word.cat ? catLabel(word.cat).toLowerCase() : '';
   const knownStage = srs.STAGES[srs.KNOWN_BOX - 1];
   const knownWhen = srs.BOX_LABEL[srs.KNOWN_BOX - 1];
+  const pairs = pairsOf(word.id);
+  pullPairForward(pairs);
   replace(
     stage,
     el(
@@ -1053,6 +1056,7 @@ function renderIntro(word) {
       el('div', { class: 'dir' }, el('span', { text: 'Новое слово' + (cat ? ' · ' + cat : '') })),
       speech.sayable(el('div', { class: 'prompt', lang: 'es', text: word.es }), word.es),
       el('div', { class: 'intro-ru', text: word.ru }),
+      introPairs(pairs),
       notes.ruleLink(notes.ruleFor(word)),
       el('p', {
         class: 'hint intro-hint',
@@ -1080,9 +1084,43 @@ function renderIntro(word) {
       ),
     ),
   );
-  announce('Новое слово: ' + word.es + ' — ' + word.ru);
+  announce(
+    'Новое слово: ' + word.es + ' — ' + word.ru +
+      pairs.map((p) => '. ' + (p.kind === 'opposite' ? 'Наоборот' : 'Не путать') + ': ' + p.word.es).join(''),
+  );
   speech.autoSpeak(word.es);
   stage.querySelector('[data-key="enter"]').focus();
+}
+
+// Пара слова под переводом: «↔ cerrar — закрывать» или «≈ не путать: el puerto — порт».
+// Отдельной строкой, а не дописанной в перевод: перевод — это вопрос в «Вводе»,
+// и второе слово в нём стало бы вторым годным ответом.
+function introPairs(pairs) {
+  if (!pairs.length) return null;
+  return el(
+    'div',
+    { class: 'intro-pairs' },
+    ...pairs.map((p) =>
+      el(
+        'div',
+        { class: 'intro-pair' },
+        el('span', { class: 'intro-pair-kind', text: p.kind === 'opposite' ? '↔ наоборот' : '≈ не путать' }),
+        el('span', { lang: 'es', class: 'intro-pair-es', text: p.word.es }),
+        el('span', { class: 'intro-pair-ru', text: ' — ' + p.word.ru }),
+      ),
+    ),
+  );
+}
+
+// Если пара тоже новая и уже есть в этом занятии — она знакомится сразу следом,
+// в том же направлении, что и текущая карточка. Связку запоминают вместе.
+function pullPairForward(pairs) {
+  const dir = currentKey.slice(currentKey.lastIndexOf('|') + 1);
+  for (const p of pairs) {
+    if (introduced.has(p.word.id) || !srs.isNewWord(p.word.id)) continue;
+    if (srs.pullForward(p.word.id + '|' + dir)) return;
+    for (const d of DIRS) if (srs.pullForward(p.word.id + '|' + d)) return;
+  }
 }
 
 // «Уже знаю» — без вопроса, но с «Отменить», как и архив с карточки.
