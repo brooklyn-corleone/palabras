@@ -647,6 +647,40 @@ test('списки к уроку приезжают из колоды и тер�
   assert.deepEqual(wordLists().map((l) => [l.id, l.words]), [['new', [b.id]]], 'пустой список не показывается');
 });
 
+test('пары приезжают из колоды, видны с обеих сторон и теряют удалённые слова', async () => {
+  resetDeck();
+  const a = makeWord('abrir', 'открывать');
+  const b = makeWord('cerrar', 'закрывать');
+  const c = makeWord('la puerta', 'дверь');
+  const seed = { version: 100, words: [], pairs: [
+    { id: 'opp', kind: 'opposite', words: [a.id, b.id] },
+    { id: 'sim', kind: 'similar', words: [c.id, a.id] },
+  ] };
+  globalThis.fetch = async () => ({ ok: true, json: async () => seed });
+  await mergeSeed();
+  const { pairsOf } = await import('../src/state.js');
+  assert.deepEqual(pairsOf(b.id).map((p) => [p.kind, p.word.id]), [['opposite', a.id]], 'пара видна со второй стороны');
+  assert.deepEqual(pairsOf(a.id).map((p) => p.kind), ['opposite', 'similar'], 'у слова может быть несколько пар');
+  deleteWord(c.id);
+  assert.deepEqual(pairsOf(a.id).map((p) => p.word.id), [b.id], 'удалённое слово из пар выпадает');
+});
+
+test('pullForward поднимает карточку из очереди, но не добавляет чужую', () => {
+  resetDeck();
+  for (let i = 0; i < 5; i++) makeWord('palabra' + i, 'слово' + i);
+  srs.buildQueue({ source: 'due', size: 0, modes: new Set() });
+  const first = srs.nextKey();
+  const keys = [];
+  while (srs.queueLength()) keys.push(srs.nextKey());
+  for (const k of keys) srs.requeue(k);
+  const last = keys[keys.length - 1];
+  assert.equal(srs.pullForward(last), true);
+  assert.equal(srs.nextKey(), last, 'поднятая карточка идёт следующей');
+  assert.equal(srs.pullForward(first), false, 'карточки вне очереди не добавляются');
+  assert.equal(srs.queueLength(), keys.length - 1);
+  srs.setSession({});
+});
+
 test('выбранный руками режим задаёт направление карточек', () => {
   resetDeck();
   for (let i = 0; i < 4; i++) makeWord('palabra' + i, 'слово' + i);
