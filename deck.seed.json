@@ -1,5 +1,5 @@
 {
-  "version": 43,
+  "version": 44,
   "categories": {
     "verbos": "Глаголы",
     "familia": "Семья",
@@ -28,6 +28,33 @@
     "ocio": "Досуг"
   },
   "lists": [
+    {
+      "id": "2026-12-14-prediccion",
+      "title": "La predicción: algún día, próximamente",
+      "date": "2026-12-14",
+      "words": [
+        "clima-prediccion",
+        "clima-nube",
+        "clima-llover",
+        "clima-llueve",
+        "verb-preocuparse",
+        "verb-construir",
+        "trab-aprobar",
+        "verb-se-queda",
+        "verb-encontrar",
+        "verb-buscar",
+        "verb-sustituir",
+        "tiempo-proximamente",
+        "tiempo-algun-dia",
+        "ocio-quedar-amigos",
+        "adje-desordenado",
+        "salud-hambre",
+        "casa-llave",
+        "casa-frigorifico",
+        "casa-nevera",
+        "verb-aburrirse"
+      ]
+    },
     {
       "id": "2026-12-10-gerundio-practica",
       "title": "Estar + gerundio: práctica",
@@ -4748,6 +4775,20 @@
       "cat": "tiempo"
     },
     {
+      "id": "tiempo-proximamente",
+      "es": "próximamente",
+      "ru": "в ближайшее время",
+      "pos": "adv",
+      "cat": "tiempo"
+    },
+    {
+      "id": "tiempo-algun-dia",
+      "es": "algún día",
+      "ru": "когда-нибудь",
+      "pos": "phrase",
+      "cat": "tiempo"
+    },
+    {
       "id": "tiempo-a-tiempo",
       "es": "a tiempo",
       "ru": "вовремя",
@@ -5126,6 +5167,20 @@
       "cat": "clima"
     },
     {
+      "id": "clima-prediccion",
+      "es": "la predicción",
+      "ru": "предсказание, прогноз",
+      "pos": "n",
+      "cat": "clima"
+    },
+    {
+      "id": "clima-llover",
+      "es": "llover",
+      "ru": "лить — о дожде",
+      "pos": "v",
+      "cat": "clima"
+    },
+    {
       "id": "clima-estrella",
       "es": "la estrella",
       "ru": "звезда",
@@ -5423,6 +5478,13 @@
       "id": "casa-nevera",
       "es": "la nevera",
       "ru": "холодильник",
+      "pos": "n",
+      "cat": "casa"
+    },
+    {
+      "id": "casa-frigorifico",
+      "es": "el frigorífico",
+      "ru": "холодильный шкаф, холодильник — слово официальнее",
       "pos": "n",
       "cat": "casa"
     },
@@ -7289,6 +7351,20 @@
       "cat": "verbos"
     },
     {
+      "id": "verb-preocuparse",
+      "es": "preocuparse",
+      "ru": "беспокоиться, волноваться",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-aburrirse",
+      "es": "aburrirse",
+      "ru": "скучать — когда нечего делать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
       "id": "verb-llevar",
       "es": "llevar",
       "ru": "нести, уносить; носить одежду",
@@ -7348,6 +7424,13 @@
       "id": "ocio-salir-amigos",
       "es": "salir con amigos",
       "ru": "гулять с друзьями, выходить куда-то",
+      "pos": "phrase",
+      "cat": "ocio"
+    },
+    {
+      "id": "ocio-quedar-amigos",
+      "es": "quedar con amigos",
+      "ru": "встречаться с друзьями — договорившись",
       "pos": "phrase",
       "cat": "ocio"
     },
@@ -7481,6 +7564,13 @@
       "id": "adje-oscuro",
       "es": "oscuro",
       "ru": "тёмный",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-desordenado",
+      "es": "desordenado",
+      "ru": "неубранный, беспорядочный",
       "pos": "adj",
       "cat": "adjetivos"
     },
@@ -8260,6 +8350,14 @@
       "words": [
         "adje-bajo",
         "lugar-abajo"
+      ]
+    },
+    {
+      "id": "opp-aburrirse-divertirse",
+      "kind": "opposite",
+      "words": [
+        "verb-aburrirse",
+        "verb-divertirse"
       ]
     }
   ]
