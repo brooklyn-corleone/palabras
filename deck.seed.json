@@ -1,5 +1,5 @@
 {
-  "version": 46,
+  "version": 47,
   "categories": {
     "verbos": "Глаголы",
     "familia": "Семья",
@@ -21,6 +21,7 @@
     "animales": "Животные",
     "plantas": "Растения",
     "naturaleza": "Природа",
+    "conceptos": "Чувства и понятия",
     "trabajo": "Учёба и работа",
     "comida": "Еда и напитки",
     "clima": "Погода",
@@ -2027,7 +2028,7 @@
     {
       "id": "desc-suave",
       "es": "suave",
-      "ru": "мягкий, приятный на ощупь",
+      "ru": "приятный на ощупь, нежный",
       "pos": "adj",
       "cat": "adjetivos"
     },
@@ -8084,7 +8085,7 @@
       "es": "la vida",
       "ru": "жизнь",
       "pos": "n",
-      "cat": "presentarse"
+      "cat": "conceptos"
     },
     {
       "id": "pres-frances",
@@ -8960,6 +8961,965 @@
       "ru": "запад",
       "pos": "n",
       "cat": "lugar"
+    },
+    {
+      "id": "verb-nacer",
+      "es": "nacer",
+      "ru": "рождаться",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-casarse",
+      "es": "casarse",
+      "ru": "жениться, выходить замуж",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-divorciarse",
+      "es": "divorciarse",
+      "ru": "разводиться",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-gastar",
+      "es": "gastar",
+      "ru": "тратить",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-ahorrar",
+      "es": "ahorrar",
+      "ru": "копить, экономить",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-permitir",
+      "es": "permitir",
+      "ru": "разрешать, позволять",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-prohibir",
+      "es": "prohibir",
+      "ru": "запрещать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-romper",
+      "es": "romper",
+      "ru": "ломать, разбивать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-arreglar",
+      "es": "arreglar",
+      "ru": "чинить, ремонтировать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-enviar",
+      "es": "enviar",
+      "ru": "отправлять, посылать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-prestar",
+      "es": "prestar",
+      "ru": "одалживать, давать на время",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-devolver",
+      "es": "devolver",
+      "ru": "отдавать назад, возвращать вещь",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-parar",
+      "es": "parar",
+      "ru": "останавливаться, прекращать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-gritar",
+      "es": "gritar",
+      "ru": "кричать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-susurrar",
+      "es": "susurrar",
+      "ru": "шептать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-aparecer",
+      "es": "aparecer",
+      "ru": "появляться",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-desaparecer",
+      "es": "desaparecer",
+      "ru": "исчезать, пропадать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-aumentar",
+      "es": "aumentar",
+      "ru": "увеличивать, увеличиваться",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-disminuir",
+      "es": "disminuir",
+      "ru": "уменьшать, уменьшаться",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-empeorar",
+      "es": "empeorar",
+      "ru": "ухудшать, ухудшаться",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-rechazar",
+      "es": "rechazar",
+      "ru": "отклонять, отвергать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-enfadarse",
+      "es": "enfadarse",
+      "ru": "злиться, сердиться",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-calmarse",
+      "es": "calmarse",
+      "ru": "успокаиваться",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-acertar",
+      "es": "acertar",
+      "ru": "угадывать, попадать в точку",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-equivocarse",
+      "es": "equivocarse",
+      "ru": "ошибаться",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-engordar",
+      "es": "engordar",
+      "ru": "толстеть, набирать вес",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-adelgazar",
+      "es": "adelgazar",
+      "ru": "худеть",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-ensuciar",
+      "es": "ensuciar",
+      "ru": "пачкать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-saludar",
+      "es": "saludar",
+      "ru": "здороваться",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "trab-contratar",
+      "es": "contratar",
+      "ru": "нанимать, брать на работу",
+      "pos": "v",
+      "cat": "trabajo"
+    },
+    {
+      "id": "rutina-dormirse",
+      "es": "dormirse",
+      "ru": "засыпать",
+      "pos": "v",
+      "cat": "rutina"
+    },
+    {
+      "id": "rutina-desvestirse",
+      "es": "desvestirse",
+      "ru": "раздеваться",
+      "pos": "v",
+      "cat": "rutina"
+    },
+    {
+      "id": "rutina-trasnochar",
+      "es": "trasnochar",
+      "ru": "засиживаться допоздна",
+      "pos": "v",
+      "cat": "rutina"
+    },
+    {
+      "id": "ropa-ponerse",
+      "es": "ponerse",
+      "ru": "надевать на себя",
+      "pos": "v",
+      "cat": "ropa"
+    },
+    {
+      "id": "ropa-quitarse",
+      "es": "quitarse",
+      "ru": "снимать с себя",
+      "pos": "v",
+      "cat": "ropa"
+    },
+    {
+      "id": "transp-acelerar",
+      "es": "acelerar",
+      "ru": "ускоряться, прибавлять скорость",
+      "pos": "v",
+      "cat": "transporte"
+    },
+    {
+      "id": "transp-frenar",
+      "es": "frenar",
+      "ru": "тормозить",
+      "pos": "v",
+      "cat": "transporte"
+    },
+    {
+      "id": "transp-despegar",
+      "es": "despegar",
+      "ru": "взлетать — о самолёте",
+      "pos": "v",
+      "cat": "transporte"
+    },
+    {
+      "id": "transp-aterrizar",
+      "es": "aterrizar",
+      "ru": "приземляться",
+      "pos": "v",
+      "cat": "transporte"
+    },
+    {
+      "id": "adje-rico",
+      "es": "rico",
+      "ru": "богатый",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-pobre",
+      "es": "pobre",
+      "ru": "бедный",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-duro",
+      "es": "duro",
+      "ru": "твёрдый, жёсткий",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-blando",
+      "es": "blando",
+      "ru": "мягкий, не твёрдый",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-pesado",
+      "es": "pesado",
+      "ru": "тяжёлый — по весу",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-ligero",
+      "es": "ligero",
+      "ru": "нетяжёлый, лёгкий — по весу",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-simpatico",
+      "es": "simpático",
+      "ru": "приятный в общении",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-antipatico",
+      "es": "antipático",
+      "ru": "неприятный в общении",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-educado",
+      "es": "educado",
+      "ru": "вежливый, воспитанный",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-maleducado",
+      "es": "maleducado",
+      "ru": "невежливый, грубый",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-generoso",
+      "es": "generoso",
+      "ru": "щедрый",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-tacano",
+      "es": "tacaño",
+      "ru": "жадный, скупой",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-valiente",
+      "es": "valiente",
+      "ru": "храбрый, смелый",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-cobarde",
+      "es": "cobarde",
+      "ru": "трусливый",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-trabajador",
+      "es": "trabajador",
+      "ru": "трудолюбивый",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-perezoso",
+      "es": "perezoso",
+      "ru": "ленивый",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-tonto",
+      "es": "tonto",
+      "ru": "глупый",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-ocupado",
+      "es": "ocupado",
+      "ru": "занятый",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-libre",
+      "es": "libre",
+      "ru": "свободный",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-encendido",
+      "es": "encendido",
+      "ru": "включённый",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-apagado",
+      "es": "apagado",
+      "ru": "выключенный",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-vivo",
+      "es": "vivo",
+      "ru": "живой",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-muerto",
+      "es": "muerto",
+      "ru": "мёртвый",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-igual",
+      "es": "igual",
+      "ru": "одинаковый, такой же",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-diferente",
+      "es": "diferente",
+      "ru": "разный, отличающийся",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-primero",
+      "es": "primero",
+      "ru": "первый",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-ultimo",
+      "es": "último",
+      "ru": "последний",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-publico",
+      "es": "público",
+      "ru": "общественный, государственный",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-privado",
+      "es": "privado",
+      "ru": "частный",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-peligroso",
+      "es": "peligroso",
+      "ru": "опасный",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-seguro",
+      "es": "seguro",
+      "ru": "безопасный, надёжный; уверенный",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-posible",
+      "es": "posible",
+      "ru": "возможный",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-imposible",
+      "es": "imposible",
+      "ru": "невозможный",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-correcto",
+      "es": "correcto",
+      "ru": "правильный, верный",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-incorrecto",
+      "es": "incorrecto",
+      "ru": "неправильный, ошибочный",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-verdadero",
+      "es": "verdadero",
+      "ru": "настоящий, истинный",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-falso",
+      "es": "falso",
+      "ru": "ложный, фальшивый",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-normal",
+      "es": "normal",
+      "ru": "обычный, нормальный",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-util",
+      "es": "útil",
+      "ru": "полезный",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-inutil",
+      "es": "inútil",
+      "ru": "бесполезный",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-rubio",
+      "es": "rubio",
+      "ru": "светловолосый, блондин",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-moreno",
+      "es": "moreno",
+      "ru": "темноволосый; смуглый",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-descansado",
+      "es": "descansado",
+      "ru": "отдохнувший",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-ordenado",
+      "es": "ordenado",
+      "ru": "аккуратный, убранный",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-desconocido",
+      "es": "desconocido",
+      "ru": "неизвестный, незнакомый",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-mojado",
+      "es": "mojado",
+      "ru": "мокрый",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "comida-dulce",
+      "es": "dulce",
+      "ru": "сладкий",
+      "pos": "adj",
+      "cat": "comida"
+    },
+    {
+      "id": "comida-salado",
+      "es": "salado",
+      "ru": "солёный",
+      "pos": "adj",
+      "cat": "comida"
+    },
+    {
+      "id": "salud-sano",
+      "es": "sano",
+      "ru": "здоровый",
+      "pos": "adj",
+      "cat": "salud"
+    },
+    {
+      "id": "tiempo-anterior",
+      "es": "anterior",
+      "ru": "предыдущий",
+      "pos": "adj",
+      "cat": "tiempo"
+    },
+    {
+      "id": "concep-muerte",
+      "es": "la muerte",
+      "ru": "смерть",
+      "pos": "n",
+      "cat": "conceptos"
+    },
+    {
+      "id": "concep-amor",
+      "es": "el amor",
+      "ru": "любовь",
+      "pos": "n",
+      "cat": "conceptos"
+    },
+    {
+      "id": "concep-odio",
+      "es": "el odio",
+      "ru": "ненависть",
+      "pos": "n",
+      "cat": "conceptos"
+    },
+    {
+      "id": "concep-alegria",
+      "es": "la alegría",
+      "ru": "радость",
+      "pos": "n",
+      "cat": "conceptos"
+    },
+    {
+      "id": "concep-tristeza",
+      "es": "la tristeza",
+      "ru": "грусть, печаль",
+      "pos": "n",
+      "cat": "conceptos"
+    },
+    {
+      "id": "concep-guerra",
+      "es": "la guerra",
+      "ru": "война",
+      "pos": "n",
+      "cat": "conceptos"
+    },
+    {
+      "id": "concep-paz",
+      "es": "la paz",
+      "ru": "мир без войны",
+      "pos": "n",
+      "cat": "conceptos"
+    },
+    {
+      "id": "concep-exito",
+      "es": "el éxito",
+      "ru": "успех",
+      "pos": "n",
+      "cat": "conceptos"
+    },
+    {
+      "id": "concep-fracaso",
+      "es": "el fracaso",
+      "ru": "неудача, провал",
+      "pos": "n",
+      "cat": "conceptos"
+    },
+    {
+      "id": "concep-problema",
+      "es": "el problema",
+      "ru": "проблема",
+      "pos": "n",
+      "cat": "conceptos"
+    },
+    {
+      "id": "concep-solucion",
+      "es": "la solución",
+      "ru": "решение проблемы",
+      "pos": "n",
+      "cat": "conceptos"
+    },
+    {
+      "id": "concep-ventaja",
+      "es": "la ventaja",
+      "ru": "преимущество, плюс",
+      "pos": "n",
+      "cat": "conceptos"
+    },
+    {
+      "id": "concep-desventaja",
+      "es": "la desventaja",
+      "ru": "недостаток, минус",
+      "pos": "n",
+      "cat": "conceptos"
+    },
+    {
+      "id": "concep-principio",
+      "es": "el principio",
+      "ru": "начало",
+      "pos": "n",
+      "cat": "conceptos"
+    },
+    {
+      "id": "concep-final",
+      "es": "el final",
+      "ru": "конец",
+      "pos": "n",
+      "cat": "conceptos"
+    },
+    {
+      "id": "tiempo-noche-n",
+      "es": "la noche",
+      "ru": "ночь",
+      "pos": "n",
+      "cat": "tiempo"
+    },
+    {
+      "id": "tiempo-pasado",
+      "es": "el pasado",
+      "ru": "прошлое",
+      "pos": "n",
+      "cat": "tiempo"
+    },
+    {
+      "id": "trab-pregunta",
+      "es": "la pregunta",
+      "ru": "вопрос",
+      "pos": "n",
+      "cat": "trabajo"
+    },
+    {
+      "id": "trab-respuesta",
+      "es": "la respuesta",
+      "ru": "ответ",
+      "pos": "n",
+      "cat": "trabajo"
+    },
+    {
+      "id": "trab-empleado",
+      "es": "el empleado",
+      "ru": "сотрудник, работник",
+      "pos": "n",
+      "cat": "trabajo"
+    },
+    {
+      "id": "familia-enemigo",
+      "es": "el enemigo",
+      "ru": "враг",
+      "pos": "n",
+      "cat": "familia"
+    },
+    {
+      "id": "lugar-salida",
+      "es": "la salida",
+      "ru": "выход",
+      "pos": "n",
+      "cat": "lugar"
+    },
+    {
+      "id": "transp-ida",
+      "es": "la ida",
+      "ru": "дорога туда",
+      "pos": "n",
+      "cat": "transporte"
+    },
+    {
+      "id": "transp-vuelta",
+      "es": "la vuelta",
+      "ru": "дорога обратно",
+      "pos": "n",
+      "cat": "transporte"
+    },
+    {
+      "id": "salud-salud",
+      "es": "la salud",
+      "ru": "здоровье",
+      "pos": "n",
+      "cat": "salud"
+    },
+    {
+      "id": "salud-enfermedad",
+      "es": "la enfermedad",
+      "ru": "болезнь",
+      "pos": "n",
+      "cat": "salud"
+    },
+    {
+      "id": "natur-oscuridad",
+      "es": "la oscuridad",
+      "ru": "темнота",
+      "pos": "n",
+      "cat": "naturaleza"
+    },
+    {
+      "id": "casa-silencio",
+      "es": "el silencio",
+      "ru": "тишина",
+      "pos": "n",
+      "cat": "casa"
+    },
+    {
+      "id": "conec-bien",
+      "es": "bien",
+      "ru": "хорошо",
+      "pos": "adv",
+      "cat": "conectores"
+    },
+    {
+      "id": "conec-mal",
+      "es": "mal",
+      "ru": "плохо",
+      "pos": "adv",
+      "cat": "conectores"
+    },
+    {
+      "id": "conec-despacio",
+      "es": "despacio",
+      "ru": "медленно",
+      "pos": "adv",
+      "cat": "conectores"
+    },
+    {
+      "id": "conec-en-voz-alta",
+      "es": "en voz alta",
+      "ru": "вслух, громко",
+      "pos": "phrase",
+      "cat": "conectores"
+    },
+    {
+      "id": "conec-nada",
+      "es": "nada",
+      "ru": "ничего",
+      "pos": "phrase",
+      "cat": "conectores"
+    },
+    {
+      "id": "conec-todo",
+      "es": "todo",
+      "ru": "всё",
+      "pos": "phrase",
+      "cat": "conectores"
+    },
+    {
+      "id": "conec-alguien",
+      "es": "alguien",
+      "ru": "кто-то, кто-нибудь",
+      "pos": "phrase",
+      "cat": "conectores"
+    },
+    {
+      "id": "conec-con",
+      "es": "con",
+      "ru": "с кем-то, с чем-то",
+      "pos": "phrase",
+      "cat": "conectores"
+    },
+    {
+      "id": "conec-sin",
+      "es": "sin",
+      "ru": "без",
+      "pos": "phrase",
+      "cat": "conectores"
+    },
+    {
+      "id": "conec-por-separado",
+      "es": "por separado",
+      "ru": "по отдельности",
+      "pos": "phrase",
+      "cat": "conectores"
+    },
+    {
+      "id": "lugar-detras",
+      "es": "detrás de",
+      "ru": "позади, за",
+      "pos": "phrase",
+      "cat": "lugar"
+    },
+    {
+      "id": "lugar-encima",
+      "es": "encima de",
+      "ru": "поверх, на",
+      "pos": "phrase",
+      "cat": "lugar"
+    },
+    {
+      "id": "lugar-debajo",
+      "es": "debajo de",
+      "ru": "под",
+      "pos": "phrase",
+      "cat": "lugar"
+    },
+    {
+      "id": "lugar-adelante",
+      "es": "adelante",
+      "ru": "вперёд",
+      "pos": "adv",
+      "cat": "lugar"
+    },
+    {
+      "id": "lugar-atras",
+      "es": "atrás",
+      "ru": "назад",
+      "pos": "adv",
+      "cat": "lugar"
+    },
+    {
+      "id": "tiempo-hasta",
+      "es": "hasta",
+      "ru": "до (какого-то момента)",
+      "pos": "phrase",
+      "cat": "tiempo"
+    },
+    {
+      "id": "tiempo-al-principio",
+      "es": "al principio",
+      "ru": "сначала, вначале",
+      "pos": "phrase",
+      "cat": "tiempo"
+    },
+    {
+      "id": "compr-con-tarjeta",
+      "es": "con tarjeta",
+      "ru": "картой — об оплате",
+      "pos": "phrase",
+      "cat": "compras"
+    },
+    {
+      "id": "rest-con-gas",
+      "es": "con gas",
+      "ru": "с газом — о воде",
+      "pos": "phrase",
+      "cat": "restaurante"
+    },
+    {
+      "id": "rest-sin-gas",
+      "es": "sin gas",
+      "ru": "без газа — о воде",
+      "pos": "phrase",
+      "cat": "restaurante"
     }
   ],
   "pairs": [
@@ -9905,6 +10865,902 @@
       "words": [
         "verb-ordenar",
         "trab-ordenador"
+      ]
+    },
+    {
+      "id": "opp-nacer-morir",
+      "kind": "opposite",
+      "words": [
+        "verb-nacer",
+        "verb-morir"
+      ]
+    },
+    {
+      "id": "opp-casarse-divorciarse",
+      "kind": "opposite",
+      "words": [
+        "verb-casarse",
+        "verb-divorciarse"
+      ]
+    },
+    {
+      "id": "opp-gastar-ahorrar",
+      "kind": "opposite",
+      "words": [
+        "verb-gastar",
+        "verb-ahorrar"
+      ]
+    },
+    {
+      "id": "opp-permitir-prohibir",
+      "kind": "opposite",
+      "words": [
+        "verb-permitir",
+        "verb-prohibir"
+      ]
+    },
+    {
+      "id": "opp-romper-arreglar",
+      "kind": "opposite",
+      "words": [
+        "verb-romper",
+        "verb-arreglar"
+      ]
+    },
+    {
+      "id": "opp-enviar-recibir",
+      "kind": "opposite",
+      "words": [
+        "verb-enviar",
+        "verb-recibir"
+      ]
+    },
+    {
+      "id": "opp-prestar-devolver",
+      "kind": "opposite",
+      "words": [
+        "verb-prestar",
+        "verb-devolver"
+      ]
+    },
+    {
+      "id": "opp-seguir-parar",
+      "kind": "opposite",
+      "words": [
+        "verb-seguir",
+        "verb-parar"
+      ]
+    },
+    {
+      "id": "opp-gritar-susurrar",
+      "kind": "opposite",
+      "words": [
+        "verb-gritar",
+        "verb-susurrar"
+      ]
+    },
+    {
+      "id": "opp-aparecer-desaparecer",
+      "kind": "opposite",
+      "words": [
+        "verb-aparecer",
+        "verb-desaparecer"
+      ]
+    },
+    {
+      "id": "opp-aumentar-disminuir",
+      "kind": "opposite",
+      "words": [
+        "verb-aumentar",
+        "verb-disminuir"
+      ]
+    },
+    {
+      "id": "opp-mejorar-empeorar",
+      "kind": "opposite",
+      "words": [
+        "verb-mejorar",
+        "verb-empeorar"
+      ]
+    },
+    {
+      "id": "opp-aceptar-rechazar",
+      "kind": "opposite",
+      "words": [
+        "verb-aceptar",
+        "verb-rechazar"
+      ]
+    },
+    {
+      "id": "opp-enfadarse-calmarse",
+      "kind": "opposite",
+      "words": [
+        "verb-enfadarse",
+        "verb-calmarse"
+      ]
+    },
+    {
+      "id": "opp-acertar-equivocarse",
+      "kind": "opposite",
+      "words": [
+        "verb-acertar",
+        "verb-equivocarse"
+      ]
+    },
+    {
+      "id": "opp-engordar-adelgazar",
+      "kind": "opposite",
+      "words": [
+        "verb-engordar",
+        "verb-adelgazar"
+      ]
+    },
+    {
+      "id": "opp-limpiar-ensuciar",
+      "kind": "opposite",
+      "words": [
+        "verb-limpiar",
+        "verb-ensuciar"
+      ]
+    },
+    {
+      "id": "opp-saludar-despedirse",
+      "kind": "opposite",
+      "words": [
+        "verb-saludar",
+        "verb-despedirse"
+      ]
+    },
+    {
+      "id": "opp-contratar-despedir",
+      "kind": "opposite",
+      "words": [
+        "trab-contratar",
+        "verb-despedir"
+      ]
+    },
+    {
+      "id": "opp-despertarse-dormirse",
+      "kind": "opposite",
+      "words": [
+        "rutina-despertarse",
+        "rutina-dormirse"
+      ]
+    },
+    {
+      "id": "opp-vestirse-desvestirse",
+      "kind": "opposite",
+      "words": [
+        "rutina-vestirse",
+        "rutina-desvestirse"
+      ]
+    },
+    {
+      "id": "opp-madrugar-trasnochar",
+      "kind": "opposite",
+      "words": [
+        "rutina-madrugar",
+        "rutina-trasnochar"
+      ]
+    },
+    {
+      "id": "opp-ponerse-quitarse",
+      "kind": "opposite",
+      "words": [
+        "ropa-ponerse",
+        "ropa-quitarse"
+      ]
+    },
+    {
+      "id": "opp-acelerar-frenar",
+      "kind": "opposite",
+      "words": [
+        "transp-acelerar",
+        "transp-frenar"
+      ]
+    },
+    {
+      "id": "opp-despegar-aterrizar",
+      "kind": "opposite",
+      "words": [
+        "transp-despegar",
+        "transp-aterrizar"
+      ]
+    },
+    {
+      "id": "opp-rico-pobre",
+      "kind": "opposite",
+      "words": [
+        "adje-rico",
+        "adje-pobre"
+      ]
+    },
+    {
+      "id": "opp-duro-blando",
+      "kind": "opposite",
+      "words": [
+        "adje-duro",
+        "adje-blando"
+      ]
+    },
+    {
+      "id": "opp-pesado-ligero",
+      "kind": "opposite",
+      "words": [
+        "adje-pesado",
+        "adje-ligero"
+      ]
+    },
+    {
+      "id": "opp-simpatico-antipatico",
+      "kind": "opposite",
+      "words": [
+        "adje-simpatico",
+        "adje-antipatico"
+      ]
+    },
+    {
+      "id": "opp-educado-maleducado",
+      "kind": "opposite",
+      "words": [
+        "adje-educado",
+        "adje-maleducado"
+      ]
+    },
+    {
+      "id": "opp-generoso-tacano",
+      "kind": "opposite",
+      "words": [
+        "adje-generoso",
+        "adje-tacano"
+      ]
+    },
+    {
+      "id": "opp-valiente-cobarde",
+      "kind": "opposite",
+      "words": [
+        "adje-valiente",
+        "adje-cobarde"
+      ]
+    },
+    {
+      "id": "opp-trabajador-perezoso",
+      "kind": "opposite",
+      "words": [
+        "adje-trabajador",
+        "adje-perezoso"
+      ]
+    },
+    {
+      "id": "opp-inteligente-tonto",
+      "kind": "opposite",
+      "words": [
+        "adje-inteligente",
+        "adje-tonto"
+      ]
+    },
+    {
+      "id": "opp-ocupado-libre",
+      "kind": "opposite",
+      "words": [
+        "adje-ocupado",
+        "adje-libre"
+      ]
+    },
+    {
+      "id": "opp-encendido-apagado",
+      "kind": "opposite",
+      "words": [
+        "adje-encendido",
+        "adje-apagado"
+      ]
+    },
+    {
+      "id": "opp-vivo-muerto",
+      "kind": "opposite",
+      "words": [
+        "adje-vivo",
+        "adje-muerto"
+      ]
+    },
+    {
+      "id": "opp-igual-diferente",
+      "kind": "opposite",
+      "words": [
+        "adje-igual",
+        "adje-diferente"
+      ]
+    },
+    {
+      "id": "opp-primero-ultimo",
+      "kind": "opposite",
+      "words": [
+        "adje-primero",
+        "adje-ultimo"
+      ]
+    },
+    {
+      "id": "opp-publico-privado",
+      "kind": "opposite",
+      "words": [
+        "adje-publico",
+        "adje-privado"
+      ]
+    },
+    {
+      "id": "opp-peligroso-seguro",
+      "kind": "opposite",
+      "words": [
+        "adje-peligroso",
+        "adje-seguro"
+      ]
+    },
+    {
+      "id": "opp-posible-imposible",
+      "kind": "opposite",
+      "words": [
+        "adje-posible",
+        "adje-imposible"
+      ]
+    },
+    {
+      "id": "opp-correcto-incorrecto",
+      "kind": "opposite",
+      "words": [
+        "adje-correcto",
+        "adje-incorrecto"
+      ]
+    },
+    {
+      "id": "opp-verdadero-falso",
+      "kind": "opposite",
+      "words": [
+        "adje-verdadero",
+        "adje-falso"
+      ]
+    },
+    {
+      "id": "opp-normal-extrano",
+      "kind": "opposite",
+      "words": [
+        "adje-normal",
+        "adje-extrano"
+      ]
+    },
+    {
+      "id": "opp-util-inutil",
+      "kind": "opposite",
+      "words": [
+        "adje-util",
+        "adje-inutil"
+      ]
+    },
+    {
+      "id": "opp-rubio-moreno",
+      "kind": "opposite",
+      "words": [
+        "adje-rubio",
+        "adje-moreno"
+      ]
+    },
+    {
+      "id": "opp-cansado-descansado",
+      "kind": "opposite",
+      "words": [
+        "adje-cansado",
+        "adje-descansado"
+      ]
+    },
+    {
+      "id": "opp-ordenado-desordenado",
+      "kind": "opposite",
+      "words": [
+        "adje-ordenado",
+        "adje-desordenado"
+      ]
+    },
+    {
+      "id": "opp-conocido-desconocido",
+      "kind": "opposite",
+      "words": [
+        "adje-conocido",
+        "adje-desconocido"
+      ]
+    },
+    {
+      "id": "opp-mojado-seco",
+      "kind": "opposite",
+      "words": [
+        "adje-mojado",
+        "clima-seco"
+      ]
+    },
+    {
+      "id": "opp-dulce-salado",
+      "kind": "opposite",
+      "words": [
+        "comida-dulce",
+        "comida-salado"
+      ]
+    },
+    {
+      "id": "opp-sano-enferma",
+      "kind": "opposite",
+      "words": [
+        "salud-sano",
+        "salud-enferma"
+      ]
+    },
+    {
+      "id": "opp-anterior-proximo",
+      "kind": "opposite",
+      "words": [
+        "tiempo-anterior",
+        "tiempo-proximo"
+      ]
+    },
+    {
+      "id": "opp-vida-muerte",
+      "kind": "opposite",
+      "words": [
+        "pres-vida",
+        "concep-muerte"
+      ]
+    },
+    {
+      "id": "opp-amor-odio",
+      "kind": "opposite",
+      "words": [
+        "concep-amor",
+        "concep-odio"
+      ]
+    },
+    {
+      "id": "opp-alegria-tristeza",
+      "kind": "opposite",
+      "words": [
+        "concep-alegria",
+        "concep-tristeza"
+      ]
+    },
+    {
+      "id": "opp-guerra-paz",
+      "kind": "opposite",
+      "words": [
+        "concep-guerra",
+        "concep-paz"
+      ]
+    },
+    {
+      "id": "opp-exito-fracaso",
+      "kind": "opposite",
+      "words": [
+        "concep-exito",
+        "concep-fracaso"
+      ]
+    },
+    {
+      "id": "opp-problema-solucion",
+      "kind": "opposite",
+      "words": [
+        "concep-problema",
+        "concep-solucion"
+      ]
+    },
+    {
+      "id": "opp-ventaja-desventaja",
+      "kind": "opposite",
+      "words": [
+        "concep-ventaja",
+        "concep-desventaja"
+      ]
+    },
+    {
+      "id": "opp-principio-final",
+      "kind": "opposite",
+      "words": [
+        "concep-principio",
+        "concep-final"
+      ]
+    },
+    {
+      "id": "opp-dia-noche-n",
+      "kind": "opposite",
+      "words": [
+        "tiempo-dia",
+        "tiempo-noche-n"
+      ]
+    },
+    {
+      "id": "opp-pasado-futuro",
+      "kind": "opposite",
+      "words": [
+        "tiempo-pasado",
+        "tiempo-futuro"
+      ]
+    },
+    {
+      "id": "opp-pregunta-respuesta",
+      "kind": "opposite",
+      "words": [
+        "trab-pregunta",
+        "trab-respuesta"
+      ]
+    },
+    {
+      "id": "opp-jefe-empleado",
+      "kind": "opposite",
+      "words": [
+        "trab-jefe",
+        "trab-empleado"
+      ]
+    },
+    {
+      "id": "opp-amigo-enemigo",
+      "kind": "opposite",
+      "words": [
+        "familia-amigo",
+        "familia-enemigo"
+      ]
+    },
+    {
+      "id": "opp-entrada-salida",
+      "kind": "opposite",
+      "words": [
+        "ocio-entrada",
+        "lugar-salida"
+      ]
+    },
+    {
+      "id": "opp-ida-vuelta",
+      "kind": "opposite",
+      "words": [
+        "transp-ida",
+        "transp-vuelta"
+      ]
+    },
+    {
+      "id": "opp-salud-enfermedad",
+      "kind": "opposite",
+      "words": [
+        "salud-salud",
+        "salud-enfermedad"
+      ]
+    },
+    {
+      "id": "opp-luz-oscuridad",
+      "kind": "opposite",
+      "words": [
+        "casa-luz",
+        "natur-oscuridad"
+      ]
+    },
+    {
+      "id": "opp-ruido-silencio",
+      "kind": "opposite",
+      "words": [
+        "casa-ruido",
+        "casa-silencio"
+      ]
+    },
+    {
+      "id": "opp-bien-mal",
+      "kind": "opposite",
+      "words": [
+        "conec-bien",
+        "conec-mal"
+      ]
+    },
+    {
+      "id": "opp-rapidamente-despacio",
+      "kind": "opposite",
+      "words": [
+        "conec-rapidamente",
+        "conec-despacio"
+      ]
+    },
+    {
+      "id": "opp-en-voz-alta-en-voz-baja",
+      "kind": "opposite",
+      "words": [
+        "conec-en-voz-alta",
+        "conec-en-voz-baja"
+      ]
+    },
+    {
+      "id": "opp-algo-nada",
+      "kind": "opposite",
+      "words": [
+        "conec-algo",
+        "conec-nada"
+      ]
+    },
+    {
+      "id": "opp-todo-nada",
+      "kind": "opposite",
+      "words": [
+        "conec-todo",
+        "conec-nada"
+      ]
+    },
+    {
+      "id": "opp-alguien-nadie",
+      "kind": "opposite",
+      "words": [
+        "conec-alguien",
+        "conec-nadie"
+      ]
+    },
+    {
+      "id": "opp-con-sin",
+      "kind": "opposite",
+      "words": [
+        "conec-con",
+        "conec-sin"
+      ]
+    },
+    {
+      "id": "opp-juntos-por-separado",
+      "kind": "opposite",
+      "words": [
+        "conec-juntos",
+        "conec-por-separado"
+      ]
+    },
+    {
+      "id": "opp-delante-detras",
+      "kind": "opposite",
+      "words": [
+        "lugar-delante",
+        "lugar-detras"
+      ]
+    },
+    {
+      "id": "opp-encima-debajo",
+      "kind": "opposite",
+      "words": [
+        "lugar-encima",
+        "lugar-debajo"
+      ]
+    },
+    {
+      "id": "opp-adelante-atras",
+      "kind": "opposite",
+      "words": [
+        "lugar-adelante",
+        "lugar-atras"
+      ]
+    },
+    {
+      "id": "opp-desde-hasta",
+      "kind": "opposite",
+      "words": [
+        "tiempo-desde",
+        "tiempo-hasta"
+      ]
+    },
+    {
+      "id": "opp-al-principio-finalmente",
+      "kind": "opposite",
+      "words": [
+        "tiempo-al-principio",
+        "tiempo-finalmente"
+      ]
+    },
+    {
+      "id": "opp-en-efectivo-con-tarjeta",
+      "kind": "opposite",
+      "words": [
+        "compr-en-efectivo",
+        "compr-con-tarjeta"
+      ]
+    },
+    {
+      "id": "opp-con-gas-sin-gas",
+      "kind": "opposite",
+      "words": [
+        "rest-con-gas",
+        "rest-sin-gas"
+      ]
+    },
+    {
+      "id": "opp-perder-encontrar",
+      "kind": "opposite",
+      "words": [
+        "verb-perder",
+        "verb-encontrar"
+      ]
+    },
+    {
+      "id": "opp-se-queda-irse",
+      "kind": "opposite",
+      "words": [
+        "verb-se-queda",
+        "verb-irse"
+      ]
+    },
+    {
+      "id": "opp-creer-dudar",
+      "kind": "opposite",
+      "words": [
+        "verb-creer",
+        "verb-dudar"
+      ]
+    },
+    {
+      "id": "opp-joven-viejo",
+      "kind": "opposite",
+      "words": [
+        "adje-joven",
+        "adje-viejo"
+      ]
+    },
+    {
+      "id": "opp-contento-triste",
+      "kind": "opposite",
+      "words": [
+        "adje-contento",
+        "adje-triste"
+      ]
+    },
+    {
+      "id": "opp-interesante-aburrido",
+      "kind": "opposite",
+      "words": [
+        "adje-interesante",
+        "adje-aburrido"
+      ]
+    },
+    {
+      "id": "opp-tranquilo-nervioso",
+      "kind": "opposite",
+      "words": [
+        "desc-tranquilo",
+        "salud-nervioso"
+      ]
+    },
+    {
+      "id": "opp-claro-oscuro",
+      "kind": "opposite",
+      "words": [
+        "colo-claro",
+        "adje-oscuro"
+      ]
+    },
+    {
+      "id": "opp-casi-siempre-casi-nunca",
+      "kind": "opposite",
+      "words": [
+        "tiempo-casi-siempre",
+        "tiempo-casi-nunca"
+      ]
+    },
+    {
+      "id": "opp-a-menudo-pocas-veces",
+      "kind": "opposite",
+      "words": [
+        "tiempo-a-menudo",
+        "tiempo-pocas-veces"
+      ]
+    },
+    {
+      "id": "opp-a-tiempo-tarde",
+      "kind": "opposite",
+      "words": [
+        "tiempo-a-tiempo",
+        "tiempo-tarde"
+      ]
+    },
+    {
+      "id": "opp-ayer-manana-adv",
+      "kind": "opposite",
+      "words": [
+        "tiempo-ayer",
+        "tiempo-manana-adv"
+      ]
+    },
+    {
+      "id": "opp-manana-noche",
+      "kind": "opposite",
+      "words": [
+        "tiempo-manana",
+        "tiempo-noche"
+      ]
+    },
+    {
+      "id": "opp-antes-de-despues-de",
+      "kind": "opposite",
+      "words": [
+        "tiempo-antes-de",
+        "tiempo-despues-de"
+      ]
+    },
+    {
+      "id": "opp-tambien-tampoco",
+      "kind": "opposite",
+      "words": [
+        "conec-tambien",
+        "conec-tampoco"
+      ]
+    },
+    {
+      "id": "opp-mas-que-menos-que",
+      "kind": "opposite",
+      "words": [
+        "conec-mas-que",
+        "conec-menos-que"
+      ]
+    },
+    {
+      "id": "opp-derecha-izquierda",
+      "kind": "opposite",
+      "words": [
+        "lugar-derecha",
+        "lugar-izquierda"
+      ]
+    },
+    {
+      "id": "opp-hola-adios",
+      "kind": "opposite",
+      "words": [
+        "salu-hola",
+        "salu-adios"
+      ]
+    },
+    {
+      "id": "opp-si-no",
+      "kind": "opposite",
+      "words": [
+        "salu-si",
+        "salu-no"
+      ]
+    },
+    {
+      "id": "opp-trabajo-descanso",
+      "kind": "opposite",
+      "words": [
+        "trab-trabajo",
+        "trab-descanso"
+      ]
+    },
+    {
+      "id": "opp-techo-suelo",
+      "kind": "opposite",
+      "words": [
+        "casa-techo",
+        "casa-suelo"
+      ]
+    },
+    {
+      "id": "opp-ciudad-campo",
+      "kind": "opposite",
+      "words": [
+        "lugar-ciudad",
+        "lugar-campo"
+      ]
+    },
+    {
+      "id": "opp-cielo-tierra",
+      "kind": "opposite",
+      "words": [
+        "natur-cielo",
+        "natur-tierra"
+      ]
+    },
+    {
+      "id": "opp-hace-sol-nublado",
+      "kind": "opposite",
+      "words": [
+        "clima-hace-sol",
+        "clima-nublado"
+      ]
+    },
+    {
+      "id": "opp-tener-calor-tener-frio",
+      "kind": "opposite",
+      "words": [
+        "salud-tener-calor",
+        "salud-tener-frio"
       ]
     }
   ]

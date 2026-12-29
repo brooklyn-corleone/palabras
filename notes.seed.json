@@ -1,5 +1,5 @@
 {
-  "version": 28,
+  "version": 29,
   "groups": {
     "start": "Первые шаги",
     "ser": "Быть и иметь",
@@ -647,7 +647,29 @@
         "verb-ordenar",
         "verb-inventar",
         "verb-completar",
-        "verb-creer"
+        "verb-creer",
+        "verb-gastar",
+        "verb-ahorrar",
+        "verb-permitir",
+        "verb-romper",
+        "verb-arreglar",
+        "verb-prestar",
+        "verb-parar",
+        "verb-gritar",
+        "verb-susurrar",
+        "verb-aumentar",
+        "verb-empeorar",
+        "verb-rechazar",
+        "verb-engordar",
+        "verb-adelgazar",
+        "verb-ensuciar",
+        "verb-saludar",
+        "trab-contratar",
+        "rutina-trasnochar",
+        "transp-acelerar",
+        "transp-frenar",
+        "transp-despegar",
+        "transp-aterrizar"
       ]
     },
     {
@@ -819,7 +841,16 @@
         "rutina-tumbarse",
         "verb-moverse",
         "verb-reunirse",
-        "verb-prepararse"
+        "verb-prepararse",
+        "verb-casarse",
+        "verb-divorciarse",
+        "verb-enfadarse",
+        "verb-calmarse",
+        "verb-equivocarse",
+        "rutina-dormirse",
+        "rutina-desvestirse",
+        "ropa-ponerse",
+        "ropa-quitarse"
       ]
     },
     {
@@ -1429,7 +1460,7 @@
         },
         {
           "kind": "text",
-          "body": "querer — хотеть, empezar — начинать, poder — мочь, dormir — спать, mover — двигать, jugar — играть (u → ue, единственный такой). Так же: preferir — prefiero, sentir — siento, mentir — miento, volver — vuelvo, contar — cuento, volar — vuelo, recordar — recuerdo, soñar — sueño, pensar — pienso, entender — entiendo, perder — pierdo, divertirse — me divierto, morir — muero, costar — cuesta, almorzar — almuerzo, soler — suelo (suelo cenar a las nueve — обычно ужинаю в девять), sentirse — me siento, sentarse — me siento."
+          "body": "querer — хотеть, empezar — начинать, poder — мочь, dormir — спать, mover — двигать, jugar — играть (u → ue, единственный такой). Так же: preferir — prefiero, sentir — siento, mentir — miento, volver — vuelvo, devolver — devuelvo, acertar — acierto, contar — cuento, volar — vuelo, recordar — recuerdo, soñar — sueño, pensar — pienso, entender — entiendo, perder — pierdo, divertirse — me divierto, morir — muero, costar — cuesta, almorzar — almuerzo, soler — suelo (suelo cenar a las nueve — обычно ужинаю в девять), sentirse — me siento, sentarse — me siento."
         },
         {
           "kind": "text",
@@ -1465,7 +1496,9 @@
         "verb-perder",
         "verb-divertirse",
         "verb-morir",
-        "verb-volar"
+        "verb-volar",
+        "verb-devolver",
+        "verb-acertar"
       ]
     },
     {
@@ -1584,13 +1617,16 @@
         },
         {
           "kind": "text",
-          "body": "conocer — быть знакомым, знать (место, человека), conducir — водить машину. Так же producir — produzco, traducir — traduzco, parecer — parezco."
+          "body": "conocer — быть знакомым, знать (место, человека), conducir — водить машину. Так же producir — produzco, traducir — traduzco, parecer — parezco, aparecer — aparezco, desaparecer — desaparezco, nacer — nazco."
         }
       ],
       "words": [
         "transp-conducir",
         "verb-conocer",
-        "verb-producir"
+        "verb-producir",
+        "verb-nacer",
+        "verb-aparecer",
+        "verb-desaparecer"
       ]
     },
     {
@@ -1648,7 +1684,7 @@
         },
         {
           "kind": "text",
-          "body": "huir — убегать, oler — нюхать, пахнуть, cocer — варить. Все глаголы на -uir вставляют y: construir — construyo, destruir — destruyo, sustituir — sustituyo."
+          "body": "huir — убегать, oler — нюхать, пахнуть, cocer — варить. Все глаголы на -uir вставляют y: construir — construyo, destruir — destruyo, sustituir — sustituyo, disminuir — disminuyo."
         },
         {
           "kind": "text",
@@ -1662,7 +1698,8 @@
         "verb-destruir",
         "verb-oler",
         "verb-cocer",
-        "verb-sustituir"
+        "verb-sustituir",
+        "verb-disminuir"
       ]
     },
     {
@@ -3073,19 +3110,35 @@
             ],
             [
               "al lado — рядом",
-              "al lado de la casa — рядом с домом"
+              "al lado del bar — рядом с баром"
             ],
             [
               "alrededor — вокруг, около",
-              "alrededor de las ocho — около восьми"
+              "alrededor de las 8 — около 8"
             ],
             [
               "cerca — близко",
-              "cerca de aquí — недалеко отсюда"
+              "cerca de casa — близко к дому"
             ],
             [
               "lejos — далеко",
               "lejos de casa — далеко от дома"
+            ],
+            [
+              "delante — впереди",
+              "delante del cine — перед кино"
+            ],
+            [
+              "detrás — сзади",
+              "detrás de casa — за домом"
+            ],
+            [
+              "encima — сверху",
+              "encima de la mesa — на столе"
+            ],
+            [
+              "debajo — снизу",
+              "debajo de la mesa — под столом"
             ]
           ]
         },
@@ -3093,6 +3146,12 @@
           "kind": "text",
           "body": "После de идёт инфинитив, а не личная форма: antes de salir, а не antes de sales. С артиклем el предлог сливается: alrededor del parque."
         }
+      ],
+      "words": [
+        "lugar-delante",
+        "lugar-detras",
+        "lugar-encima",
+        "lugar-debajo"
       ]
     },
     {
@@ -3307,7 +3366,8 @@
           "items": [
             "с кем — con mis amigos",
             "чем — con un cuchillo",
-            "с чем (о еде) — café con leche"
+            "с чем (о еде) — café con leche",
+            "наоборот, без — café sin azúcar"
           ]
         },
         {
@@ -3320,6 +3380,10 @@
           "title": "Исключение",
           "body": "a pie — пешком, хотя транспорт идёт с en: voy en coche, voy en metro, но voy a pie."
         }
+      ],
+      "words": [
+        "conec-con",
+        "conec-sin"
       ]
     },
     {
