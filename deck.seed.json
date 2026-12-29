@@ -1,5 +1,5 @@
 {
-  "version": 45,
+  "version": 46,
   "categories": {
     "verbos": "Глаголы",
     "familia": "Семья",
@@ -19,6 +19,8 @@
     "conectores": "Наречия и связки",
     "presentarse": "Знакомство",
     "animales": "Животные",
+    "plantas": "Растения",
+    "naturaleza": "Природа",
     "trabajo": "Учёба и работа",
     "comida": "Еда и напитки",
     "clima": "Погода",
@@ -28,6 +30,117 @@
     "ocio": "Досуг"
   },
   "lists": [
+    {
+      "id": "2026-12-29-futuro",
+      "title": "Futuro: ir a y futuro simple",
+      "date": "2026-12-29",
+      "words": [
+        "verb-volar",
+        "verb-celebrar",
+        "verb-cumplir-anos",
+        "verb-reservar",
+        "verb-prometer",
+        "verb-ordenar",
+        "verb-inventar",
+        "verb-corregir",
+        "verb-completar",
+        "verb-creer",
+        "verb-caber",
+        "verb-valer",
+        "ocio-pasar-vacaciones",
+        "ocio-ir-vacaciones",
+        "ocio-ir-acampada",
+        "ocio-exposicion",
+        "ocio-museo",
+        "ocio-arbol-navidad",
+        "transp-autocaravana",
+        "transp-hotel",
+        "comida-paella",
+        "conec-ya",
+        "conec-todavia",
+        "conec-quizas",
+        "conec-seguro-que",
+        "conec-creo-que",
+        "conec-lo-mismo",
+        "conec-espero-que-si",
+        "salu-que-bien",
+        "salu-no-te-preocupes",
+        "preg-cuanto-tiempo",
+        "tiempo-futuro",
+        "tiempo-dentro-de",
+        "adje-famoso",
+        "adje-especial",
+        "adje-increible",
+        "adje-inesperado",
+        "adje-aburrido",
+        "trab-educacion",
+        "trab-robot",
+        "trab-artista",
+        "trab-historia",
+        "trab-frase",
+        "trab-error",
+        "trab-promesa",
+        "familia-abuelos",
+        "familia-gente",
+        "familia-mejor-amigo",
+        "pres-vida",
+        "pres-frances",
+        "pres-italiano",
+        "pres-aleman",
+        "compr-millon",
+        "lugar-pais",
+        "natur-cielo",
+        "natur-planeta",
+        "verb-ir",
+        "verb-viajar",
+        "verb-estudiar",
+        "verb-visitar",
+        "verb-construir",
+        "verb-conocer",
+        "verb-buscar",
+        "verb-encontrar",
+        "verb-sustituir",
+        "verb-ganar",
+        "verb-perder",
+        "verb-practicar",
+        "verb-empezar",
+        "verb-aprender",
+        "verb-ayudar",
+        "verb-preocuparse",
+        "verb-olvidar",
+        "verb-se-queda",
+        "verb-decide",
+        "trab-aprobar",
+        "trab-examen",
+        "trab-deberes",
+        "trab-ordenador",
+        "ocio-ir-compras",
+        "ocio-ir-cine",
+        "ocio-pelicula",
+        "ocio-quedar-amigos",
+        "clima-nube",
+        "clima-llover",
+        "clima-prediccion",
+        "clima-hace-calor",
+        "salud-hambre",
+        "casa-llave",
+        "casa-nevera",
+        "adje-desordenado",
+        "adje-interesante",
+        "transp-billete",
+        "pres-cumpleanos",
+        "pres-idioma",
+        "tiempo-plan",
+        "tiempo-algun-dia",
+        "tiempo-proximamente",
+        "tiempo-proximo",
+        "tiempo-esta-noche",
+        "tiempo-esta-tarde",
+        "tiempo-fin-semana",
+        "tiempo-vacaciones",
+        "tiempo-temprano"
+      ]
+    },
     {
       "id": "2026-12-14-prediccion",
       "title": "La predicción: algún día, próximamente",
@@ -7460,7 +7573,7 @@
       "es": "la flor",
       "ru": "цветок",
       "pos": "n",
-      "cat": "casa"
+      "cat": "plantas"
     },
     {
       "id": "lugar-mar",
@@ -7629,6 +7742,1224 @@
       "ru": "мне это трудно даётся",
       "pos": "phrase",
       "cat": "conectores"
+    },
+    {
+      "id": "verb-volar",
+      "es": "volar",
+      "ru": "летать, лететь",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-celebrar",
+      "es": "celebrar",
+      "ru": "праздновать, отмечать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-cumplir-anos",
+      "es": "cumplir años",
+      "ru": "исполняться — о возрасте",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-reservar",
+      "es": "reservar",
+      "ru": "бронировать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-prometer",
+      "es": "prometer",
+      "ru": "обещать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-ordenar",
+      "es": "ordenar",
+      "ru": "наводить порядок",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-inventar",
+      "es": "inventar",
+      "ru": "придумывать, выдумывать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-corregir",
+      "es": "corregir",
+      "ru": "исправлять",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-completar",
+      "es": "completar",
+      "ru": "дополнять, заполнять",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-creer",
+      "es": "creer",
+      "ru": "верить, полагать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-caber",
+      "es": "caber",
+      "ru": "помещаться, влезать",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "verb-valer",
+      "es": "valer",
+      "ru": "иметь ценность, стоить",
+      "pos": "v",
+      "cat": "verbos"
+    },
+    {
+      "id": "ocio-pasar-vacaciones",
+      "es": "pasar las vacaciones",
+      "ru": "проводить отпуск",
+      "pos": "v",
+      "cat": "ocio"
+    },
+    {
+      "id": "ocio-ir-vacaciones",
+      "es": "ir de vacaciones",
+      "ru": "ездить в отпуск",
+      "pos": "v",
+      "cat": "ocio"
+    },
+    {
+      "id": "ocio-ir-acampada",
+      "es": "ir de acampada",
+      "ru": "ходить в поход с палаткой",
+      "pos": "v",
+      "cat": "ocio"
+    },
+    {
+      "id": "ocio-exposicion",
+      "es": "la exposición",
+      "ru": "выставка",
+      "pos": "n",
+      "cat": "ocio"
+    },
+    {
+      "id": "ocio-museo",
+      "es": "el museo",
+      "ru": "музей",
+      "pos": "n",
+      "cat": "ocio"
+    },
+    {
+      "id": "ocio-arbol-navidad",
+      "es": "el árbol de Navidad",
+      "ru": "новогодняя ёлка",
+      "pos": "n",
+      "cat": "ocio"
+    },
+    {
+      "id": "transp-autocaravana",
+      "es": "la autocaravana",
+      "ru": "дом на колёсах, автодом",
+      "pos": "n",
+      "cat": "transporte"
+    },
+    {
+      "id": "transp-hotel",
+      "es": "el hotel",
+      "ru": "отель, гостиница",
+      "pos": "n",
+      "cat": "transporte"
+    },
+    {
+      "id": "comida-paella",
+      "es": "la paella",
+      "ru": "паэлья",
+      "pos": "n",
+      "cat": "comida"
+    },
+    {
+      "id": "conec-ya",
+      "es": "ya",
+      "ru": "уже",
+      "pos": "adv",
+      "cat": "conectores"
+    },
+    {
+      "id": "conec-todavia",
+      "es": "todavía",
+      "ru": "всё ещё, до сих пор",
+      "pos": "adv",
+      "cat": "conectores"
+    },
+    {
+      "id": "conec-quizas",
+      "es": "quizás",
+      "ru": "может быть",
+      "pos": "adv",
+      "cat": "conectores"
+    },
+    {
+      "id": "conec-seguro-que",
+      "es": "seguro que",
+      "ru": "наверняка, точно",
+      "pos": "phrase",
+      "cat": "conectores"
+    },
+    {
+      "id": "conec-creo-que",
+      "es": "creo que",
+      "ru": "я думаю, что…",
+      "pos": "phrase",
+      "cat": "conectores"
+    },
+    {
+      "id": "conec-lo-mismo",
+      "es": "lo mismo",
+      "ru": "то же самое",
+      "pos": "phrase",
+      "cat": "conectores"
+    },
+    {
+      "id": "conec-espero-que-si",
+      "es": "espero que sí",
+      "ru": "надеюсь, что да",
+      "pos": "phrase",
+      "cat": "conectores"
+    },
+    {
+      "id": "salu-que-bien",
+      "es": "¡qué bien!",
+      "ru": "как здорово!",
+      "pos": "phrase",
+      "cat": "saludos"
+    },
+    {
+      "id": "salu-no-te-preocupes",
+      "es": "no te preocupes",
+      "ru": "не волнуйся",
+      "pos": "phrase",
+      "cat": "saludos"
+    },
+    {
+      "id": "preg-cuanto-tiempo",
+      "es": "¿cuánto tiempo?",
+      "ru": "как долго?",
+      "pos": "phrase",
+      "cat": "preguntas"
+    },
+    {
+      "id": "tiempo-futuro",
+      "es": "el futuro",
+      "ru": "будущее",
+      "pos": "n",
+      "cat": "tiempo"
+    },
+    {
+      "id": "tiempo-dentro-de",
+      "es": "dentro de",
+      "ru": "через — о сроке: … десять лет",
+      "pos": "adv",
+      "cat": "tiempo"
+    },
+    {
+      "id": "adje-famoso",
+      "es": "famoso",
+      "ru": "знаменитый",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-especial",
+      "es": "especial",
+      "ru": "особенный",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-increible",
+      "es": "increíble",
+      "ru": "невероятный",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-inesperado",
+      "es": "inesperado",
+      "ru": "неожиданный",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "adje-aburrido",
+      "es": "aburrido",
+      "ru": "скучный; скучающий",
+      "pos": "adj",
+      "cat": "adjetivos"
+    },
+    {
+      "id": "trab-educacion",
+      "es": "la educación",
+      "ru": "образование",
+      "pos": "n",
+      "cat": "trabajo"
+    },
+    {
+      "id": "trab-robot",
+      "es": "el robot",
+      "ru": "робот",
+      "pos": "n",
+      "cat": "trabajo"
+    },
+    {
+      "id": "trab-artista",
+      "es": "el artista",
+      "ru": "художник, артист",
+      "pos": "n",
+      "cat": "trabajo"
+    },
+    {
+      "id": "trab-historia",
+      "es": "la historia",
+      "ru": "история, рассказ",
+      "pos": "n",
+      "cat": "trabajo"
+    },
+    {
+      "id": "trab-frase",
+      "es": "la frase",
+      "ru": "фраза, предложение",
+      "pos": "n",
+      "cat": "trabajo"
+    },
+    {
+      "id": "trab-error",
+      "es": "el error",
+      "ru": "ошибка",
+      "pos": "n",
+      "cat": "trabajo"
+    },
+    {
+      "id": "trab-promesa",
+      "es": "la promesa",
+      "ru": "обещание",
+      "pos": "n",
+      "cat": "trabajo"
+    },
+    {
+      "id": "familia-abuelos",
+      "es": "los abuelos",
+      "ru": "бабушка и дедушка",
+      "pos": "n",
+      "cat": "familia"
+    },
+    {
+      "id": "familia-gente",
+      "es": "la gente",
+      "ru": "люди",
+      "pos": "n",
+      "cat": "familia"
+    },
+    {
+      "id": "familia-mejor-amigo",
+      "es": "el mejor amigo",
+      "ru": "лучший друг",
+      "pos": "n",
+      "cat": "familia"
+    },
+    {
+      "id": "pres-vida",
+      "es": "la vida",
+      "ru": "жизнь",
+      "pos": "n",
+      "cat": "presentarse"
+    },
+    {
+      "id": "pres-frances",
+      "es": "el francés",
+      "ru": "французский язык",
+      "pos": "n",
+      "cat": "presentarse"
+    },
+    {
+      "id": "pres-italiano",
+      "es": "el italiano",
+      "ru": "итальянский язык",
+      "pos": "n",
+      "cat": "presentarse"
+    },
+    {
+      "id": "pres-aleman",
+      "es": "el alemán",
+      "ru": "немецкий язык",
+      "pos": "n",
+      "cat": "presentarse"
+    },
+    {
+      "id": "compr-millon",
+      "es": "el millón",
+      "ru": "миллион",
+      "pos": "n",
+      "cat": "compras"
+    },
+    {
+      "id": "lugar-pais",
+      "es": "el país",
+      "ru": "страна",
+      "pos": "n",
+      "cat": "lugar"
+    },
+    {
+      "id": "natur-cielo",
+      "es": "el cielo",
+      "ru": "небо",
+      "pos": "n",
+      "cat": "naturaleza"
+    },
+    {
+      "id": "natur-planeta",
+      "es": "el planeta",
+      "ru": "планета",
+      "pos": "n",
+      "cat": "naturaleza"
+    },
+    {
+      "id": "natur-mundo",
+      "es": "el mundo",
+      "ru": "мир, свет — все страны",
+      "pos": "n",
+      "cat": "naturaleza"
+    },
+    {
+      "id": "natur-naturaleza",
+      "es": "la naturaleza",
+      "ru": "природа",
+      "pos": "n",
+      "cat": "naturaleza"
+    },
+    {
+      "id": "natur-tierra",
+      "es": "la tierra",
+      "ru": "земля",
+      "pos": "n",
+      "cat": "naturaleza"
+    },
+    {
+      "id": "natur-luna",
+      "es": "la luna",
+      "ru": "луна",
+      "pos": "n",
+      "cat": "naturaleza"
+    },
+    {
+      "id": "natur-bosque",
+      "es": "el bosque",
+      "ru": "лес",
+      "pos": "n",
+      "cat": "naturaleza"
+    },
+    {
+      "id": "natur-montana",
+      "es": "la montaña",
+      "ru": "гора",
+      "pos": "n",
+      "cat": "naturaleza"
+    },
+    {
+      "id": "natur-rio",
+      "es": "el río",
+      "ru": "река",
+      "pos": "n",
+      "cat": "naturaleza"
+    },
+    {
+      "id": "natur-lago",
+      "es": "el lago",
+      "ru": "озеро",
+      "pos": "n",
+      "cat": "naturaleza"
+    },
+    {
+      "id": "natur-isla",
+      "es": "la isla",
+      "ru": "остров",
+      "pos": "n",
+      "cat": "naturaleza"
+    },
+    {
+      "id": "natur-ola",
+      "es": "la ola",
+      "ru": "волна",
+      "pos": "n",
+      "cat": "naturaleza"
+    },
+    {
+      "id": "natur-arena",
+      "es": "la arena",
+      "ru": "песок",
+      "pos": "n",
+      "cat": "naturaleza"
+    },
+    {
+      "id": "natur-piedra",
+      "es": "la piedra",
+      "ru": "камень",
+      "pos": "n",
+      "cat": "naturaleza"
+    },
+    {
+      "id": "natur-fuego",
+      "es": "el fuego",
+      "ru": "огонь",
+      "pos": "n",
+      "cat": "naturaleza"
+    },
+    {
+      "id": "natur-aire",
+      "es": "el aire",
+      "ru": "воздух",
+      "pos": "n",
+      "cat": "naturaleza"
+    },
+    {
+      "id": "natur-desierto",
+      "es": "el desierto",
+      "ru": "пустыня",
+      "pos": "n",
+      "cat": "naturaleza"
+    },
+    {
+      "id": "anim-vaca",
+      "es": "la vaca",
+      "ru": "корова",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-toro",
+      "es": "el toro",
+      "ru": "бык",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-caballo",
+      "es": "el caballo",
+      "ru": "лошадь, конь",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-burro",
+      "es": "el burro",
+      "ru": "осёл",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-cerdo",
+      "es": "el cerdo",
+      "ru": "свинья",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-oveja",
+      "es": "la oveja",
+      "ru": "овца",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-cabra",
+      "es": "la cabra",
+      "ru": "коза",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-gallina",
+      "es": "la gallina",
+      "ru": "домашняя курица",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-gallo",
+      "es": "el gallo",
+      "ru": "петух",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-pato",
+      "es": "el pato",
+      "ru": "утка",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-conejo",
+      "es": "el conejo",
+      "ru": "кролик",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-raton",
+      "es": "el ratón",
+      "ru": "мышь",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-pajaro",
+      "es": "el pájaro",
+      "ru": "птица",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-paloma",
+      "es": "la paloma",
+      "ru": "голубь",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-loro",
+      "es": "el loro",
+      "ru": "попугай",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-buho",
+      "es": "el búho",
+      "ru": "филин, сова",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-pinguino",
+      "es": "el pingüino",
+      "ru": "пингвин",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-pez",
+      "es": "el pez",
+      "ru": "живая рыба — в воде",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-oso",
+      "es": "el oso",
+      "ru": "медведь",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-lobo",
+      "es": "el lobo",
+      "ru": "волк",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-ciervo",
+      "es": "el ciervo",
+      "ru": "олень",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-ardilla",
+      "es": "la ardilla",
+      "ru": "белка",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-erizo",
+      "es": "el erizo",
+      "ru": "ёж",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-elefante",
+      "es": "el elefante",
+      "ru": "слон",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-mono",
+      "es": "el mono",
+      "ru": "обезьяна",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-jirafa",
+      "es": "la jirafa",
+      "ru": "жираф",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-cebra",
+      "es": "la cebra",
+      "ru": "зебра",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-camello",
+      "es": "el camello",
+      "ru": "верблюд",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-serpiente",
+      "es": "la serpiente",
+      "ru": "змея",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-tortuga",
+      "es": "la tortuga",
+      "ru": "черепаха",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-cocodrilo",
+      "es": "el cocodrilo",
+      "ru": "крокодил",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-delfin",
+      "es": "el delfín",
+      "ru": "дельфин",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-ballena",
+      "es": "la ballena",
+      "ru": "кит",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-tiburon",
+      "es": "el tiburón",
+      "ru": "акула",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-pulpo",
+      "es": "el pulpo",
+      "ru": "осьминог",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-insecto",
+      "es": "el insecto",
+      "ru": "насекомое",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-abeja",
+      "es": "la abeja",
+      "ru": "пчела",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-mariposa",
+      "es": "la mariposa",
+      "ru": "бабочка",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-mosca",
+      "es": "la mosca",
+      "ru": "муха",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-mosquito",
+      "es": "el mosquito",
+      "ru": "комар",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-hormiga",
+      "es": "la hormiga",
+      "ru": "муравей",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "anim-arana",
+      "es": "la araña",
+      "ru": "паук",
+      "pos": "n",
+      "cat": "animales"
+    },
+    {
+      "id": "plant-arbol",
+      "es": "el árbol",
+      "ru": "дерево",
+      "pos": "n",
+      "cat": "plantas"
+    },
+    {
+      "id": "plant-arbusto",
+      "es": "el arbusto",
+      "ru": "куст",
+      "pos": "n",
+      "cat": "plantas"
+    },
+    {
+      "id": "plant-hierba",
+      "es": "la hierba",
+      "ru": "трава",
+      "pos": "n",
+      "cat": "plantas"
+    },
+    {
+      "id": "plant-cesped",
+      "es": "el césped",
+      "ru": "газон",
+      "pos": "n",
+      "cat": "plantas"
+    },
+    {
+      "id": "plant-hoja",
+      "es": "la hoja",
+      "ru": "лист",
+      "pos": "n",
+      "cat": "plantas"
+    },
+    {
+      "id": "plant-rama",
+      "es": "la rama",
+      "ru": "ветка",
+      "pos": "n",
+      "cat": "plantas"
+    },
+    {
+      "id": "plant-raiz",
+      "es": "la raíz",
+      "ru": "корень",
+      "pos": "n",
+      "cat": "plantas"
+    },
+    {
+      "id": "plant-semilla",
+      "es": "la semilla",
+      "ru": "семя, семечко",
+      "pos": "n",
+      "cat": "plantas"
+    },
+    {
+      "id": "plant-rosas",
+      "es": "las rosas",
+      "ru": "розы",
+      "pos": "n",
+      "cat": "plantas"
+    },
+    {
+      "id": "plant-tulipan",
+      "es": "el tulipán",
+      "ru": "тюльпан",
+      "pos": "n",
+      "cat": "plantas"
+    },
+    {
+      "id": "plant-margarita",
+      "es": "la margarita",
+      "ru": "ромашка",
+      "pos": "n",
+      "cat": "plantas"
+    },
+    {
+      "id": "plant-girasol",
+      "es": "el girasol",
+      "ru": "подсолнух",
+      "pos": "n",
+      "cat": "plantas"
+    },
+    {
+      "id": "plant-clavel",
+      "es": "el clavel",
+      "ru": "гвоздика",
+      "pos": "n",
+      "cat": "plantas"
+    },
+    {
+      "id": "plant-ramo",
+      "es": "el ramo de flores",
+      "ru": "букет",
+      "pos": "n",
+      "cat": "plantas"
+    },
+    {
+      "id": "plant-cactus",
+      "es": "el cactus",
+      "ru": "кактус",
+      "pos": "n",
+      "cat": "plantas"
+    },
+    {
+      "id": "plant-palmera",
+      "es": "la palmera",
+      "ru": "пальма",
+      "pos": "n",
+      "cat": "plantas"
+    },
+    {
+      "id": "plant-pino",
+      "es": "el pino",
+      "ru": "сосна",
+      "pos": "n",
+      "cat": "plantas"
+    },
+    {
+      "id": "plant-abeto",
+      "es": "el abeto",
+      "ru": "ель",
+      "pos": "n",
+      "cat": "plantas"
+    },
+    {
+      "id": "plant-roble",
+      "es": "el roble",
+      "ru": "дуб",
+      "pos": "n",
+      "cat": "plantas"
+    },
+    {
+      "id": "plant-olivo",
+      "es": "el olivo",
+      "ru": "оливковое дерево",
+      "pos": "n",
+      "cat": "plantas"
+    },
+    {
+      "id": "plant-seta",
+      "es": "la seta",
+      "ru": "гриб",
+      "pos": "n",
+      "cat": "plantas"
+    },
+    {
+      "id": "colo-color",
+      "es": "el color",
+      "ru": "цвет",
+      "pos": "n",
+      "cat": "colores"
+    },
+    {
+      "id": "colo-beige",
+      "es": "beige",
+      "ru": "бежевый",
+      "pos": "adj",
+      "cat": "colores"
+    },
+    {
+      "id": "colo-turquesa",
+      "es": "turquesa",
+      "ru": "бирюзовый",
+      "pos": "adj",
+      "cat": "colores"
+    },
+    {
+      "id": "colo-granate",
+      "es": "granate",
+      "ru": "бордовый",
+      "pos": "adj",
+      "cat": "colores"
+    },
+    {
+      "id": "colo-lila",
+      "es": "lila",
+      "ru": "сиреневый",
+      "pos": "adj",
+      "cat": "colores"
+    },
+    {
+      "id": "colo-dorado",
+      "es": "dorado",
+      "ru": "золотистый",
+      "pos": "adj",
+      "cat": "colores"
+    },
+    {
+      "id": "colo-plateado",
+      "es": "plateado",
+      "ru": "серебристый",
+      "pos": "adj",
+      "cat": "colores"
+    },
+    {
+      "id": "colo-claro",
+      "es": "claro",
+      "ru": "светлого тона — о цвете",
+      "pos": "adj",
+      "cat": "colores"
+    },
+    {
+      "id": "colo-azul-claro",
+      "es": "azul claro",
+      "ru": "светло-синий",
+      "pos": "adj",
+      "cat": "colores"
+    },
+    {
+      "id": "colo-azul-oscuro",
+      "es": "azul oscuro",
+      "ru": "тёмно-синий",
+      "pos": "adj",
+      "cat": "colores"
+    },
+    {
+      "id": "colo-de-colores",
+      "es": "de colores",
+      "ru": "разноцветный",
+      "pos": "phrase",
+      "cat": "colores"
+    },
+    {
+      "id": "clima-que-tiempo",
+      "es": "¿qué tiempo hace?",
+      "ru": "какая сейчас погода?",
+      "pos": "phrase",
+      "cat": "clima"
+    },
+    {
+      "id": "clima-mal-tiempo",
+      "es": "hace mal tiempo",
+      "ru": "плохая погода",
+      "pos": "phrase",
+      "cat": "clima"
+    },
+    {
+      "id": "clima-hace-viento",
+      "es": "hace viento",
+      "ru": "ветрено",
+      "pos": "phrase",
+      "cat": "clima"
+    },
+    {
+      "id": "clima-hace-fresco",
+      "es": "hace fresco",
+      "ru": "прохладно",
+      "pos": "phrase",
+      "cat": "clima"
+    },
+    {
+      "id": "clima-nublado",
+      "es": "está nublado",
+      "ru": "облачно, пасмурно",
+      "pos": "phrase",
+      "cat": "clima"
+    },
+    {
+      "id": "clima-nevar",
+      "es": "nevar",
+      "ru": "сыпать — о снеге",
+      "pos": "v",
+      "cat": "clima"
+    },
+    {
+      "id": "clima-viento",
+      "es": "el viento",
+      "ru": "ветер",
+      "pos": "n",
+      "cat": "clima"
+    },
+    {
+      "id": "clima-lluvia",
+      "es": "la lluvia",
+      "ru": "дождь",
+      "pos": "n",
+      "cat": "clima"
+    },
+    {
+      "id": "clima-nieve",
+      "es": "la nieve",
+      "ru": "снег",
+      "pos": "n",
+      "cat": "clima"
+    },
+    {
+      "id": "clima-hielo",
+      "es": "el hielo",
+      "ru": "лёд",
+      "pos": "n",
+      "cat": "clima"
+    },
+    {
+      "id": "clima-tormenta",
+      "es": "la tormenta",
+      "ru": "гроза, буря",
+      "pos": "n",
+      "cat": "clima"
+    },
+    {
+      "id": "clima-trueno",
+      "es": "el trueno",
+      "ru": "гром",
+      "pos": "n",
+      "cat": "clima"
+    },
+    {
+      "id": "clima-rayo",
+      "es": "el rayo",
+      "ru": "молния; луч",
+      "pos": "n",
+      "cat": "clima"
+    },
+    {
+      "id": "clima-niebla",
+      "es": "la niebla",
+      "ru": "туман",
+      "pos": "n",
+      "cat": "clima"
+    },
+    {
+      "id": "clima-arcoiris",
+      "es": "el arcoíris",
+      "ru": "радуга",
+      "pos": "n",
+      "cat": "clima"
+    },
+    {
+      "id": "clima-calor",
+      "es": "el calor",
+      "ru": "жара",
+      "pos": "n",
+      "cat": "clima"
+    },
+    {
+      "id": "clima-grado",
+      "es": "el grado",
+      "ru": "градус",
+      "pos": "n",
+      "cat": "clima"
+    },
+    {
+      "id": "clima-temperatura",
+      "es": "la temperatura",
+      "ru": "температура",
+      "pos": "n",
+      "cat": "clima"
+    },
+    {
+      "id": "clima-clima",
+      "es": "el clima",
+      "ru": "климат",
+      "pos": "n",
+      "cat": "clima"
+    },
+    {
+      "id": "clima-paraguas",
+      "es": "el paraguas",
+      "ru": "зонт",
+      "pos": "n",
+      "cat": "clima"
+    },
+    {
+      "id": "clima-humedo",
+      "es": "húmedo",
+      "ru": "влажный",
+      "pos": "adj",
+      "cat": "clima"
+    },
+    {
+      "id": "clima-seco",
+      "es": "seco",
+      "ru": "сухой",
+      "pos": "adj",
+      "cat": "clima"
+    },
+    {
+      "id": "cal-primavera",
+      "es": "la primavera",
+      "ru": "весна",
+      "pos": "n",
+      "cat": "calendario"
+    },
+    {
+      "id": "cal-otono",
+      "es": "el otoño",
+      "ru": "осень",
+      "pos": "n",
+      "cat": "calendario"
+    },
+    {
+      "id": "cal-estacion-ano",
+      "es": "la estación del año",
+      "ru": "время года",
+      "pos": "n",
+      "cat": "calendario"
+    },
+    {
+      "id": "lugar-norte",
+      "es": "el norte",
+      "ru": "север",
+      "pos": "n",
+      "cat": "lugar"
+    },
+    {
+      "id": "lugar-sur",
+      "es": "el sur",
+      "ru": "юг",
+      "pos": "n",
+      "cat": "lugar"
+    },
+    {
+      "id": "lugar-este",
+      "es": "el este",
+      "ru": "восток",
+      "pos": "n",
+      "cat": "lugar"
+    },
+    {
+      "id": "lugar-oeste",
+      "es": "el oeste",
+      "ru": "запад",
+      "pos": "n",
+      "cat": "lugar"
     }
   ],
   "pairs": [
@@ -8358,6 +9689,222 @@
       "words": [
         "verb-aburrirse",
         "verb-divertirse"
+      ]
+    },
+    {
+      "id": "opp-calor-frio",
+      "kind": "opposite",
+      "words": [
+        "clima-hace-calor",
+        "clima-hace-frio"
+      ]
+    },
+    {
+      "id": "opp-buen-mal-tiempo",
+      "kind": "opposite",
+      "words": [
+        "clima-buen-tiempo",
+        "clima-mal-tiempo"
+      ]
+    },
+    {
+      "id": "opp-humedo-seco",
+      "kind": "opposite",
+      "words": [
+        "clima-humedo",
+        "clima-seco"
+      ]
+    },
+    {
+      "id": "opp-sol-luna",
+      "kind": "opposite",
+      "words": [
+        "clima-sol",
+        "natur-luna"
+      ]
+    },
+    {
+      "id": "opp-verano-invierno",
+      "kind": "opposite",
+      "words": [
+        "cal-verano",
+        "cal-invierno"
+      ]
+    },
+    {
+      "id": "opp-primavera-otono",
+      "kind": "opposite",
+      "words": [
+        "cal-primavera",
+        "cal-otono"
+      ]
+    },
+    {
+      "id": "opp-norte-sur",
+      "kind": "opposite",
+      "words": [
+        "lugar-norte",
+        "lugar-sur"
+      ]
+    },
+    {
+      "id": "opp-este-oeste",
+      "kind": "opposite",
+      "words": [
+        "lugar-este",
+        "lugar-oeste"
+      ]
+    },
+    {
+      "id": "opp-divertido-aburrido",
+      "kind": "opposite",
+      "words": [
+        "adje-divertido",
+        "adje-aburrido"
+      ]
+    },
+    {
+      "id": "opp-azul-claro-oscuro",
+      "kind": "opposite",
+      "words": [
+        "colo-azul-claro",
+        "colo-azul-oscuro"
+      ]
+    },
+    {
+      "id": "sim-oveja-oreja",
+      "kind": "similar",
+      "words": [
+        "anim-oveja",
+        "cuerpo-oreja"
+      ]
+    },
+    {
+      "id": "sim-oveja-abeja",
+      "kind": "similar",
+      "words": [
+        "anim-oveja",
+        "anim-abeja"
+      ]
+    },
+    {
+      "id": "sim-pato-plato",
+      "kind": "similar",
+      "words": [
+        "anim-pato",
+        "casa-plato"
+      ]
+    },
+    {
+      "id": "sim-mosca-mosquito",
+      "kind": "similar",
+      "words": [
+        "anim-mosca",
+        "anim-mosquito"
+      ]
+    },
+    {
+      "id": "sim-caballo-cebolla",
+      "kind": "similar",
+      "words": [
+        "anim-caballo",
+        "comida-cebolla"
+      ]
+    },
+    {
+      "id": "sim-pez-pescado",
+      "kind": "similar",
+      "words": [
+        "anim-pez",
+        "comida-pescado"
+      ]
+    },
+    {
+      "id": "sim-rana-rama",
+      "kind": "similar",
+      "words": [
+        "anim-rana",
+        "plant-rama"
+      ]
+    },
+    {
+      "id": "sim-oso-ojo",
+      "kind": "similar",
+      "words": [
+        "anim-oso",
+        "cuerpo-ojos"
+      ]
+    },
+    {
+      "id": "sim-cielo-suelo",
+      "kind": "similar",
+      "words": [
+        "natur-cielo",
+        "casa-suelo"
+      ]
+    },
+    {
+      "id": "sim-ola-hola",
+      "kind": "similar",
+      "words": [
+        "natur-ola",
+        "salu-hola"
+      ]
+    },
+    {
+      "id": "sim-piedra-pierna",
+      "kind": "similar",
+      "words": [
+        "natur-piedra",
+        "cuerpo-piernas"
+      ]
+    },
+    {
+      "id": "sim-lago-largo",
+      "kind": "similar",
+      "words": [
+        "natur-lago",
+        "adje-largo"
+      ]
+    },
+    {
+      "id": "sim-fuego-luego",
+      "kind": "similar",
+      "words": [
+        "natur-fuego",
+        "tiempo-luego"
+      ]
+    },
+    {
+      "id": "sim-niebla-nieve",
+      "kind": "similar",
+      "words": [
+        "clima-niebla",
+        "clima-nieve"
+      ]
+    },
+    {
+      "id": "sim-volar-volver",
+      "kind": "similar",
+      "words": [
+        "verb-volar",
+        "rutina-volver"
+      ]
+    },
+    {
+      "id": "sim-caber-saber",
+      "kind": "similar",
+      "words": [
+        "verb-caber",
+        "verb-saber"
+      ]
+    },
+    {
+      "id": "sim-ordenar-ordenador",
+      "kind": "similar",
+      "words": [
+        "verb-ordenar",
+        "trab-ordenador"
       ]
     }
   ]
