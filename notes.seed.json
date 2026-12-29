@@ -1,5 +1,5 @@
 {
-  "version": 27,
+  "version": 28,
   "groups": {
     "start": "Первые шаги",
     "ser": "Быть и иметь",
@@ -640,7 +640,14 @@
         "verb-compartir",
         "verb-apagar",
         "verb-invitar",
-        "verb-depender"
+        "verb-depender",
+        "verb-celebrar",
+        "verb-reservar",
+        "verb-prometer",
+        "verb-ordenar",
+        "verb-inventar",
+        "verb-completar",
+        "verb-creer"
       ]
     },
     {
@@ -1144,7 +1151,8 @@
         "verb-ir",
         "verb-ver",
         "verb-saber",
-        "verb-dar"
+        "verb-dar",
+        "verb-caber"
       ]
     },
     {
@@ -1242,7 +1250,7 @@
         },
         {
           "kind": "text",
-          "body": "hacer — делать, poner — класть, ставить, salir — выходить, traer — приносить, caer — падать. Всё, кроме yo, спрягается как у правильных. С приставкой — так же: suponer (предполагать) — supongo, как poner."
+          "body": "hacer — делать, poner — класть, ставить, salir — выходить, traer — приносить, caer — падать. Всё, кроме yo, спрягается как у правильных. С приставкой — так же: suponer (предполагать) — supongo, как poner. valer (стоить) — valgo, как salir."
         }
       ],
       "words": [
@@ -1251,7 +1259,8 @@
         "verb-poner",
         "verb-traer",
         "verb-suponer",
-        "verb-caer"
+        "verb-caer",
+        "verb-valer"
       ]
     },
     {
@@ -1420,7 +1429,7 @@
         },
         {
           "kind": "text",
-          "body": "querer — хотеть, empezar — начинать, poder — мочь, dormir — спать, mover — двигать, jugar — играть (u → ue, единственный такой). Так же: preferir — prefiero, sentir — siento, mentir — miento, volver — vuelvo, contar — cuento, recordar — recuerdo, soñar — sueño, pensar — pienso, entender — entiendo, perder — pierdo, divertirse — me divierto, morir — muero, costar — cuesta, almorzar — almuerzo, soler — suelo (suelo cenar a las nueve — обычно ужинаю в девять), sentirse — me siento, sentarse — me siento."
+          "body": "querer — хотеть, empezar — начинать, poder — мочь, dormir — спать, mover — двигать, jugar — играть (u → ue, единственный такой). Так же: preferir — prefiero, sentir — siento, mentir — miento, volver — vuelvo, contar — cuento, volar — vuelo, recordar — recuerdo, soñar — sueño, pensar — pienso, entender — entiendo, perder — pierdo, divertirse — me divierto, morir — muero, costar — cuesta, almorzar — almuerzo, soler — suelo (suelo cenar a las nueve — обычно ужинаю в девять), sentirse — me siento, sentarse — me siento."
         },
         {
           "kind": "text",
@@ -1455,7 +1464,8 @@
         "verb-recordar",
         "verb-perder",
         "verb-divertirse",
-        "verb-morir"
+        "verb-morir",
+        "verb-volar"
       ]
     },
     {
@@ -1513,7 +1523,7 @@
         },
         {
           "kind": "text",
-          "body": "pedir — просить, заказывать, seguir — продолжать, следовать, elegir — выбирать. У seguir и elegir в yo ещё меняется написание: -guir → -go, -gir → -jo, чтобы звук остался тем же. Так же competir — compito. Так же servir — sirvo, reír — río, sonreír — sonrío."
+          "body": "pedir — просить, заказывать, seguir — продолжать, следовать, elegir — выбирать. У seguir и elegir в yo ещё меняется написание: -guir → -go, -gir → -jo, чтобы звук остался тем же. Так же competir — compito. Так же servir — sirvo, reír — río, sonreír — sonrío. corregir (исправлять) — corrijo, как elegir."
         }
       ],
       "words": [
@@ -1522,7 +1532,8 @@
         "verb-competir",
         "verb-servir",
         "verb-sonreir",
-        "verb-reir"
+        "verb-reir",
+        "verb-corregir"
       ]
     },
     {
@@ -1706,6 +1717,15 @@
         },
         {
           "kind": "list",
+          "title": "Когда говорят ir a",
+          "items": [
+            "Есть план или намерение: este sábado voy a celebrar mi cumpleaños",
+            "Решение принято заранее: hemos reservado un hotel, vamos a pasar una semana en Málaga",
+            "Видно, что сейчас случится: mira esas nubes, va a llover"
+          ]
+        },
+        {
+          "kind": "list",
           "title": "Когда",
           "items": [
             "esta tarde — сегодня днём",
@@ -1721,6 +1741,11 @@
           "kind": "text",
           "title": "Сейчас и потом",
           "body": "Silvia está tomando el sol y después va a comprar un bocadillo — загорает, а потом пойдёт за бутербродом. estar + герундий — что сейчас, ir a — что потом."
+        },
+        {
+          "kind": "text",
+          "title": "Ловушка",
+          "body": "Не теряй a: vamos a estudiar, а не vamos estudiar. После a — всегда инфинитив: vas a comer, а не vas a comes. Возвратное se меняется по лицу: voy a despertarme."
         }
       ],
       "words": [
@@ -1729,70 +1754,152 @@
         "tiempo-semana-que-viene",
         "tiempo-ano-que-viene",
         "tiempo-proximo",
-        "tiempo-plan"
+        "tiempo-plan",
+        "ocio-pasar-vacaciones"
       ]
     },
     {
       "id": "futuro-simple",
       "group": "futuro",
-      "title": "Будущее время: trabajaré, tendré",
-      "gist": "Окончание к инфинитиву целиком: trabajaré, seré, iré — одно на все глаголы",
+      "title": "Будущее время: hablaré, comeré, viviré",
+      "gist": "Окончание к инфинитиву целиком: hablaré, comeré, viviré — одно на все глаголы",
       "blocks": [
         {
           "kind": "table",
           "head": [
             "",
-            "trabajar",
-            "ser",
-            "ir"
+            "hablar",
+            "comer",
+            "vivir"
           ],
           "rows": [
             [
               "yo",
-              "trabajaré",
-              "seré",
-              "iré"
+              "hablaré",
+              "comeré",
+              "viviré"
             ],
             [
               "tú",
-              "trabajarás",
-              "serás",
-              "irás"
+              "hablarás",
+              "comerás",
+              "vivirás"
             ],
             [
               "él, ella, usted",
-              "trabajará",
-              "será",
-              "irá"
+              "hablará",
+              "comerá",
+              "vivirá"
             ],
             [
               "nosotros/as",
-              "trabajaremos",
-              "seremos",
-              "iremos"
+              "hablaremos",
+              "comeremos",
+              "viviremos"
             ],
             [
               "vosotros/as",
-              "trabajaréis",
-              "seréis",
-              "iréis"
+              "hablaréis",
+              "comeréis",
+              "viviréis"
             ],
             [
               "ellos/as, ustedes",
-              "trabajarán",
-              "serán",
-              "irán"
+              "hablarán",
+              "comerán",
+              "vivirán"
             ]
           ]
         },
         {
           "kind": "text",
-          "body": "Окончание прибавляется к инфинитиву целиком, -ar, -er, -ir не отбрасываются. Окончания у -ar, -er и -ir одинаковые, ударение всегда на окончании."
+          "body": "Окончание прибавляется к инфинитиву целиком, -ar, -er, -ir не отбрасываются. Окончания у всех трёх групп одинаковые. Ударение всегда на окончании, знака нет только в nosotros: hablaremos."
+        },
+        {
+          "kind": "text",
+          "body": "ser и ir в будущем — правильные: seré, serás, será; iré, irás, irá. De mayor seré médico — когда вырасту, буду врачом."
+        },
+        {
+          "kind": "list",
+          "title": "Слова-подсказки",
+          "items": [
+            "algún día — когда-нибудь",
+            "en el futuro — в будущем",
+            "dentro de diez años — через десять лет",
+            "el próximo año — в следующем году",
+            "próximamente — в ближайшее время"
+          ]
+        }
+      ],
+      "words": [
+        "tiempo-de-mayor",
+        "tiempo-algun-dia",
+        "tiempo-proximamente",
+        "tiempo-futuro",
+        "tiempo-dentro-de"
+      ]
+    },
+    {
+      "id": "futuro-irregular",
+      "group": "futuro",
+      "title": "Неправильное будущее: tendré, haré, diré",
+      "gist": "Меняется только основа, окончания те же: tendré, tendrás, tendrá",
+      "blocks": [
+        {
+          "kind": "table",
+          "head": [
+            "",
+            "decir",
+            "tener",
+            "hacer"
+          ],
+          "rows": [
+            [
+              "yo",
+              "[dir]é",
+              "[tendr]é",
+              "[har]é"
+            ],
+            [
+              "tú",
+              "[dir]ás",
+              "[tendr]ás",
+              "[har]ás"
+            ],
+            [
+              "él, ella, usted",
+              "[dir]á",
+              "[tendr]á",
+              "[har]á"
+            ],
+            [
+              "nosotros/as",
+              "[dir]emos",
+              "[tendr]emos",
+              "[har]emos"
+            ],
+            [
+              "vosotros/as",
+              "[dir]éis",
+              "[tendr]éis",
+              "[har]éis"
+            ],
+            [
+              "ellos/as, ustedes",
+              "[dir]án",
+              "[tendr]án",
+              "[har]án"
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "body": "Основных глаголов двенадцать, и окончания у них обычные. Достаточно запомнить форму yo — остальные пять строятся от неё."
         },
         {
           "kind": "table",
           "head": [
-            "инфинитив",
+            "выпадает e",
             "основа",
             "yo"
           ],
@@ -1803,19 +1910,39 @@
               "podré"
             ],
             [
-              "tener",
-              "tendr-",
-              "tendré"
-            ],
-            [
               "saber",
               "sabr-",
               "sabré"
             ],
             [
-              "salir",
-              "saldr-",
-              "saldré"
+              "querer",
+              "querr-",
+              "querré"
+            ],
+            [
+              "haber",
+              "habr-",
+              "habré"
+            ],
+            [
+              "caber",
+              "cabr-",
+              "cabré"
+            ]
+          ]
+        },
+        {
+          "kind": "table",
+          "head": [
+            "вместо гласной d",
+            "основа",
+            "yo"
+          ],
+          "rows": [
+            [
+              "tener",
+              "tendr-",
+              "tendré"
             ],
             [
               "poner",
@@ -1828,6 +1955,26 @@
               "vendré"
             ],
             [
+              "salir",
+              "saldr-",
+              "saldré"
+            ],
+            [
+              "valer",
+              "valdr-",
+              "valdré"
+            ]
+          ]
+        },
+        {
+          "kind": "table",
+          "head": [
+            "короткая основа",
+            "основа",
+            "yo"
+          ],
+          "rows": [
+            [
               "hacer",
               "har-",
               "haré"
@@ -1836,26 +1983,71 @@
               "decir",
               "dir-",
               "diré"
-            ],
-            [
-              "querer",
-              "querr-",
-              "querré"
             ]
           ]
         },
         {
           "kind": "text",
-          "body": "У неправильных меняется только основа, окончания те же: tendré, tendrás, tendrá. De mayor seré médico — когда вырасту, буду врачом."
+          "title": "Запомни",
+          "body": "hay в будущем — habrá, одна форма на всё: habrá mucha gente — будет много людей."
         },
         {
           "kind": "text",
-          "title": "ir a или будущее",
-          "body": "Voy a ir al cine — план, уже решено. Iré a países del Tercer Mundo — когда-нибудь, мечта или прогноз. В разговоре о планах чаще ir a."
+          "title": "Ловушка",
+          "body": "querré (захочу) и querría (хотел бы) отличаются одной буквой i. Querría pasar las vacaciones en Italia — это вежливое желание, а не будущее."
+        }
+      ]
+    },
+    {
+      "id": "ir-a-o-futuro",
+      "group": "futuro",
+      "title": "План или прогноз: voy a или будущее",
+      "gist": "План и явные признаки — voy a estudiar. Прогноз и обещание — estudiaré",
+      "blocks": [
+        {
+          "kind": "list",
+          "title": "ir a + инфинитив",
+          "items": [
+            "План: voy a viajar a Italia, ya tengo los billetes",
+            "Видно, что сейчас случится: mira esas nubes, va a llover"
+          ]
+        },
+        {
+          "kind": "list",
+          "title": "Будущее время",
+          "items": [
+            "Прогноз: creo que mañana hará mucho frío",
+            "Обещание: no te preocupes, te ayudaré",
+            "Решил сию минуту: ¿llaman? Abriré yo",
+            "Мечта: algún día viviré en otro país"
+          ]
+        },
+        {
+          "kind": "list",
+          "title": "Слова перед прогнозом",
+          "items": [
+            "creo que — я думаю, что",
+            "seguro que — наверняка",
+            "quizás — может быть",
+            "algún día — когда-нибудь, однажды"
+          ]
+        },
+        {
+          "kind": "text",
+          "title": "Как узнать план",
+          "body": "Ya tenemos los billetes, hemos reservado, hemos decidido — всё уже решено, значит ir a: vamos a visitar a los abuelos."
+        },
+        {
+          "kind": "text",
+          "body": "Граница нестрогая: в разговоре в Испании ir a слышно и там, где учебник ждёт будущее. Ошибкой это не будет, а вот обещание в будущем времени звучит твёрже: nunca te olvidaré."
         }
       ],
       "words": [
-        "tiempo-de-mayor"
+        "conec-creo-que",
+        "conec-seguro-que",
+        "conec-quizas",
+        "clima-prediccion",
+        "trab-promesa"
       ]
     },
     {
@@ -2044,12 +2236,12 @@
           "items": [
             "На -e: verde — un coche verde, una casa verde",
             "На согласную: azul, gris, marrón — во множественном azules, grises, marrones",
-            "Названия предметов: naranja, rosa — una camisa rosa, unos zapatos naranja"
+            "Названия предметов: naranja, rosa, lila, turquesa — una camisa rosa, unos zapatos naranja"
           ]
         },
         {
           "kind": "text",
-          "body": "Спросить про цвет — ¿De qué color es? Ответ — Es rojo. «Тёмный» и «светлый» добавляются словами: azul oscuro, azul claro."
+          "body": "Спросить про цвет — ¿De qué color es? Ответ — Es rojo. «Тёмный» и «светлый» добавляются словами, и такая пара уже не меняется: una falda azul oscuro, unas camisas azul claro."
         }
       ],
       "cats": [
@@ -2996,7 +3188,18 @@
             "hace calor — жарко",
             "hace frío — холодно",
             "hace buen tiempo — хорошая погода",
-            "hace mal tiempo — плохая погода"
+            "hace mal tiempo — плохая погода",
+            "hace viento — ветрено",
+            "hace fresco — прохладно"
+          ]
+        },
+        {
+          "kind": "list",
+          "title": "está и hay",
+          "items": [
+            "está nublado — облачно",
+            "hay niebla — туман",
+            "hay tormenta — гроза"
           ]
         },
         {
@@ -3015,6 +3218,11 @@
           "kind": "text",
           "title": "Ловушка",
           "body": "Hace frío — холодно на улице. Tengo frío — холодно мне. Про погоду — hace, про человека — tener: tengo calor, а не estoy caliente."
+        },
+        {
+          "kind": "text",
+          "title": "Как спросить",
+          "body": "¿Qué tiempo hace? — Hace sol, estamos a veinte grados. Прогноз — будущее время: mañana hará frío."
         }
       ],
       "words": [
@@ -3112,6 +3320,48 @@
           "title": "Исключение",
           "body": "a pie — пешком, хотя транспорт идёт с en: voy en coche, voy en metro, но voy a pie."
         }
+      ]
+    },
+    {
+      "id": "ir-de-ir-a",
+      "group": "frases",
+      "title": "ir de и ir a: занятие или место",
+      "gist": "ir de — занятие: ir de compras. ir a — место: ir al cine, ir a España",
+      "blocks": [
+        {
+          "kind": "list",
+          "title": "ir de + занятие",
+          "items": [
+            "ir de compras — ходить по магазинам",
+            "ir de acampada — ходить в поход с палаткой",
+            "ir de vacaciones — ездить в отпуск"
+          ]
+        },
+        {
+          "kind": "list",
+          "title": "ir a + место или событие",
+          "items": [
+            "ir al cine — ходить в кино",
+            "ir a una exposición — пойти на выставку",
+            "ir a España — поехать в Испанию"
+          ]
+        },
+        {
+          "kind": "text",
+          "title": "Запомни",
+          "body": "a + el сливаются в al: voy al cine, voy al museo. С la и un не сливаются: voy a la playa, voy a un concierto."
+        },
+        {
+          "kind": "text",
+          "body": "Обе конструкции живут внутри ir a + инфинитив: este fin de semana voy a ir a la playa — в выходные собираюсь поехать на пляж."
+        }
+      ],
+      "words": [
+        "ocio-ir-compras",
+        "ocio-ir-acampada",
+        "ocio-ir-vacaciones",
+        "ocio-ir-cine",
+        "ocio-exposicion"
       ]
     },
     {
