@@ -1,5 +1,5 @@
 {
-  "version": 47,
+  "version": 48,
   "categories": {
     "verbos": "Глаголы",
     "familia": "Семья",
@@ -9920,6 +9920,125 @@
       "ru": "без газа — о воде",
       "pos": "phrase",
       "cat": "restaurante"
+    },
+    {
+      "id": "rutina-sueno",
+      "es": "el sueño",
+      "ru": "сон, мечта",
+      "pos": "n",
+      "cat": "rutina"
+    },
+    {
+      "id": "rutina-siesta",
+      "es": "la siesta",
+      "ru": "послеобеденный сон",
+      "pos": "n",
+      "cat": "rutina"
+    },
+    {
+      "id": "rutina-jabon",
+      "es": "el jabón",
+      "ru": "мыло",
+      "pos": "n",
+      "cat": "rutina"
+    },
+    {
+      "id": "cuerpo-voz",
+      "es": "la voz",
+      "ru": "голос",
+      "pos": "n",
+      "cat": "cuerpo"
+    },
+    {
+      "id": "cuerpo-hueso",
+      "es": "el hueso",
+      "ru": "кость",
+      "pos": "n",
+      "cat": "cuerpo"
+    },
+    {
+      "id": "cuerpo-piel",
+      "es": "la piel",
+      "ru": "кожа человека",
+      "pos": "n",
+      "cat": "cuerpo"
+    },
+    {
+      "id": "comida-sopa",
+      "es": "la sopa",
+      "ru": "суп",
+      "pos": "n",
+      "cat": "comida"
+    },
+    {
+      "id": "comida-ajo",
+      "es": "el ajo",
+      "ru": "чеснок",
+      "pos": "n",
+      "cat": "comida"
+    },
+    {
+      "id": "rest-copa",
+      "es": "la copa",
+      "ru": "бокал",
+      "pos": "n",
+      "cat": "restaurante"
+    },
+    {
+      "id": "rest-taza",
+      "es": "la taza",
+      "ru": "чашка",
+      "pos": "n",
+      "cat": "restaurante"
+    },
+    {
+      "id": "familia-beso",
+      "es": "el beso",
+      "ru": "поцелуй",
+      "pos": "n",
+      "cat": "familia"
+    },
+    {
+      "id": "familia-boda",
+      "es": "la boda",
+      "ru": "свадьба",
+      "pos": "n",
+      "cat": "familia"
+    },
+    {
+      "id": "lugar-paso",
+      "es": "el paso",
+      "ru": "шаг",
+      "pos": "n",
+      "cat": "lugar"
+    },
+    {
+      "id": "lugar-plaza",
+      "es": "la plaza",
+      "ru": "площадь",
+      "pos": "n",
+      "cat": "lugar"
+    },
+    {
+      "id": "salud-hambre-n",
+      "es": "el hambre",
+      "ru": "голод",
+      "pos": "n",
+      "cat": "salud"
+    },
+    {
+      "id": "ocio-cuento",
+      "es": "el cuento",
+      "ru": "сказка",
+      "pos": "n",
+      "cat": "ocio"
+    },
+    {
+      "id": "compr-caja",
+      "es": "la caja",
+      "ru": "касса; коробка",
+      "pos": "n",
+      "cat": "compras"
     }
   ],
   "pairs": [
@@ -11761,6 +11880,1190 @@
       "words": [
         "salud-tener-calor",
         "salud-tener-frio"
+      ]
+    },
+    {
+      "id": "sim-pero-pera",
+      "kind": "similar",
+      "words": [
+        "conec-pero",
+        "comida-pera"
+      ]
+    },
+    {
+      "id": "sim-pero-pelo",
+      "kind": "similar",
+      "words": [
+        "conec-pero",
+        "cuerpo-pelo"
+      ]
+    },
+    {
+      "id": "sim-suelo-sueno",
+      "kind": "similar",
+      "words": [
+        "casa-suelo",
+        "rutina-sueno"
+      ]
+    },
+    {
+      "id": "sim-cielo-hielo",
+      "kind": "similar",
+      "words": [
+        "natur-cielo",
+        "clima-hielo"
+      ]
+    },
+    {
+      "id": "sim-casa-cama",
+      "kind": "similar",
+      "words": [
+        "casa-casa",
+        "dorm-cama"
+      ]
+    },
+    {
+      "id": "sim-casa-cara",
+      "kind": "similar",
+      "words": [
+        "casa-casa",
+        "cuerpo-cara"
+      ]
+    },
+    {
+      "id": "sim-casa-caja",
+      "kind": "similar",
+      "words": [
+        "casa-casa",
+        "compr-caja"
+      ]
+    },
+    {
+      "id": "sim-cama-rama",
+      "kind": "similar",
+      "words": [
+        "dorm-cama",
+        "plant-rama"
+      ]
+    },
+    {
+      "id": "sim-cara-carta",
+      "kind": "similar",
+      "words": [
+        "cuerpo-cara",
+        "trab-carta"
+      ]
+    },
+    {
+      "id": "sim-bano-ano",
+      "kind": "similar",
+      "words": [
+        "casa-bano",
+        "tiempo-ano"
+      ]
+    },
+    {
+      "id": "sim-cuerpo-cuero",
+      "kind": "similar",
+      "words": [
+        "cuerpo-cuerpo",
+        "ropa-cuero"
+      ]
+    },
+    {
+      "id": "sim-hoja-hora",
+      "kind": "similar",
+      "words": [
+        "plant-hoja",
+        "tiempo-hora"
+      ]
+    },
+    {
+      "id": "sim-hoja-hija",
+      "kind": "similar",
+      "words": [
+        "plant-hoja",
+        "familia-hija"
+      ]
+    },
+    {
+      "id": "sim-cabra-cebra",
+      "kind": "similar",
+      "words": [
+        "anim-cabra",
+        "anim-cebra"
+      ]
+    },
+    {
+      "id": "sim-gato-pato",
+      "kind": "similar",
+      "words": [
+        "anim-gato",
+        "anim-pato"
+      ]
+    },
+    {
+      "id": "sim-loro-toro",
+      "kind": "similar",
+      "words": [
+        "anim-loro",
+        "anim-toro"
+      ]
+    },
+    {
+      "id": "sim-loro-lobo",
+      "kind": "similar",
+      "words": [
+        "anim-loro",
+        "anim-lobo"
+      ]
+    },
+    {
+      "id": "sim-toro-todo",
+      "kind": "similar",
+      "words": [
+        "anim-toro",
+        "conec-todo"
+      ]
+    },
+    {
+      "id": "sim-pez-paz",
+      "kind": "similar",
+      "words": [
+        "anim-pez",
+        "concep-paz"
+      ]
+    },
+    {
+      "id": "sim-pez-vez",
+      "kind": "similar",
+      "words": [
+        "anim-pez",
+        "tiempo-vez"
+      ]
+    },
+    {
+      "id": "sim-voz-vez",
+      "kind": "similar",
+      "words": [
+        "cuerpo-voz",
+        "tiempo-vez"
+      ]
+    },
+    {
+      "id": "sim-mar-mal",
+      "kind": "similar",
+      "words": [
+        "lugar-mar",
+        "conec-mal"
+      ]
+    },
+    {
+      "id": "sim-mar-bar",
+      "kind": "similar",
+      "words": [
+        "lugar-mar",
+        "rest-bar"
+      ]
+    },
+    {
+      "id": "sim-mar-amar",
+      "kind": "similar",
+      "words": [
+        "lugar-mar",
+        "verb-amar"
+      ]
+    },
+    {
+      "id": "sim-sal-sol",
+      "kind": "similar",
+      "words": [
+        "comida-sal",
+        "clima-sol"
+      ]
+    },
+    {
+      "id": "sim-mas-mes",
+      "kind": "similar",
+      "words": [
+        "conec-mas",
+        "tiempo-mes"
+      ]
+    },
+    {
+      "id": "sim-mes-mesa",
+      "kind": "similar",
+      "words": [
+        "tiempo-mes",
+        "casa-mesa"
+      ]
+    },
+    {
+      "id": "sim-coche-noche-n",
+      "kind": "similar",
+      "words": [
+        "transp-coche",
+        "tiempo-noche-n"
+      ]
+    },
+    {
+      "id": "sim-leche-noche-n",
+      "kind": "similar",
+      "words": [
+        "comida-leche",
+        "tiempo-noche-n"
+      ]
+    },
+    {
+      "id": "sim-color-calor",
+      "kind": "similar",
+      "words": [
+        "colo-color",
+        "clima-calor"
+      ]
+    },
+    {
+      "id": "sim-color-dolor",
+      "kind": "similar",
+      "words": [
+        "colo-color",
+        "salud-dolor"
+      ]
+    },
+    {
+      "id": "sim-vino-vivo",
+      "kind": "similar",
+      "words": [
+        "comida-vino",
+        "adje-vivo"
+      ]
+    },
+    {
+      "id": "sim-vino-pino",
+      "kind": "similar",
+      "words": [
+        "comida-vino",
+        "plant-pino"
+      ]
+    },
+    {
+      "id": "sim-piso-pino",
+      "kind": "similar",
+      "words": [
+        "casa-piso",
+        "plant-pino"
+      ]
+    },
+    {
+      "id": "sim-piso-paso",
+      "kind": "similar",
+      "words": [
+        "casa-piso",
+        "lugar-paso"
+      ]
+    },
+    {
+      "id": "sim-vaso-paso",
+      "kind": "similar",
+      "words": [
+        "rest-vaso",
+        "lugar-paso"
+      ]
+    },
+    {
+      "id": "sim-libro-libre",
+      "kind": "similar",
+      "words": [
+        "trab-libro",
+        "adje-libre"
+      ]
+    },
+    {
+      "id": "sim-puerto-muerto",
+      "kind": "similar",
+      "words": [
+        "lugar-puerto",
+        "adje-muerto"
+      ]
+    },
+    {
+      "id": "sim-fuerte-muerte",
+      "kind": "similar",
+      "words": [
+        "adje-fuerte",
+        "concep-muerte"
+      ]
+    },
+    {
+      "id": "sim-pescado-pesado",
+      "kind": "similar",
+      "words": [
+        "comida-pescado",
+        "adje-pesado"
+      ]
+    },
+    {
+      "id": "sim-pesado-pasado",
+      "kind": "similar",
+      "words": [
+        "adje-pesado",
+        "tiempo-pasado"
+      ]
+    },
+    {
+      "id": "sim-casado-pasado",
+      "kind": "similar",
+      "words": [
+        "pres-casado",
+        "tiempo-pasado"
+      ]
+    },
+    {
+      "id": "sim-caliente-cliente",
+      "kind": "similar",
+      "words": [
+        "adje-caliente",
+        "trab-cliente"
+      ]
+    },
+    {
+      "id": "sim-caliente-valiente",
+      "kind": "similar",
+      "words": [
+        "adje-caliente",
+        "adje-valiente"
+      ]
+    },
+    {
+      "id": "sim-diente-cliente",
+      "kind": "similar",
+      "words": [
+        "cuerpo-diente",
+        "trab-cliente"
+      ]
+    },
+    {
+      "id": "sim-gustar-gastar",
+      "kind": "similar",
+      "words": [
+        "verb-gustar",
+        "verb-gastar"
+      ]
+    },
+    {
+      "id": "sim-mirar-girar",
+      "kind": "similar",
+      "words": [
+        "verb-mirar",
+        "verb-girar"
+      ]
+    },
+    {
+      "id": "sim-girar-tirar",
+      "kind": "similar",
+      "words": [
+        "verb-girar",
+        "verb-tirar"
+      ]
+    },
+    {
+      "id": "sim-pasar-parar",
+      "kind": "similar",
+      "words": [
+        "verb-pasar",
+        "verb-parar"
+      ]
+    },
+    {
+      "id": "sim-pasar-pagar",
+      "kind": "similar",
+      "words": [
+        "verb-pasar",
+        "verb-pagar"
+      ]
+    },
+    {
+      "id": "sim-entender-encender",
+      "kind": "similar",
+      "words": [
+        "verb-entender",
+        "verb-encender"
+      ]
+    },
+    {
+      "id": "sim-beber-deber",
+      "kind": "similar",
+      "words": [
+        "verb-beber",
+        "verb-deber"
+      ]
+    },
+    {
+      "id": "sim-beber-bebe",
+      "kind": "similar",
+      "words": [
+        "verb-beber",
+        "familia-bebe"
+      ]
+    },
+    {
+      "id": "sim-hacer-nacer",
+      "kind": "similar",
+      "words": [
+        "verb-hacer",
+        "verb-nacer"
+      ]
+    },
+    {
+      "id": "sim-sentir-mentir",
+      "kind": "similar",
+      "words": [
+        "verb-sentir",
+        "verb-mentir"
+      ]
+    },
+    {
+      "id": "sim-secar-sacar",
+      "kind": "similar",
+      "words": [
+        "rutina-secar",
+        "verb-sacar"
+      ]
+    },
+    {
+      "id": "sim-aceptar-acertar",
+      "kind": "similar",
+      "words": [
+        "verb-aceptar",
+        "verb-acertar"
+      ]
+    },
+    {
+      "id": "sim-callarse-calmarse",
+      "kind": "similar",
+      "words": [
+        "verb-callarse",
+        "verb-calmarse"
+      ]
+    },
+    {
+      "id": "sim-parecer-aparecer",
+      "kind": "similar",
+      "words": [
+        "verb-parecer",
+        "verb-aparecer"
+      ]
+    },
+    {
+      "id": "sim-moto-foto",
+      "kind": "similar",
+      "words": [
+        "transp-moto",
+        "casa-foto"
+      ]
+    },
+    {
+      "id": "sim-rio-tio",
+      "kind": "similar",
+      "words": [
+        "natur-rio",
+        "familia-tio"
+      ]
+    },
+    {
+      "id": "sim-rio-rico",
+      "kind": "similar",
+      "words": [
+        "natur-rio",
+        "adje-rico"
+      ]
+    },
+    {
+      "id": "sim-rio-frio",
+      "kind": "similar",
+      "words": [
+        "natur-rio",
+        "desc-frio"
+      ]
+    },
+    {
+      "id": "sim-frio-frito",
+      "kind": "similar",
+      "words": [
+        "desc-frio",
+        "rest-frito"
+      ]
+    },
+    {
+      "id": "sim-tia-dia",
+      "kind": "similar",
+      "words": [
+        "familia-tia",
+        "tiempo-dia"
+      ]
+    },
+    {
+      "id": "sim-gramo-grado",
+      "kind": "similar",
+      "words": [
+        "compr-gramo",
+        "clima-grado"
+      ]
+    },
+    {
+      "id": "sim-algo-alto",
+      "kind": "similar",
+      "words": [
+        "conec-algo",
+        "adje-alto"
+      ]
+    },
+    {
+      "id": "sim-sabado-salado",
+      "kind": "similar",
+      "words": [
+        "cal-sabado",
+        "comida-salado"
+      ]
+    },
+    {
+      "id": "sim-blanco-banco",
+      "kind": "similar",
+      "words": [
+        "colo-blanco",
+        "lugar-banco"
+      ]
+    },
+    {
+      "id": "sim-blanco-blando",
+      "kind": "similar",
+      "words": [
+        "colo-blanco",
+        "adje-blando"
+      ]
+    },
+    {
+      "id": "sim-rosa-ropa",
+      "kind": "similar",
+      "words": [
+        "colo-rosa",
+        "rutina-ropa"
+      ]
+    },
+    {
+      "id": "sim-ropa-sopa",
+      "kind": "similar",
+      "words": [
+        "rutina-ropa",
+        "comida-sopa"
+      ]
+    },
+    {
+      "id": "sim-sopa-copa",
+      "kind": "similar",
+      "words": [
+        "comida-sopa",
+        "rest-copa"
+      ]
+    },
+    {
+      "id": "sim-morado-dorado",
+      "kind": "similar",
+      "words": [
+        "colo-morado",
+        "colo-dorado"
+      ]
+    },
+    {
+      "id": "sim-abril-abrir",
+      "kind": "similar",
+      "words": [
+        "cal-abril",
+        "verb-abrir"
+      ]
+    },
+    {
+      "id": "sim-mayo-rayo",
+      "kind": "similar",
+      "words": [
+        "cal-mayo",
+        "clima-rayo"
+      ]
+    },
+    {
+      "id": "sim-hoy-hay",
+      "kind": "similar",
+      "words": [
+        "tiempo-hoy",
+        "verb-hay"
+      ]
+    },
+    {
+      "id": "sim-sillon-millon",
+      "kind": "similar",
+      "words": [
+        "casa-sillon",
+        "compr-millon"
+      ]
+    },
+    {
+      "id": "sim-pan-plan",
+      "kind": "similar",
+      "words": [
+        "comida-pan",
+        "tiempo-plan"
+      ]
+    },
+    {
+      "id": "sim-pan-flan",
+      "kind": "similar",
+      "words": [
+        "comida-pan",
+        "comida-flan"
+      ]
+    },
+    {
+      "id": "sim-contar-costar",
+      "kind": "similar",
+      "words": [
+        "verb-contar",
+        "compr-costar"
+      ]
+    },
+    {
+      "id": "sim-costar-acostar",
+      "kind": "similar",
+      "words": [
+        "compr-costar",
+        "rutina-acostar"
+      ]
+    },
+    {
+      "id": "sim-caer-caber",
+      "kind": "similar",
+      "words": [
+        "verb-caer",
+        "verb-caber"
+      ]
+    },
+    {
+      "id": "sim-ceja-cena",
+      "kind": "similar",
+      "words": [
+        "cuerpo-ceja",
+        "comida-cena"
+      ]
+    },
+    {
+      "id": "sim-maiz-raiz",
+      "kind": "similar",
+      "words": [
+        "comida-maiz",
+        "plant-raiz"
+      ]
+    },
+    {
+      "id": "sim-ventana-ventaja",
+      "kind": "similar",
+      "words": [
+        "casa-ventana",
+        "concep-ventaja"
+      ]
+    },
+    {
+      "id": "sim-tierra-guerra",
+      "kind": "similar",
+      "words": [
+        "natur-tierra",
+        "concep-guerra"
+      ]
+    },
+    {
+      "id": "sim-rodilla-ardilla",
+      "kind": "similar",
+      "words": [
+        "cuerpo-rodilla",
+        "anim-ardilla"
+      ]
+    },
+    {
+      "id": "sim-interior-anterior",
+      "kind": "similar",
+      "words": [
+        "desc-interior",
+        "tiempo-anterior"
+      ]
+    },
+    {
+      "id": "sim-caballo-camello",
+      "kind": "similar",
+      "words": [
+        "anim-caballo",
+        "anim-camello"
+      ]
+    },
+    {
+      "id": "sim-pollo-repollo",
+      "kind": "similar",
+      "words": [
+        "comida-pollo",
+        "comida-repollo"
+      ]
+    },
+    {
+      "id": "sim-fresa-frase",
+      "kind": "similar",
+      "words": [
+        "comida-fresa",
+        "trab-frase"
+      ]
+    },
+    {
+      "id": "sim-clase-frase",
+      "kind": "similar",
+      "words": [
+        "trab-clase",
+        "trab-frase"
+      ]
+    },
+    {
+      "id": "sim-maleta-galleta",
+      "kind": "similar",
+      "words": [
+        "transp-maleta",
+        "comida-galleta"
+      ]
+    },
+    {
+      "id": "sim-traje-viaje",
+      "kind": "similar",
+      "words": [
+        "ropa-traje",
+        "transp-viaje"
+      ]
+    },
+    {
+      "id": "sim-traje-garaje",
+      "kind": "similar",
+      "words": [
+        "ropa-traje",
+        "casa-garaje"
+      ]
+    },
+    {
+      "id": "sim-llorar-llover",
+      "kind": "similar",
+      "words": [
+        "verb-llorar",
+        "clima-llover"
+      ]
+    },
+    {
+      "id": "sim-lavar-llevar",
+      "kind": "similar",
+      "words": [
+        "rutina-lavar",
+        "verb-llevar"
+      ]
+    },
+    {
+      "id": "sim-gritar-quitar",
+      "kind": "similar",
+      "words": [
+        "verb-gritar",
+        "verb-quitar"
+      ]
+    },
+    {
+      "id": "sim-enero-dinero",
+      "kind": "similar",
+      "words": [
+        "cal-enero",
+        "trab-dinero"
+      ]
+    },
+    {
+      "id": "sim-verde-tarde",
+      "kind": "similar",
+      "words": [
+        "colo-verde",
+        "tiempo-tarde"
+      ]
+    },
+    {
+      "id": "sim-lento-viento",
+      "kind": "similar",
+      "words": [
+        "adje-lento",
+        "clima-viento"
+      ]
+    },
+    {
+      "id": "sim-tantas-tonto",
+      "kind": "similar",
+      "words": [
+        "desc-tantas",
+        "adje-tonto"
+      ]
+    },
+    {
+      "id": "sim-duele-oler",
+      "kind": "similar",
+      "words": [
+        "salud-duele",
+        "verb-oler"
+      ]
+    },
+    {
+      "id": "sim-duele-soler",
+      "kind": "similar",
+      "words": [
+        "salud-duele",
+        "verb-soler"
+      ]
+    },
+    {
+      "id": "sim-comer-cocer",
+      "kind": "similar",
+      "words": [
+        "rutina-comer",
+        "verb-cocer"
+      ]
+    },
+    {
+      "id": "sim-andar-nadar",
+      "kind": "similar",
+      "words": [
+        "verb-andar",
+        "verb-nadar"
+      ]
+    },
+    {
+      "id": "sim-nadar-nada",
+      "kind": "similar",
+      "words": [
+        "verb-nadar",
+        "conec-nada"
+      ]
+    },
+    {
+      "id": "sim-viajar-bajar",
+      "kind": "similar",
+      "words": [
+        "verb-viajar",
+        "verb-bajar"
+      ]
+    },
+    {
+      "id": "sim-dejar-bajar",
+      "kind": "similar",
+      "words": [
+        "verb-dejar",
+        "verb-bajar"
+      ]
+    },
+    {
+      "id": "sim-fiesta-siesta",
+      "kind": "similar",
+      "words": [
+        "ocio-fiesta",
+        "rutina-siesta"
+      ]
+    },
+    {
+      "id": "sim-jamon-jabon",
+      "kind": "similar",
+      "words": [
+        "comida-jamon",
+        "rutina-jabon"
+      ]
+    },
+    {
+      "id": "sim-manos-mono",
+      "kind": "similar",
+      "words": [
+        "cuerpo-manos",
+        "anim-mono"
+      ]
+    },
+    {
+      "id": "sim-caminar-cocinar",
+      "kind": "similar",
+      "words": [
+        "verb-caminar",
+        "verb-cocinar"
+      ]
+    },
+    {
+      "id": "sim-elegante-elefante",
+      "kind": "similar",
+      "words": [
+        "ropa-elegante",
+        "anim-elefante"
+      ]
+    },
+    {
+      "id": "sim-playa-plaza",
+      "kind": "similar",
+      "words": [
+        "lugar-playa",
+        "lugar-plaza"
+      ]
+    },
+    {
+      "id": "sim-cuchara-cuchillo",
+      "kind": "similar",
+      "words": [
+        "rest-cuchara",
+        "rest-cuchillo"
+      ]
+    },
+    {
+      "id": "sim-calle-llave",
+      "kind": "similar",
+      "words": [
+        "lugar-calle",
+        "casa-llave"
+      ]
+    },
+    {
+      "id": "sim-caro-claro",
+      "kind": "similar",
+      "words": [
+        "adje-caro",
+        "colo-claro"
+      ]
+    },
+    {
+      "id": "sim-hueso-huevo",
+      "kind": "similar",
+      "words": [
+        "cuerpo-hueso",
+        "comida-huevo"
+      ]
+    },
+    {
+      "id": "sim-hueso-queso",
+      "kind": "similar",
+      "words": [
+        "cuerpo-hueso",
+        "comida-queso"
+      ]
+    },
+    {
+      "id": "sim-beso-queso",
+      "kind": "similar",
+      "words": [
+        "familia-beso",
+        "comida-queso"
+      ]
+    },
+    {
+      "id": "sim-ojos-rojo",
+      "kind": "similar",
+      "words": [
+        "cuerpo-ojos",
+        "colo-rojo"
+      ]
+    },
+    {
+      "id": "sim-ojos-ajo",
+      "kind": "similar",
+      "words": [
+        "cuerpo-ojos",
+        "comida-ajo"
+      ]
+    },
+    {
+      "id": "sim-pie-piel",
+      "kind": "similar",
+      "words": [
+        "cuerpo-pie",
+        "cuerpo-piel"
+      ]
+    },
+    {
+      "id": "sim-luna-lunes",
+      "kind": "similar",
+      "words": [
+        "natur-luna",
+        "cal-lunes"
+      ]
+    },
+    {
+      "id": "sim-martes-marzo",
+      "kind": "similar",
+      "words": [
+        "cal-martes",
+        "cal-marzo"
+      ]
+    },
+    {
+      "id": "sim-taza-tapa",
+      "kind": "similar",
+      "words": [
+        "rest-taza",
+        "rest-tapa"
+      ]
+    },
+    {
+      "id": "sim-papa-tapa",
+      "kind": "similar",
+      "words": [
+        "familia-papa",
+        "rest-tapa"
+      ]
+    },
+    {
+      "id": "sim-manta-planta",
+      "kind": "similar",
+      "words": [
+        "dorm-manta",
+        "casa-planta"
+      ]
+    },
+    {
+      "id": "sim-planta-planeta",
+      "kind": "similar",
+      "words": [
+        "casa-planta",
+        "natur-planeta"
+      ]
+    },
+    {
+      "id": "sim-primo-primero",
+      "kind": "similar",
+      "words": [
+        "familia-primo",
+        "adje-primero"
+      ]
+    },
+    {
+      "id": "sim-respirar-esperar",
+      "kind": "similar",
+      "words": [
+        "salud-respirar",
+        "verb-esperar"
+      ]
+    },
+    {
+      "id": "sim-comprar-cobrar",
+      "kind": "similar",
+      "words": [
+        "verb-comprar",
+        "verb-cobrar"
+      ]
+    },
+    {
+      "id": "sim-invitar-inventar",
+      "kind": "similar",
+      "words": [
+        "verb-invitar",
+        "verb-inventar"
+      ]
+    },
+    {
+      "id": "sim-seguro-suegro",
+      "kind": "similar",
+      "words": [
+        "adje-seguro",
+        "familia-suegro"
+      ]
+    },
+    {
+      "id": "sim-ahorrar-ahora",
+      "kind": "similar",
+      "words": [
+        "verb-ahorrar",
+        "tiempo-ahora"
+      ]
+    },
+    {
+      "id": "sim-ruido-rubio",
+      "kind": "similar",
+      "words": [
+        "casa-ruido",
+        "adje-rubio"
+      ]
+    },
+    {
+      "id": "sim-trabajo-abajo",
+      "kind": "similar",
+      "words": [
+        "trab-trabajo",
+        "lugar-abajo"
+      ]
+    },
+    {
+      "id": "sim-presentar-prestar",
+      "kind": "similar",
+      "words": [
+        "verb-presentar",
+        "verb-prestar"
+      ]
+    },
+    {
+      "id": "sim-refresco-fresco",
+      "kind": "similar",
+      "words": [
+        "comida-refresco",
+        "adje-fresco"
+      ]
+    },
+    {
+      "id": "sim-billete-filete",
+      "kind": "similar",
+      "words": [
+        "transp-billete",
+        "comida-filete"
+      ]
+    },
+    {
+      "id": "sim-porque-parque",
+      "kind": "similar",
+      "words": [
+        "preg-porque",
+        "lugar-parque"
+      ]
+    },
+    {
+      "id": "sim-se-queda-quitarse",
+      "kind": "similar",
+      "words": [
+        "verb-se-queda",
+        "ropa-quitarse"
+      ]
+    },
+    {
+      "id": "sim-boca-boda",
+      "kind": "similar",
+      "words": [
+        "cuerpo-boca",
+        "familia-boda"
+      ]
+    },
+    {
+      "id": "sim-hombre-hambre-n",
+      "kind": "similar",
+      "words": [
+        "familia-hombre",
+        "salud-hambre-n"
+      ]
+    },
+    {
+      "id": "sim-cuenta-cuento",
+      "kind": "similar",
+      "words": [
+        "rest-cuenta",
+        "ocio-cuento"
+      ]
+    },
+    {
+      "id": "sim-padre-pared",
+      "kind": "similar",
+      "words": [
+        "familia-padre",
+        "casa-pared"
       ]
     }
   ]
